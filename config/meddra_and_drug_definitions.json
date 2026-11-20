@@ -1,0 +1,93 @@
+{
+  "registry_releases": {
+    "FAERS": "55 quarterly releases (2013Q1 through 2026Q3), non-Japanese occurrence countries (N = 22,663)",
+    "JADER": "PMDA October 2026 public release (N = 12,539)"
+  },
+  "drug_stems_english": {
+    "oxaliplatin": "OXALIPLATIN[A-Z]*|ELOXATIN|ELOPLAT|LOHP|L-OHP|OXALIPLATINE",
+    "bevacizumab": "BEVACIZUMAB[A-Z-]*|AVASTIN|MVASI|ZIRABEV|ALYMSYS|VEGZELMA|AVZIVI",
+    "statins": "(?:ATORVA|ROSUVA|SIMVA|PRAVA|PITAVA|FLUVA|LOVA|CERIVA)STATIN|LIPITOR|CRESTOR|ZOCOR|PRAVACHOL|LIVALO|LESCOL|MEVACOR|BAYCOL",
+    "ACEi_ARB": "[A-Z]+(?:PRIL|SARTAN)|COZAAR|DIOVAN|MICARDIS|ATACAND|BENICAR|AVAPRO|EDARBI|VASOTEC|ALTACE|PRINIVIL|ZESTRIL|CAPOTEN|COVERSYL|TRIATEC|ENTRESTO",
+    "antiplatelets": "ASPIRIN|ACETYLSALICYLIC ACID|CLOPIDOGREL|PRASUGREL|TICAGRELOR|TICLOPIDINE|CILOSTAZOL|DIPYRIDAMOLE|CANGRELOR|PLAVIX|EFFIENT|BRILINTA|PLETAL|TICLID|PERSANTINE|KENGREAL|AGGRENOX|TICAGRELOR",
+    "ursodeoxycholic_acid": "URSODIOL|URSODEOXYCHOLIC ACID|URSO|ACTIGALL"
+  },
+  "drug_stems_japanese": {
+    "oxaliplatin": "オキサリプラチン|エルプラット",
+    "bevacizumab": "ベバシズマブ|アバスチン",
+    "statins": "(?:アトルバ|ロスバ|シンバ|プラバ|ピタバ|フルバ|ロバ)スタチン|リピトール|クレストール|リポバス|メバロチン|リバロ|ローコール",
+    "ACEi_ARB": "ロサルタン|バルサルタン|テルミサルタン|カンデサルタン|オルメサルタン|イルベサルタン|アジルサルタン|エナラプリル|イミダプリル|リシノプリル|カプトプリル|ペリンドプリル|テモカプリル|ベナゼプリル|アラセプリル|デラプリル|コザール|ディオバン|ミカルディス|ブロプレス|オルメテック|アバプロ|イルベタン|アジルバ|レニベース|タナトリル|ロンゲス|カプトリル|コバシル|エースコール|チバセン|セタプリル|アデカット|エンレスト",
+    "antiplatelets": "アスピリン|バイアスピリン|バファリン|クロピドグレル|プラビックス|プラスグレル|エフィエント|チカグレロル|ブリリンタ|チクロピジン|パナルジン|シロスタゾール|プレタール|ジピリダモール|ペルサンチン",
+    "ursodeoxycholic_acid": "ウルソデオキシコール酸|ウルソ"
+  },
+  "colorectal_indication_regex": {
+    "english": "^(?:metastatic )?(?:colorectal|colo-rectal|colon|rectal|rectosigmoid|sigmoid colon|ascending colon|descending colon|transverse colon|caecal|cecal|large intestine) (?:cancer|carcinoma|adenocarcinoma|malignant neoplasm)(?: (?:metastatic|recurrent|stage (?:i|ii|iii|iv)))?$|^malignant neoplasm of (?:colon|rectum|rectosigmoid junction|caecum)$",
+    "japanese": "(?:大腸|結腸|直腸|盲腸|直腸Ｓ状部)(?:癌|がん|ガン|腺癌|腺がん|悪性新生物|悪性腫瘍)"
+  },
+  "meddra_preferred_terms_english": {
+    "SOS_VOD": [
+      "sinusoidal obstruction syndrome",
+      "hepatic sinusoidal obstruction syndrome",
+      "veno-occlusive liver disease",
+      "hepatic veno-occlusive disease",
+      "venoocclusive liver disease"
+    ],
+    "vascular_liver_injury_composite_additional_terms": [
+      "hepatic vascular disorder",
+      "hepatic vascular injury",
+      "porto-sinusoidal vascular disorder",
+      "nodular regenerative hyperplasia",
+      "hepatic peliosis",
+      "peliosis hepatis",
+      "hepatic sinusoidal dilatation",
+      "sinusoidal dilatation"
+    ],
+    "portal_hypertension": [
+      "portal hypertension",
+      "non-cirrhotic portal hypertension",
+      "noncirrhotic portal hypertension",
+      "idiopathic portal hypertension"
+    ],
+    "general_DILI_negative_control": [
+      "drug-induced liver injury",
+      "drug induced liver injury"
+    ]
+  },
+  "meddra_preferred_terms_japanese": {
+    "SOS_VOD": [
+      "静脈閉塞性肝疾患",
+      "肝類洞閉塞症候群",
+      "類洞閉塞症候群",
+      "肝類洞閉塞症",
+      "肝小静脈閉塞症",
+      "肝小静脈閉塞性疾患",
+      "肝静脈閉塞性疾患",
+      "肝静脈閉塞症",
+      "肝中心静脈閉塞症",
+      "肝中心静脈閉塞性疾患",
+      "肝静脈閉塞性病変"
+    ],
+    "vascular_liver_injury_composite_additional_terms": [
+      "門脈類洞血管障害",
+      "肝血管障害",
+      "肝血管損傷",
+      "結節性再生性過形成",
+      "結節性再生性肝過形成",
+      "肝結節性再生性過形成",
+      "肝紫斑病",
+      "肝紫斑症",
+      "肝類洞拡張",
+      "類洞拡張"
+    ],
+    "portal_hypertension": [
+      "門脈圧亢進症",
+      "門脈圧亢進",
+      "非肝硬変性門脈圧亢進症",
+      "非硬変性門脈圧亢進症",
+      "特発性門脈圧亢進症"
+    ],
+    "general_DILI_negative_control": [
+      "薬物性肝障害",
+      "薬剤性肝障害"
+    ]
+  }
+}

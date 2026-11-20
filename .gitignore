@@ -1,0 +1,14 @@
+# Exclude raw datasets and restricted/intermediate outputs
+data/
+results/
+plot_data/
+metadata/
+*.h5ad
+*.rds
+*.rda
+*.zip
+*.gz
+*.tsv
+*.xlsx
+__pycache__/
+.DS_Store

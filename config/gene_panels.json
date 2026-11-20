@@ -1,0 +1,48 @@
+{
+  "capillarization_8g": [
+    "CD34",
+    "VWF",
+    "PECAM1",
+    "PLVAP",
+    "TIE1",
+    "ESM1",
+    "FLT1",
+    "THBS1"
+  ],
+  "capillarization_7g_no_flt1": [
+    "CD34",
+    "VWF",
+    "PECAM1",
+    "PLVAP",
+    "TIE1",
+    "ESM1",
+    "THBS1"
+  ],
+  "lsec_fenestration_5g": [
+    "STAB2",
+    "FCGR2B",
+    "LYVE1",
+    "CLEC4G",
+    "DNASE1L3"
+  ],
+  "cell_cycle_control_4g": [
+    "MKI67",
+    "TOP2A",
+    "PCNA",
+    "CCNB1"
+  ],
+  "housekeeping_control_3g": [
+    "RPLP0",
+    "RPS27A",
+    "ACTB"
+  ],
+  "secreted_ligands": {
+    "primary_focal_ligand": "VEGFA",
+    "auxiliary_vascular_ligands": [
+      "PGF",
+      "ANGPT2",
+      "THBS1",
+      "ANGPT1"
+    ]
+  }
+}
