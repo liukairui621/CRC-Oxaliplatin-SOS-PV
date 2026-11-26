@@ -51,8 +51,7 @@ Run from a workspace populated with the raw custodian files listed above to gene
 export PV_DATA_ROOT=/path/to/public_pv_archives
 export HLICA_ENDOTHELIAL_H5AD=/path/to/HLiCA_Endothelial_confirmed_counts.h5ad
 
-python3 scripts/host_liver_and_atlas_transcriptomics.py
-python3 scripts/limma_and_secact_inference.R
+python3 scripts/host_liver_and_atlas_transcriptomics.py  # invokes limma_and_secact_inference.R via Rscript
 python3 scripts/tumor_response_gse104645.py
 python3 scripts/pv_iptw_and_disproportionality.py
 python3 scripts/pv_disclosure_control.py
