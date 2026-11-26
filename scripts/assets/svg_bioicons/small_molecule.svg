@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- small_molecule.svg | Pure-Code Vector Bio-Icon | CC0-1.0 Zero-Watermark -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <defs>
+    <linearGradient id="molRing" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FEF9E7"/>
+      <stop offset="100%" stop-color="#F9E79F"/>
+    </linearGradient>
+  </defs>
+  <polygon points="46,34 68,34 79,53 68,72 46,72 35,53" fill="url(#molRing)" stroke="#1F618D" stroke-width="2.6"/>
+  <circle cx="57" cy="53" r="11" fill="none" stroke="#1F618D" stroke-width="1.8" stroke-dasharray="4 2"/>
+  <line x1="79" y1="53" x2="96" y2="53" stroke="#1F618D" stroke-width="2.6"/>
+  <circle cx="99" cy="53" r="6" fill="#E74C3C" stroke="#922B21" stroke-width="1.5"/>
+  <line x1="35" y1="53" x2="21" y2="68" stroke="#1F618D" stroke-width="2.6"/>
+  <circle cx="19" cy="70" r="6" fill="#2ECC71" stroke="#1E8449" stroke-width="1.5"/>
+</svg>

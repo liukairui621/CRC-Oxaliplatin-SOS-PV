@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- mouse_model.svg | Pure-Code Vector Bio-Icon | CC0-1.0 Zero-Watermark -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <defs>
+    <linearGradient id="mouseGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F2F4F4"/>
+      <stop offset="100%" stop-color="#BFC9CA"/>
+    </linearGradient>
+  </defs>
+  <path d="M 30 74 C 14 76, 10 92, 26 96" fill="none" stroke="#D98880" stroke-width="3.0" stroke-linecap="round"/>
+  <path d="M 30 76 C 28 52, 50 42, 74 48 C 88 52, 98 60, 106 68 C 98 74, 84 78, 30 76 Z"
+        fill="url(#mouseGrad)" stroke="#566573" stroke-width="2.2" stroke-linejoin="round"/>
+  <circle cx="80" cy="46" r="8.5" fill="#FADBD8" stroke="#566573" stroke-width="1.8"/>
+  <circle cx="94" cy="60" r="2.2" fill="#C0392B"/>
+  <line x1="42" y1="76" x2="40" y2="84" stroke="#D98880" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="78" y1="76" x2="80" y2="84" stroke="#D98880" stroke-width="2.6" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- mass_spec.svg | Pure-Code Vector Bio-Icon | CC0-1.0 Zero-Watermark -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <defs>
+    <linearGradient id="msBody" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F2F3F4"/>
+      <stop offset="100%" stop-color="#BDC3C7"/>
+    </linearGradient>
+  </defs>
+  <rect x="16" y="36" width="88" height="54" rx="6" fill="url(#msBody)" stroke="#2C3E50" stroke-width="2.2"/>
+  <rect x="24" y="44" width="46" height="32" rx="3" fill="#FFFFFF" stroke="#5D6D7E" stroke-width="1.5"/>
+  <line x1="32" y1="72" x2="32" y2="56" stroke="#2E86C1" stroke-width="2.4"/>
+  <line x1="42" y1="72" x2="42" y2="49" stroke="#C0392B" stroke-width="2.6"/>
+  <line x1="51" y1="72" x2="51" y2="61" stroke="#1E8449" stroke-width="2.4"/>
+  <line x1="61" y1="72" x2="61" y2="53" stroke="#8E44AD" stroke-width="2.4"/>
+  <circle cx="86" cy="54" r="7" fill="#5DADE2" stroke="#1F618D" stroke-width="1.6"/>
+  <rect x="78" y="68" width="16" height="10" rx="2" fill="#34495E"/>
+</svg>

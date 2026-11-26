@@ -1,7 +1,8 @@
-"""Small-cell (< 10) and complementary marginal count suppression for tabular pharmacovigilance outputs."""
+"""Small-cell (positive integer 1..9, preserving true/structural zeros) and complementary marginal suppression."""
 from ast import literal_eval
 from pathlib import Path
 import math
+import os
 import numpy as np
 import pandas as pd
 from statistical_estimators import json_read,json_write,sha,tsv_write,utc
@@ -23,20 +24,24 @@ def table(p):
     return pd.read_csv(p,sep='\t',low_memory=False)
 
 
+def ok_positive_count(x):
+    return x == 0 or x >= 10
+
+
 def ok_split(inside,outside):
-    return min(inside,outside)>=10
+    return ok_positive_count(inside) and ok_positive_count(outside)
 
 
 def recover_margins(cur,protected):
-    # The original endpoint partition supplies independently vetted event margins.
-    # JADER SOS and the composite have a small known full-cohort difference.
-    # Nested composite margins are therefore suppressed to protect its subcomponents.
+    # Positive small cells (1..9) are suppressed while true/structural zeros (0) are preserved.
+    # Paired era margins in JADER are jointly withheld whenever a locked complementary era partition applies.
     sizes=protected.groupby('scope').n_internal.first()
     base='JADER_202610' if 'JADER_202610' in sizes else 'FAERS_nonJP'
     publish={k:bool(k in MAIN or ok_split(int(n),int(sizes[base]-n))) for k,n in sizes.items()}
     e,l='JADER_through_2017','JADER_2018_and_later'
-    if e in sizes and not ok_split(int(sizes[e]+sizes[l]),int(sizes[base]-sizes[e]-sizes[l])):
+    if e in sizes and l in sizes:
         publish[e]=False
+        publish[l]=False
     cur['n_total']=cur.scope.map(lambda k:int(sizes[k]) if publish[k] else SUP)
     cur.loc[(~cur.scope.isin(MAIN)) & (cur.endpoint!='SOS_VOD'),'n_endpoint_reports']=SUP
     cur.loc[cur.n_total.eq(SUP)&~cur.scope.isin(MAIN),'n_endpoint_reports']=SUP
@@ -49,7 +54,7 @@ def prepare(p):
     est=x.loc[x.estimator.isin(['aOR','IPTW_OR','ROR','IC025'])].copy()
     arr=np.asarray([literal_eval(a) for a in est.internal_four_cells])
     est['n_internal']=arr.sum(axis=1)
-    est['cell_floor_met']=arr.min(axis=1)>=10
+    est['cell_floor_met']=np.all((arr == 0) | (arr >= 10), axis=1)
     assert (arr>=0).all() and not est.duplicated(KEYS).any()
     return est,x
 

@@ -1,0 +1,127 @@
+{
+  "vault_version": "1.0",
+  "license": "CC0-1.0 Pure-Code Vector Biomedical Primitives (Zero Watermark, Zero Generative AI)",
+  "icon_count": 24,
+  "icons": [
+    {
+      "name": "antibody",
+      "file": "antibody.svg",
+      "bytes": 1313
+    },
+    {
+      "name": "cohort_patients",
+      "file": "cohort_patients.svg",
+      "bytes": 1178
+    },
+    {
+      "name": "dna_helix",
+      "file": "dna_helix.svg",
+      "bytes": 1743
+    },
+    {
+      "name": "exosome",
+      "file": "exosome.svg",
+      "bytes": 2659
+    },
+    {
+      "name": "heart",
+      "file": "heart.svg",
+      "bytes": 845
+    },
+    {
+      "name": "immune_tcell",
+      "file": "immune_tcell.svg",
+      "bytes": 829
+    },
+    {
+      "name": "intestine",
+      "file": "intestine.svg",
+      "bytes": 887
+    },
+    {
+      "name": "lipid_bilayer_segment",
+      "file": "lipid_bilayer_segment.svg",
+      "bytes": 4254
+    },
+    {
+      "name": "liver",
+      "file": "liver.svg",
+      "bytes": 732
+    },
+    {
+      "name": "lysosome",
+      "file": "lysosome.svg",
+      "bytes": 888
+    },
+    {
+      "name": "macrophage",
+      "file": "macrophage.svg",
+      "bytes": 1009
+    },
+    {
+      "name": "mass_spec",
+      "file": "mass_spec.svg",
+      "bytes": 1095
+    },
+    {
+      "name": "mitochondrion",
+      "file": "mitochondrion.svg",
+      "bytes": 1289
+    },
+    {
+      "name": "mouse_model",
+      "file": "mouse_model.svg",
+      "bytes": 1058
+    },
+    {
+      "name": "neuron",
+      "file": "neuron.svg",
+      "bytes": 1121
+    },
+    {
+      "name": "nucleus",
+      "file": "nucleus.svg",
+      "bytes": 1768
+    },
+    {
+      "name": "receptor_gpcr",
+      "file": "receptor_gpcr.svg",
+      "bytes": 2034
+    },
+    {
+      "name": "sequencer",
+      "file": "sequencer.svg",
+      "bytes": 944
+    },
+    {
+      "name": "skeletal_muscle",
+      "file": "skeletal_muscle.svg",
+      "bytes": 774
+    },
+    {
+      "name": "small_molecule",
+      "file": "small_molecule.svg",
+      "bytes": 969
+    },
+    {
+      "name": "stomach",
+      "file": "stomach.svg",
+      "bytes": 648
+    },
+    {
+      "name": "transmembrane_channel",
+      "file": "transmembrane_channel.svg",
+      "bytes": 1246
+    },
+    {
+      "name": "tumor_cell",
+      "file": "tumor_cell.svg",
+      "bytes": 884
+    },
+    {
+      "name": "vessel_endothelium",
+      "file": "vessel_endothelium.svg",
+      "bytes": 1179
+    }
+  ]
+}

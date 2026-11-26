@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- exosome.svg | Pure-Code Vector Bio-Icon | CC0-1.0 Zero-Watermark -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <defs>
+    <radialGradient id="exoCore" cx="40%" cy="38%" r="62%">
+      <stop offset="0%" stop-color="#FEF9E7"/>
+      <stop offset="75%" stop-color="#F9E79F"/>
+      <stop offset="100%" stop-color="#D4AC0D"/>
+    </radialGradient>
+  </defs>
+  <line x1="98.0" y1="60.0" x2="107.0" y2="60.0" stroke="#2874A6" stroke-width="2.4"/>
+  <circle cx="107.0" cy="60.0" r="3.6" fill="#5DADE2" stroke="#1B4F72" stroke-width="1.2"/>
+  <line x1="90.7" y1="82.3" x2="98.0" y2="87.6" stroke="#2874A6" stroke-width="2.4"/>
+  <circle cx="98.0" cy="87.6" r="3.6" fill="#5DADE2" stroke="#1B4F72" stroke-width="1.2"/>
+  <line x1="71.7" y1="96.1" x2="74.5" y2="104.7" stroke="#2874A6" stroke-width="2.4"/>
+  <circle cx="74.5" cy="104.7" r="3.6" fill="#5DADE2" stroke="#1B4F72" stroke-width="1.2"/>
+  <line x1="48.3" y1="96.1" x2="45.5" y2="104.7" stroke="#2874A6" stroke-width="2.4"/>
+  <circle cx="45.5" cy="104.7" r="3.6" fill="#5DADE2" stroke="#1B4F72" stroke-width="1.2"/>
+  <line x1="29.3" y1="82.3" x2="22.0" y2="87.6" stroke="#2874A6" stroke-width="2.4"/>
+  <circle cx="22.0" cy="87.6" r="3.6" fill="#5DADE2" stroke="#1B4F72" stroke-width="1.2"/>
+  <line x1="22.0" y1="60.0" x2="13.0" y2="60.0" stroke="#2874A6" stroke-width="2.4"/>
+  <circle cx="13.0" cy="60.0" r="3.6" fill="#5DADE2" stroke="#1B4F72" stroke-width="1.2"/>
+  <line x1="29.3" y1="37.7" x2="22.0" y2="32.4" stroke="#2874A6" stroke-width="2.4"/>
+  <circle cx="22.0" cy="32.4" r="3.6" fill="#5DADE2" stroke="#1B4F72" stroke-width="1.2"/>
+  <line x1="48.3" y1="23.9" x2="45.5" y2="15.3" stroke="#2874A6" stroke-width="2.4"/>
+  <circle cx="45.5" cy="15.3" r="3.6" fill="#5DADE2" stroke="#1B4F72" stroke-width="1.2"/>
+  <line x1="71.7" y1="23.9" x2="74.5" y2="15.3" stroke="#2874A6" stroke-width="2.4"/>
+  <circle cx="74.5" cy="15.3" r="3.6" fill="#5DADE2" stroke="#1B4F72" stroke-width="1.2"/>
+  <line x1="90.7" y1="37.7" x2="98.0" y2="32.4" stroke="#2874A6" stroke-width="2.4"/>
+  <circle cx="98.0" cy="32.4" r="3.6" fill="#5DADE2" stroke="#1B4F72" stroke-width="1.2"/>
+  <circle cx="60" cy="60" r="38" fill="url(#exoCore)" stroke="#B7950B" stroke-width="3.0"/>
+  <circle cx="60" cy="60" r="32" fill="none" stroke="#D4AC0D" stroke-width="1.5" stroke-dasharray="4 2"/>
+  <path d="M 44 58 Q 52 48, 60 58 T 76 58" fill="none" stroke="#C0392B" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M 46 68 Q 54 76, 62 68 T 75 68" fill="none" stroke="#1E8449" stroke-width="2.2" stroke-linecap="round"/>
+</svg>
