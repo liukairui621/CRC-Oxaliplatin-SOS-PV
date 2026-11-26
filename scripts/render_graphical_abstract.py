@@ -28,8 +28,29 @@ def load_truth_card(proj_dir: pathlib.Path) -> dict[str, dict[str, str]]:
     return out
 
 
+def load_indicator_range(proj_dir: pathlib.Path) -> tuple[int, int]:
+    released_scopes = {
+        "FAERS_nonJP",
+        "FAERS_US",
+        "FAERS_nonJP_complete_age_sex",
+        "JADER_202610",
+        "JADER_complete_age_sex",
+        "JADER_2018_and_later",
+    }
+    counts: list[int] = []
+    for fn in ("FAERS_balance_plot_data.tsv", "JADER_balance_plot_data.tsv"):
+        p = proj_dir / "plot_data" / "Gate3_5" / fn
+        with p.open("r", encoding="utf-8") as fh:
+            for row in csv.DictReader(fh, delimiter="\t"):
+                if row["scope"] in released_scopes and row.get("PS_covariate_columns_n", "").isdigit():
+                    counts.append(int(row["PS_covariate_columns_n"]))
+    return min(counts), max(counts)
+
+
 def build_spec(proj_dir: pathlib.Path) -> dict:
     tc = load_truth_card(proj_dir)
+    min_ind, max_ind = load_indicator_range(proj_dir)
+
     n_host = int(float(tc["S1-002"]["N"]))
     g_host = float(tc["S2-022"]["g"])
     n_hlica = int(float(tc["S1-009"]["N"]))
@@ -97,8 +118,8 @@ def build_spec(proj_dir: pathlib.Path) -> dict:
                         "bullets": [
                             f"FAERS excluding Japan (N = {n_faers:,})",
                             f"Japanese JADER (N = {n_jader:,})",
-                            "11 to 13 propensity design indicators",
-                            "Strict geographic non-overlap",
+                            f"{min_ind} to {max_ind} propensity design indicators",
+                            "Separate within-registry deduplication",
                         ],
                     },
                     {
@@ -107,8 +128,8 @@ def build_spec(proj_dir: pathlib.Path) -> dict:
                         "bullets": [
                             f"Bevacizumab ASMD {asmd_f:.4f} & {asmd_j:.4f}",
                             f"Common-support overlap >= {min_sup * 100:.1f}%",
-                            "Sparse statin, ACEi/ARB & antiplatelet",
-                            "Opposite-sign Firth vs IPTW shift",
+                            "3 sparse comparators failed balance",
+                            "Statin & ACEi/ARB Firth-IPTW sign flip",
                         ],
                         "matrix_glyph": True,
                     },
