@@ -170,6 +170,19 @@ def recover_margins(cur,protected):
     return cur
 
 
+def recover_ps_balance_margins(ps_df,protected):
+    ps_out=ps_df.copy()
+    sizes={k:int(v) for k,v in protected.groupby('scope').n_internal.first().items()}
+    e,l='JADER_through_2017','JADER_2018_and_later'
+    if e in sizes and l in sizes and sizes[e]>0 and sizes[l]>0 and 'scope' in ps_out.columns:
+        era_mask=ps_out['scope'].isin([e,l])
+        for col in ('common_support_share','ESS_Kish','ESS_exposed','ESS_unexposed'):
+            if col in ps_out.columns:
+                ps_out[col]=ps_out[col].astype(object)
+                ps_out.loc[era_mask,col]=SUP
+    return ps_out
+
+
 def prepare(p):
     # Exact tables in protected custody are processed here and never printed or moved.
     x=table(p)
@@ -236,6 +249,10 @@ def main():
                 assert np.isclose(float(row['or']),np.exp(float(row.log_or)),rtol=1e-11)
         assert 'internal_four_cells' not in cur.columns
         tsv_write(pub,cur)
+        ps_path=OUT/f'{db}_PS_Balance.tsv'
+        if db=='JADER' and ps_path.exists():
+            ps_masked=recover_ps_balance_margins(table(ps_path),est)
+            tsv_write(ps_path,ps_masked)
         summary[db]={
             'old_public_sha256':old,'current_public_sha256':sha(pub),
             'additional_releasable_multivariable_or_varying_weight_estimates_n':released,

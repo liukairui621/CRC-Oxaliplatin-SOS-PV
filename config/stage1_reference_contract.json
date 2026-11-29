@@ -1,0 +1,5684 @@
+{
+  "schema_version": "1.0",
+  "description": "Portable Stage-1 custodian file checksums, GEO probe eligibility map, HLiCA cohort summary constants, and 443 empty UMAP spatial bin bounding boxes (zero donor/cell/report records).",
+  "custodian_inputs": {
+    "GSE32384": [
+      {
+        "filename": "GSE32384_series_matrix.txt.gz",
+        "size_bytes": 2498723,
+        "sha256": "7ca218892344c1a33f54e9b5be325f2eca4973d9e9dd775048e617f3caf347bf"
+      },
+      {
+        "filename": "GPL6244.annot.gz",
+        "size_bytes": 7193437,
+        "sha256": "99ee70f87e02c75ff1c8dc57b6c40c0482c7ef2760e004301315ac34344ac6dc"
+      }
+    ],
+    "GSE39396": [
+      {
+        "filename": "GSE39396_series_matrix.txt.gz",
+        "size_bytes": 10637460,
+        "sha256": "d23508fde00c4ebb2c8eb5d695cf50e0d5d43f22ff1b03e23b27bc784916faea"
+      },
+      {
+        "filename": "GPL13158.annot.gz",
+        "size_bytes": 8313277,
+        "sha256": "d9eddd653c200c9ac1b282b441079a19e890914929b35792a4e99ce4eba3b0d0"
+      }
+    ],
+    "GSE104645": [
+      {
+        "filename": "GSE104645_series_matrix.txt.gz",
+        "size_bytes": 37635248,
+        "sha256": "4b2d01a484999c3d15978c8b5aeb09e4278cd0921280f7c822437522b699834c"
+      },
+      {
+        "filename": "GPL6480.annot.gz",
+        "size_bytes": 7380104,
+        "sha256": "aacec81b2d95f183f0827b43e769388a92917811b81920c13ecc8fe148c5a3ab"
+      }
+    ],
+    "HLiCA_confirmed_EC": [
+      {
+        "filename": "HLiCA_Endothelial_confirmed_counts.h5ad",
+        "size_bytes": 504125981,
+        "sha256": "264d5d5f3a9d4587f59f9dab4a104a8352849021fe50c27d51749dbc244af387"
+      }
+    ]
+  },
+  "C1_by_cohort_gene": {
+    "GSE32384": {
+      "VEGFA": {
+        "annotated_exact_probe_ids": [
+          "8119898"
+        ],
+        "eligible_probe_ids": [
+          "8119898"
+        ],
+        "c1_pass": true
+      },
+      "KDR": {
+        "annotated_exact_probe_ids": [
+          "8100393"
+        ],
+        "eligible_probe_ids": [
+          "8100393"
+        ],
+        "c1_pass": true
+      },
+      "FLT1": {
+        "annotated_exact_probe_ids": [
+          "7970763"
+        ],
+        "eligible_probe_ids": [
+          "7970763"
+        ],
+        "c1_pass": true
+      },
+      "NRP1": {
+        "annotated_exact_probe_ids": [
+          "7932985"
+        ],
+        "eligible_probe_ids": [
+          "7932985"
+        ],
+        "c1_pass": true
+      },
+      "PGF": {
+        "annotated_exact_probe_ids": [
+          "7980233"
+        ],
+        "eligible_probe_ids": [
+          "7980233"
+        ],
+        "c1_pass": true
+      },
+      "ANGPT2": {
+        "annotated_exact_probe_ids": [
+          "8149071"
+        ],
+        "eligible_probe_ids": [
+          "8149071"
+        ],
+        "c1_pass": true
+      },
+      "ANGPT1": {
+        "annotated_exact_probe_ids": [
+          "8152297"
+        ],
+        "eligible_probe_ids": [
+          "8152297"
+        ],
+        "c1_pass": true
+      },
+      "TIE1": {
+        "annotated_exact_probe_ids": [
+          "7900658"
+        ],
+        "eligible_probe_ids": [
+          "7900658"
+        ],
+        "c1_pass": true
+      },
+      "TEK": {
+        "annotated_exact_probe_ids": [
+          "8154692"
+        ],
+        "eligible_probe_ids": [
+          "8154692"
+        ],
+        "c1_pass": true
+      },
+      "VWF": {
+        "annotated_exact_probe_ids": [
+          "7960464"
+        ],
+        "eligible_probe_ids": [
+          "7960464"
+        ],
+        "c1_pass": true
+      },
+      "CD34": {
+        "annotated_exact_probe_ids": [
+          "7923978"
+        ],
+        "eligible_probe_ids": [
+          "7923978"
+        ],
+        "c1_pass": true
+      },
+      "PECAM1": {
+        "annotated_exact_probe_ids": [
+          "8017599",
+          "8017619"
+        ],
+        "eligible_probe_ids": [
+          "8017599",
+          "8017619"
+        ],
+        "c1_pass": true
+      },
+      "PLVAP": {
+        "annotated_exact_probe_ids": [
+          "8035297"
+        ],
+        "eligible_probe_ids": [
+          "8035297"
+        ],
+        "c1_pass": true
+      },
+      "ESM1": {
+        "annotated_exact_probe_ids": [
+          "8112045"
+        ],
+        "eligible_probe_ids": [
+          "8112045"
+        ],
+        "c1_pass": true
+      },
+      "AQP1": {
+        "annotated_exact_probe_ids": [],
+        "eligible_probe_ids": [],
+        "c1_pass": false
+      },
+      "SERPINE1": {
+        "annotated_exact_probe_ids": [
+          "8135069"
+        ],
+        "eligible_probe_ids": [
+          "8135069"
+        ],
+        "c1_pass": true
+      },
+      "THBS1": {
+        "annotated_exact_probe_ids": [
+          "7982597"
+        ],
+        "eligible_probe_ids": [
+          "7982597"
+        ],
+        "c1_pass": true
+      },
+      "EDN1": {
+        "annotated_exact_probe_ids": [
+          "8116921"
+        ],
+        "eligible_probe_ids": [
+          "8116921"
+        ],
+        "c1_pass": true
+      },
+      "MMP9": {
+        "annotated_exact_probe_ids": [
+          "8063115"
+        ],
+        "eligible_probe_ids": [
+          "8063115"
+        ],
+        "c1_pass": true
+      },
+      "ICAM1": {
+        "annotated_exact_probe_ids": [
+          "8025601"
+        ],
+        "eligible_probe_ids": [
+          "8025601"
+        ],
+        "c1_pass": true
+      },
+      "VCAM1": {
+        "annotated_exact_probe_ids": [
+          "7903358"
+        ],
+        "eligible_probe_ids": [
+          "7903358"
+        ],
+        "c1_pass": true
+      },
+      "STAB2": {
+        "annotated_exact_probe_ids": [
+          "7958056"
+        ],
+        "eligible_probe_ids": [
+          "7958056"
+        ],
+        "c1_pass": true
+      },
+      "FCGR2B": {
+        "annotated_exact_probe_ids": [
+          "7906777"
+        ],
+        "eligible_probe_ids": [
+          "7906777"
+        ],
+        "c1_pass": true
+      },
+      "LYVE1": {
+        "annotated_exact_probe_ids": [
+          "7946579"
+        ],
+        "eligible_probe_ids": [
+          "7946579"
+        ],
+        "c1_pass": true
+      },
+      "CLEC4G": {
+        "annotated_exact_probe_ids": [
+          "8033433"
+        ],
+        "eligible_probe_ids": [
+          "8033433"
+        ],
+        "c1_pass": true
+      },
+      "DNASE1L3": {
+        "annotated_exact_probe_ids": [
+          "8088371"
+        ],
+        "eligible_probe_ids": [
+          "8088371"
+        ],
+        "c1_pass": true
+      },
+      "NOSTRIN": {
+        "annotated_exact_probe_ids": [
+          "8046099"
+        ],
+        "eligible_probe_ids": [
+          "8046099"
+        ],
+        "c1_pass": true
+      },
+      "KLF2": {
+        "annotated_exact_probe_ids": [
+          "8026564"
+        ],
+        "eligible_probe_ids": [
+          "8026564"
+        ],
+        "c1_pass": true
+      },
+      "MKI67": {
+        "annotated_exact_probe_ids": [
+          "7937020"
+        ],
+        "eligible_probe_ids": [
+          "7937020"
+        ],
+        "c1_pass": true
+      },
+      "TOP2A": {
+        "annotated_exact_probe_ids": [
+          "8014974"
+        ],
+        "eligible_probe_ids": [
+          "8014974"
+        ],
+        "c1_pass": true
+      },
+      "PCNA": {
+        "annotated_exact_probe_ids": [
+          "8064844"
+        ],
+        "eligible_probe_ids": [
+          "8064844"
+        ],
+        "c1_pass": true
+      },
+      "CCNB1": {
+        "annotated_exact_probe_ids": [
+          "8105828"
+        ],
+        "eligible_probe_ids": [
+          "8105828"
+        ],
+        "c1_pass": true
+      },
+      "RPLP0": {
+        "annotated_exact_probe_ids": [
+          "7966996",
+          "8109750"
+        ],
+        "eligible_probe_ids": [
+          "7966996",
+          "8109750"
+        ],
+        "c1_pass": true
+      },
+      "RPS27A": {
+        "annotated_exact_probe_ids": [
+          "7908407",
+          "8001782",
+          "8042052"
+        ],
+        "eligible_probe_ids": [
+          "7908407",
+          "8001782",
+          "8042052"
+        ],
+        "c1_pass": true
+      },
+      "RPL13A": {
+        "annotated_exact_probe_ids": [],
+        "eligible_probe_ids": [],
+        "c1_pass": false
+      },
+      "ACTB": {
+        "annotated_exact_probe_ids": [
+          "8137979"
+        ],
+        "eligible_probe_ids": [
+          "8137979"
+        ],
+        "c1_pass": true
+      }
+    },
+    "GSE39396": {
+      "VEGFA": {
+        "annotated_exact_probe_ids": [
+          "210512_PM_s_at",
+          "210513_PM_s_at",
+          "211527_PM_x_at",
+          "212171_PM_x_at"
+        ],
+        "eligible_probe_ids": [
+          "210512_PM_s_at",
+          "210513_PM_s_at",
+          "211527_PM_x_at",
+          "212171_PM_x_at"
+        ],
+        "c1_pass": true
+      },
+      "KDR": {
+        "annotated_exact_probe_ids": [
+          "203934_PM_at"
+        ],
+        "eligible_probe_ids": [
+          "203934_PM_at"
+        ],
+        "c1_pass": true
+      },
+      "FLT1": {
+        "annotated_exact_probe_ids": [
+          "204406_PM_at",
+          "210287_PM_s_at",
+          "222033_PM_s_at",
+          "226497_PM_s_at",
+          "226498_PM_at",
+          "232809_PM_s_at"
+        ],
+        "eligible_probe_ids": [
+          "204406_PM_at",
+          "210287_PM_s_at",
+          "222033_PM_s_at",
+          "226497_PM_s_at",
+          "226498_PM_at",
+          "232809_PM_s_at"
+        ],
+        "c1_pass": true
+      },
+      "NRP1": {
+        "annotated_exact_probe_ids": [
+          "1561365_PM_at",
+          "210510_PM_s_at",
+          "210615_PM_at",
+          "212298_PM_at"
+        ],
+        "eligible_probe_ids": [
+          "1561365_PM_at",
+          "210510_PM_s_at",
+          "210615_PM_at",
+          "212298_PM_at"
+        ],
+        "c1_pass": true
+      },
+      "PGF": {
+        "annotated_exact_probe_ids": [
+          "209652_PM_s_at",
+          "215179_PM_x_at"
+        ],
+        "eligible_probe_ids": [
+          "209652_PM_s_at",
+          "215179_PM_x_at"
+        ],
+        "c1_pass": true
+      },
+      "ANGPT2": {
+        "annotated_exact_probe_ids": [
+          "205572_PM_at",
+          "211148_PM_s_at",
+          "236034_PM_at",
+          "237261_PM_at"
+        ],
+        "eligible_probe_ids": [
+          "205572_PM_at",
+          "211148_PM_s_at",
+          "236034_PM_at",
+          "237261_PM_at"
+        ],
+        "c1_pass": true
+      },
+      "ANGPT1": {
+        "annotated_exact_probe_ids": [
+          "1552939_PM_at",
+          "205608_PM_s_at",
+          "205609_PM_at"
+        ],
+        "eligible_probe_ids": [
+          "1552939_PM_at",
+          "205608_PM_s_at",
+          "205609_PM_at"
+        ],
+        "c1_pass": true
+      },
+      "TIE1": {
+        "annotated_exact_probe_ids": [
+          "1560657_PM_at",
+          "204468_PM_s_at"
+        ],
+        "eligible_probe_ids": [
+          "1560657_PM_at",
+          "204468_PM_s_at"
+        ],
+        "c1_pass": true
+      },
+      "TEK": {
+        "annotated_exact_probe_ids": [
+          "206702_PM_at",
+          "217711_PM_at"
+        ],
+        "eligible_probe_ids": [
+          "206702_PM_at",
+          "217711_PM_at"
+        ],
+        "c1_pass": true
+      },
+      "VWF": {
+        "annotated_exact_probe_ids": [
+          "202112_PM_at",
+          "233980_PM_s_at"
+        ],
+        "eligible_probe_ids": [
+          "202112_PM_at",
+          "233980_PM_s_at"
+        ],
+        "c1_pass": true
+      },
+      "CD34": {
+        "annotated_exact_probe_ids": [
+          "209543_PM_s_at"
+        ],
+        "eligible_probe_ids": [
+          "209543_PM_s_at"
+        ],
+        "c1_pass": true
+      },
+      "PECAM1": {
+        "annotated_exact_probe_ids": [
+          "1558397_PM_at",
+          "1559921_PM_at",
+          "208981_PM_at",
+          "208982_PM_at",
+          "208983_PM_s_at"
+        ],
+        "eligible_probe_ids": [
+          "1558397_PM_at",
+          "1559921_PM_at",
+          "208981_PM_at",
+          "208982_PM_at",
+          "208983_PM_s_at"
+        ],
+        "c1_pass": true
+      },
+      "PLVAP": {
+        "annotated_exact_probe_ids": [
+          "221529_PM_s_at"
+        ],
+        "eligible_probe_ids": [
+          "221529_PM_s_at"
+        ],
+        "c1_pass": true
+      },
+      "ESM1": {
+        "annotated_exact_probe_ids": [
+          "208394_PM_x_at"
+        ],
+        "eligible_probe_ids": [
+          "208394_PM_x_at"
+        ],
+        "c1_pass": true
+      },
+      "AQP1": {
+        "annotated_exact_probe_ids": [
+          "207542_PM_s_at",
+          "209047_PM_at"
+        ],
+        "eligible_probe_ids": [
+          "207542_PM_s_at",
+          "209047_PM_at"
+        ],
+        "c1_pass": true
+      },
+      "SERPINE1": {
+        "annotated_exact_probe_ids": [
+          "1568765_PM_at",
+          "202627_PM_s_at",
+          "202628_PM_s_at"
+        ],
+        "eligible_probe_ids": [
+          "1568765_PM_at",
+          "202627_PM_s_at",
+          "202628_PM_s_at"
+        ],
+        "c1_pass": true
+      },
+      "THBS1": {
+        "annotated_exact_probe_ids": [
+          "201107_PM_s_at",
+          "201108_PM_s_at",
+          "201109_PM_s_at",
+          "201110_PM_s_at",
+          "215775_PM_at",
+          "235086_PM_at"
+        ],
+        "eligible_probe_ids": [
+          "201107_PM_s_at",
+          "201108_PM_s_at",
+          "201109_PM_s_at",
+          "201110_PM_s_at",
+          "215775_PM_at",
+          "235086_PM_at"
+        ],
+        "c1_pass": true
+      },
+      "EDN1": {
+        "annotated_exact_probe_ids": [
+          "1564630_PM_at",
+          "218995_PM_s_at",
+          "222802_PM_at"
+        ],
+        "eligible_probe_ids": [
+          "1564630_PM_at",
+          "218995_PM_s_at",
+          "222802_PM_at"
+        ],
+        "c1_pass": true
+      },
+      "MMP9": {
+        "annotated_exact_probe_ids": [
+          "203936_PM_s_at"
+        ],
+        "eligible_probe_ids": [
+          "203936_PM_s_at"
+        ],
+        "c1_pass": true
+      },
+      "ICAM1": {
+        "annotated_exact_probe_ids": [
+          "202637_PM_s_at",
+          "202638_PM_s_at",
+          "215485_PM_s_at"
+        ],
+        "eligible_probe_ids": [
+          "202637_PM_s_at",
+          "202638_PM_s_at",
+          "215485_PM_s_at"
+        ],
+        "c1_pass": true
+      },
+      "VCAM1": {
+        "annotated_exact_probe_ids": [
+          "203868_PM_s_at"
+        ],
+        "eligible_probe_ids": [
+          "203868_PM_s_at"
+        ],
+        "c1_pass": true
+      },
+      "STAB2": {
+        "annotated_exact_probe_ids": [
+          "220114_PM_s_at",
+          "237567_PM_at"
+        ],
+        "eligible_probe_ids": [
+          "220114_PM_s_at",
+          "237567_PM_at"
+        ],
+        "c1_pass": true
+      },
+      "FCGR2B": {
+        "annotated_exact_probe_ids": [
+          "210889_PM_s_at"
+        ],
+        "eligible_probe_ids": [
+          "210889_PM_s_at"
+        ],
+        "c1_pass": true
+      },
+      "LYVE1": {
+        "annotated_exact_probe_ids": [
+          "219059_PM_s_at",
+          "220037_PM_s_at"
+        ],
+        "eligible_probe_ids": [
+          "219059_PM_s_at",
+          "220037_PM_s_at"
+        ],
+        "c1_pass": true
+      },
+      "CLEC4G": {
+        "annotated_exact_probe_ids": [
+          "1559065_PM_a_at"
+        ],
+        "eligible_probe_ids": [
+          "1559065_PM_a_at"
+        ],
+        "c1_pass": true
+      },
+      "DNASE1L3": {
+        "annotated_exact_probe_ids": [
+          "1561336_PM_at",
+          "205554_PM_s_at"
+        ],
+        "eligible_probe_ids": [
+          "1561336_PM_at",
+          "205554_PM_s_at"
+        ],
+        "c1_pass": true
+      },
+      "NOSTRIN": {
+        "annotated_exact_probe_ids": [
+          "226992_PM_at"
+        ],
+        "eligible_probe_ids": [
+          "226992_PM_at"
+        ],
+        "c1_pass": true
+      },
+      "KLF2": {
+        "annotated_exact_probe_ids": [
+          "219371_PM_s_at",
+          "226645_PM_at",
+          "226646_PM_at"
+        ],
+        "eligible_probe_ids": [
+          "219371_PM_s_at",
+          "226645_PM_at",
+          "226646_PM_at"
+        ],
+        "c1_pass": true
+      },
+      "MKI67": {
+        "annotated_exact_probe_ids": [
+          "212020_PM_s_at",
+          "212021_PM_s_at",
+          "212022_PM_s_at",
+          "212023_PM_s_at"
+        ],
+        "eligible_probe_ids": [
+          "212020_PM_s_at",
+          "212021_PM_s_at",
+          "212022_PM_s_at",
+          "212023_PM_s_at"
+        ],
+        "c1_pass": true
+      },
+      "TOP2A": {
+        "annotated_exact_probe_ids": [
+          "201291_PM_s_at",
+          "201292_PM_at",
+          "237469_PM_at"
+        ],
+        "eligible_probe_ids": [
+          "201291_PM_s_at",
+          "201292_PM_at",
+          "237469_PM_at"
+        ],
+        "c1_pass": true
+      },
+      "PCNA": {
+        "annotated_exact_probe_ids": [
+          "201202_PM_at"
+        ],
+        "eligible_probe_ids": [
+          "201202_PM_at"
+        ],
+        "c1_pass": true
+      },
+      "CCNB1": {
+        "annotated_exact_probe_ids": [
+          "214710_PM_s_at",
+          "228729_PM_at"
+        ],
+        "eligible_probe_ids": [
+          "214710_PM_s_at",
+          "228729_PM_at"
+        ],
+        "c1_pass": true
+      },
+      "RPLP0": {
+        "annotated_exact_probe_ids": [
+          "201033_PM_x_at",
+          "208856_PM_x_at",
+          "211720_PM_x_at",
+          "211972_PM_x_at"
+        ],
+        "eligible_probe_ids": [
+          "201033_PM_x_at",
+          "208856_PM_x_at",
+          "211720_PM_x_at",
+          "211972_PM_x_at"
+        ],
+        "c1_pass": true
+      },
+      "RPS27A": {
+        "annotated_exact_probe_ids": [
+          "200017_PM_at",
+          "242214_PM_at",
+          "244624_PM_at"
+        ],
+        "eligible_probe_ids": [
+          "200017_PM_at",
+          "242214_PM_at",
+          "244624_PM_at"
+        ],
+        "c1_pass": true
+      },
+      "RPL13A": {
+        "annotated_exact_probe_ids": [
+          "200715_PM_x_at",
+          "210646_PM_x_at",
+          "212790_PM_x_at"
+        ],
+        "eligible_probe_ids": [
+          "200715_PM_x_at",
+          "210646_PM_x_at",
+          "212790_PM_x_at"
+        ],
+        "c1_pass": true
+      },
+      "ACTB": {
+        "annotated_exact_probe_ids": [
+          "200801_PM_x_at",
+          "213867_PM_x_at",
+          "224594_PM_x_at",
+          "AFFX-HSAC07/X00351_3_at",
+          "AFFX-HSAC07/X00351_5_at",
+          "AFFX-HSAC07/X00351_M_at"
+        ],
+        "eligible_probe_ids": [
+          "200801_PM_x_at",
+          "213867_PM_x_at",
+          "224594_PM_x_at",
+          "AFFX-HSAC07/X00351_3_at",
+          "AFFX-HSAC07/X00351_5_at",
+          "AFFX-HSAC07/X00351_M_at"
+        ],
+        "c1_pass": true
+      }
+    },
+    "GSE104645": {
+      "VEGFA": {
+        "annotated_exact_probe_ids": [
+          "A_23_P70398",
+          "A_23_P81805",
+          "A_24_P12401",
+          "A_24_P179400"
+        ],
+        "eligible_probe_ids": [
+          "A_23_P70398",
+          "A_23_P81805",
+          "A_24_P12401",
+          "A_24_P179400"
+        ],
+        "c1_pass": true
+      },
+      "KDR": {
+        "annotated_exact_probe_ids": [
+          "A_23_P58419",
+          "A_24_P71973"
+        ],
+        "eligible_probe_ids": [
+          "A_23_P58419",
+          "A_24_P71973"
+        ],
+        "c1_pass": true
+      },
+      "FLT1": {
+        "annotated_exact_probe_ids": [
+          "A_24_P246125",
+          "A_24_P42755",
+          "A_24_P576191"
+        ],
+        "eligible_probe_ids": [
+          "A_24_P246125",
+          "A_24_P42755",
+          "A_24_P576191"
+        ],
+        "c1_pass": true
+      },
+      "NRP1": {
+        "annotated_exact_probe_ids": [
+          "A_23_P86390",
+          "A_24_P135322",
+          "A_24_P59327",
+          "A_24_P928052"
+        ],
+        "eligible_probe_ids": [
+          "A_23_P86390",
+          "A_24_P135322",
+          "A_24_P59327",
+          "A_24_P928052"
+        ],
+        "c1_pass": true
+      },
+      "PGF": {
+        "annotated_exact_probe_ids": [
+          "A_23_P76992"
+        ],
+        "eligible_probe_ids": [
+          "A_23_P76992"
+        ],
+        "c1_pass": true
+      },
+      "ANGPT2": {
+        "annotated_exact_probe_ids": [
+          "A_23_P60079",
+          "A_24_P367900",
+          "A_24_P932435"
+        ],
+        "eligible_probe_ids": [
+          "A_23_P60079",
+          "A_24_P367900",
+          "A_24_P932435"
+        ],
+        "c1_pass": true
+      },
+      "ANGPT1": {
+        "annotated_exact_probe_ids": [
+          "A_23_P216023",
+          "A_23_P431900",
+          "A_24_P60887"
+        ],
+        "eligible_probe_ids": [
+          "A_23_P216023",
+          "A_23_P431900",
+          "A_24_P60887"
+        ],
+        "c1_pass": true
+      },
+      "TIE1": {
+        "annotated_exact_probe_ids": [
+          "A_23_P126416"
+        ],
+        "eligible_probe_ids": [
+          "A_23_P126416"
+        ],
+        "c1_pass": true
+      },
+      "TEK": {
+        "annotated_exact_probe_ids": [
+          "A_23_P374695"
+        ],
+        "eligible_probe_ids": [
+          "A_23_P374695"
+        ],
+        "c1_pass": true
+      },
+      "VWF": {
+        "annotated_exact_probe_ids": [
+          "A_23_P105562",
+          "A_32_P150382"
+        ],
+        "eligible_probe_ids": [
+          "A_23_P105562",
+          "A_32_P150382"
+        ],
+        "c1_pass": true
+      },
+      "CD34": {
+        "annotated_exact_probe_ids": [
+          "A_23_P23829",
+          "A_32_P220798"
+        ],
+        "eligible_probe_ids": [
+          "A_23_P23829",
+          "A_32_P220798"
+        ],
+        "c1_pass": true
+      },
+      "PECAM1": {
+        "annotated_exact_probe_ids": [
+          "A_23_P252471"
+        ],
+        "eligible_probe_ids": [
+          "A_23_P252471"
+        ],
+        "c1_pass": true
+      },
+      "PLVAP": {
+        "annotated_exact_probe_ids": [
+          "A_23_P56328",
+          "A_24_P245589"
+        ],
+        "eligible_probe_ids": [
+          "A_23_P56328",
+          "A_24_P245589"
+        ],
+        "c1_pass": true
+      },
+      "ESM1": {
+        "annotated_exact_probe_ids": [
+          "A_23_P144843",
+          "A_24_P37873"
+        ],
+        "eligible_probe_ids": [
+          "A_23_P144843",
+          "A_24_P37873"
+        ],
+        "c1_pass": true
+      },
+      "AQP1": {
+        "annotated_exact_probe_ids": [
+          "A_23_P19894",
+          "A_23_P372834"
+        ],
+        "eligible_probe_ids": [
+          "A_23_P19894",
+          "A_23_P372834"
+        ],
+        "c1_pass": true
+      },
+      "SERPINE1": {
+        "annotated_exact_probe_ids": [
+          "A_24_P158089",
+          "A_32_P10403"
+        ],
+        "eligible_probe_ids": [
+          "A_24_P158089",
+          "A_32_P10403"
+        ],
+        "c1_pass": true
+      },
+      "THBS1": {
+        "annotated_exact_probe_ids": [
+          "A_23_P206212",
+          "A_24_P142118"
+        ],
+        "eligible_probe_ids": [
+          "A_23_P206212",
+          "A_24_P142118"
+        ],
+        "c1_pass": true
+      },
+      "EDN1": {
+        "annotated_exact_probe_ids": [
+          "A_23_P214821"
+        ],
+        "eligible_probe_ids": [
+          "A_23_P214821"
+        ],
+        "c1_pass": true
+      },
+      "MMP9": {
+        "annotated_exact_probe_ids": [
+          "A_23_P40174"
+        ],
+        "eligible_probe_ids": [
+          "A_23_P40174"
+        ],
+        "c1_pass": true
+      },
+      "ICAM1": {
+        "annotated_exact_probe_ids": [
+          "A_23_P153320"
+        ],
+        "eligible_probe_ids": [
+          "A_23_P153320"
+        ],
+        "c1_pass": true
+      },
+      "VCAM1": {
+        "annotated_exact_probe_ids": [
+          "A_23_P34345"
+        ],
+        "eligible_probe_ids": [
+          "A_23_P34345"
+        ],
+        "c1_pass": true
+      },
+      "STAB2": {
+        "annotated_exact_probe_ids": [
+          "A_23_P162607"
+        ],
+        "eligible_probe_ids": [
+          "A_23_P162607"
+        ],
+        "c1_pass": true
+      },
+      "FCGR2B": {
+        "annotated_exact_probe_ids": [
+          "A_23_P34644",
+          "A_24_P938284"
+        ],
+        "eligible_probe_ids": [
+          "A_23_P34644",
+          "A_24_P938284"
+        ],
+        "c1_pass": true
+      },
+      "LYVE1": {
+        "annotated_exact_probe_ids": [
+          "A_23_P150457"
+        ],
+        "eligible_probe_ids": [
+          "A_23_P150457"
+        ],
+        "c1_pass": true
+      },
+      "CLEC4G": {
+        "annotated_exact_probe_ids": [
+          "A_23_P153390"
+        ],
+        "eligible_probe_ids": [
+          "A_23_P153390"
+        ],
+        "c1_pass": true
+      },
+      "DNASE1L3": {
+        "annotated_exact_probe_ids": [
+          "A_23_P257993"
+        ],
+        "eligible_probe_ids": [
+          "A_23_P257993"
+        ],
+        "c1_pass": true
+      },
+      "NOSTRIN": {
+        "annotated_exact_probe_ids": [
+          "A_23_P79360"
+        ],
+        "eligible_probe_ids": [
+          "A_23_P79360"
+        ],
+        "c1_pass": true
+      },
+      "KLF2": {
+        "annotated_exact_probe_ids": [
+          "A_23_P119196",
+          "A_24_P151305"
+        ],
+        "eligible_probe_ids": [
+          "A_23_P119196",
+          "A_24_P151305"
+        ],
+        "c1_pass": true
+      },
+      "MKI67": {
+        "annotated_exact_probe_ids": [
+          "A_24_P346855"
+        ],
+        "eligible_probe_ids": [
+          "A_24_P346855"
+        ],
+        "c1_pass": true
+      },
+      "TOP2A": {
+        "annotated_exact_probe_ids": [
+          "A_23_P118834"
+        ],
+        "eligible_probe_ids": [
+          "A_23_P118834"
+        ],
+        "c1_pass": true
+      },
+      "PCNA": {
+        "annotated_exact_probe_ids": [
+          "A_23_P28886"
+        ],
+        "eligible_probe_ids": [
+          "A_23_P28886"
+        ],
+        "c1_pass": true
+      },
+      "CCNB1": {
+        "annotated_exact_probe_ids": [
+          "A_23_P122197"
+        ],
+        "eligible_probe_ids": [
+          "A_23_P122197"
+        ],
+        "c1_pass": true
+      },
+      "RPLP0": {
+        "annotated_exact_probe_ids": [
+          "A_23_P204472",
+          "A_32_P116881",
+          "A_32_P184796"
+        ],
+        "eligible_probe_ids": [
+          "A_23_P204472",
+          "A_32_P116881",
+          "A_32_P184796"
+        ],
+        "c1_pass": true
+      },
+      "RPS27A": {
+        "annotated_exact_probe_ids": [
+          "A_23_P79732",
+          "A_32_P24581"
+        ],
+        "eligible_probe_ids": [
+          "A_23_P79732",
+          "A_32_P24581"
+        ],
+        "c1_pass": true
+      },
+      "RPL13A": {
+        "annotated_exact_probe_ids": [
+          "A_23_P90143",
+          "A_24_P272061",
+          "A_32_P92295"
+        ],
+        "eligible_probe_ids": [
+          "A_23_P90143",
+          "A_24_P272061",
+          "A_32_P92295"
+        ],
+        "c1_pass": true
+      },
+      "ACTB": {
+        "annotated_exact_probe_ids": [
+          "A_23_P135769",
+          "A_23_P31323",
+          "A_24_P226554",
+          "A_32_P137939"
+        ],
+        "eligible_probe_ids": [
+          "A_23_P135769",
+          "A_23_P31323",
+          "A_24_P226554",
+          "A_32_P137939"
+        ],
+        "c1_pass": true
+      }
+    }
+  },
+  "cohorts": {
+    "HLiCA_confirmed_EC": {
+      "donor_id_n": 103,
+      "cells_n": 57358,
+      "exact_symbol_features_n": 32614,
+      "author_subgroups": {
+        "Central Venous LSEC": {
+          "donor_n": 95,
+          "cell_n": 8220
+        },
+        "Hepatic Artery": {
+          "donor_n": 91,
+          "cell_n": 20453
+        },
+        "LSEC": {
+          "donor_n": 15,
+          "cell_n": 1431
+        },
+        "Periportal LSEC": {
+          "donor_n": 100,
+          "cell_n": 19806
+        },
+        "Portal Vein": {
+          "donor_n": 91,
+          "cell_n": 4363
+        },
+        "Vascular Endothelial Cell": {
+          "donor_n": 91,
+          "cell_n": 3085
+        }
+      },
+      "LSEC_periportal_or_central_donors_n": 103,
+      "non_sinusoidal_EC_donors_n": 96,
+      "paired_LSEC_vs_non_sinusoidal_donors_n": 96,
+      "all_EC_with_nonzero_pseudobulk_library_n": 103,
+      "pseudobulk": "Sum raw counts by donor_id and author subtype with library over all assayed genes, pool subtype counts within each bed, transform log2(CPM + 1). Direction is paired donor mean difference on intersecting donors only, no tests. Broad LSEC label excluded from both primary comparison groups and included in all-EC reference. All cells in source labeled Healthy/normal."
+    },
+    "GSE104645": {
+      "unique_patient_labels_n": 193,
+      "first_line_any_explicit_oxaliplatin": {
+        "n": 120,
+        "response_other_or_missing": 7
+      }
+    }
+  },
+  "hlica_umap_bin_geometry": [
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 0.25,
+      "UMAP_2": -3.75,
+      "UMAP_1_lower": -0.5,
+      "UMAP_1_upper": 1.0,
+      "UMAP_2_lower": -5.5,
+      "UMAP_2_upper": -2.0
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 0.0,
+      "UMAP_2": -1.75,
+      "UMAP_1_lower": -1.0,
+      "UMAP_1_upper": 1.0,
+      "UMAP_2_lower": -2.0,
+      "UMAP_2_upper": -1.5
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -1.25,
+      "UMAP_2": -1.25,
+      "UMAP_1_lower": -3.0,
+      "UMAP_1_upper": 0.5,
+      "UMAP_2_lower": -1.5,
+      "UMAP_2_upper": -1.0
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 0.75,
+      "UMAP_2": -1.25,
+      "UMAP_1_lower": 0.5,
+      "UMAP_1_upper": 1.0,
+      "UMAP_2_lower": -1.5,
+      "UMAP_2_upper": -1.0
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 1.25,
+      "UMAP_2": -3.5,
+      "UMAP_1_lower": 1.0,
+      "UMAP_1_upper": 1.5,
+      "UMAP_2_lower": -5.5,
+      "UMAP_2_upper": -1.5
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 1.25,
+      "UMAP_2": -1.25,
+      "UMAP_1_lower": 1.0,
+      "UMAP_1_upper": 1.5,
+      "UMAP_2_lower": -1.5,
+      "UMAP_2_upper": -1.0
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -1.75,
+      "UMAP_2": -0.5,
+      "UMAP_1_lower": -3.5,
+      "UMAP_1_upper": 0.0,
+      "UMAP_2_lower": -1.0,
+      "UMAP_2_upper": 0.0
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 0.25,
+      "UMAP_2": -0.5,
+      "UMAP_1_lower": 0.0,
+      "UMAP_1_upper": 0.5,
+      "UMAP_2_lower": -1.0,
+      "UMAP_2_upper": 0.0
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 0.75,
+      "UMAP_2": -0.75,
+      "UMAP_1_lower": 0.5,
+      "UMAP_1_upper": 1.0,
+      "UMAP_2_lower": -1.0,
+      "UMAP_2_upper": -0.5
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 0.75,
+      "UMAP_2": -0.25,
+      "UMAP_1_lower": 0.5,
+      "UMAP_1_upper": 1.0,
+      "UMAP_2_lower": -0.5,
+      "UMAP_2_upper": 0.0
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 1.25,
+      "UMAP_2": -0.75,
+      "UMAP_1_lower": 1.0,
+      "UMAP_1_upper": 1.5,
+      "UMAP_2_lower": -1.0,
+      "UMAP_2_upper": -0.5
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 1.25,
+      "UMAP_2": -0.25,
+      "UMAP_1_lower": 1.0,
+      "UMAP_1_upper": 1.5,
+      "UMAP_2_lower": -0.5,
+      "UMAP_2_upper": 0.0
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 2.0,
+      "UMAP_2": -2.75,
+      "UMAP_1_lower": 1.5,
+      "UMAP_1_upper": 2.5,
+      "UMAP_2_lower": -3.5,
+      "UMAP_2_upper": -2.0
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 1.75,
+      "UMAP_2": -1.75,
+      "UMAP_1_lower": 1.5,
+      "UMAP_1_upper": 2.0,
+      "UMAP_2_lower": -2.0,
+      "UMAP_2_upper": -1.5
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 2.25,
+      "UMAP_2": -1.75,
+      "UMAP_1_lower": 2.0,
+      "UMAP_1_upper": 2.5,
+      "UMAP_2_lower": -2.0,
+      "UMAP_2_upper": -1.5
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 1.75,
+      "UMAP_2": -1.25,
+      "UMAP_1_lower": 1.5,
+      "UMAP_1_upper": 2.0,
+      "UMAP_2_lower": -1.5,
+      "UMAP_2_upper": -1.0
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 2.25,
+      "UMAP_2": -1.25,
+      "UMAP_1_lower": 2.0,
+      "UMAP_1_upper": 2.5,
+      "UMAP_2_lower": -1.5,
+      "UMAP_2_upper": -1.0
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 1.75,
+      "UMAP_2": -0.75,
+      "UMAP_1_lower": 1.5,
+      "UMAP_1_upper": 2.0,
+      "UMAP_2_lower": -1.0,
+      "UMAP_2_upper": -0.5
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 2.25,
+      "UMAP_2": -0.75,
+      "UMAP_1_lower": 2.0,
+      "UMAP_1_upper": 2.5,
+      "UMAP_2_lower": -1.0,
+      "UMAP_2_upper": -0.5
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 1.75,
+      "UMAP_2": -0.25,
+      "UMAP_1_lower": 1.5,
+      "UMAP_1_upper": 2.0,
+      "UMAP_2_lower": -0.5,
+      "UMAP_2_upper": 0.0
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 2.25,
+      "UMAP_2": -0.25,
+      "UMAP_1_lower": 2.0,
+      "UMAP_1_upper": 2.5,
+      "UMAP_2_lower": -0.5,
+      "UMAP_2_upper": 0.0
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -2.25,
+      "UMAP_2": 0.75,
+      "UMAP_1_lower": -4.0,
+      "UMAP_1_upper": -0.5,
+      "UMAP_2_lower": 0.0,
+      "UMAP_2_upper": 1.5
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -0.25,
+      "UMAP_2": 0.5,
+      "UMAP_1_lower": -0.5,
+      "UMAP_1_upper": 0.0,
+      "UMAP_2_lower": 0.0,
+      "UMAP_2_upper": 1.0
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -0.25,
+      "UMAP_2": 1.25,
+      "UMAP_1_lower": -0.5,
+      "UMAP_1_upper": 0.0,
+      "UMAP_2_lower": 1.0,
+      "UMAP_2_upper": 1.5
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 0.25,
+      "UMAP_2": 0.25,
+      "UMAP_1_lower": 0.0,
+      "UMAP_1_upper": 0.5,
+      "UMAP_2_lower": 0.0,
+      "UMAP_2_upper": 0.5
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 0.25,
+      "UMAP_2": 0.75,
+      "UMAP_1_lower": 0.0,
+      "UMAP_1_upper": 0.5,
+      "UMAP_2_lower": 0.5,
+      "UMAP_2_upper": 1.0
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 0.25,
+      "UMAP_2": 1.25,
+      "UMAP_1_lower": 0.0,
+      "UMAP_1_upper": 0.5,
+      "UMAP_2_lower": 1.0,
+      "UMAP_2_upper": 1.5
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 0.75,
+      "UMAP_2": 0.25,
+      "UMAP_1_lower": 0.5,
+      "UMAP_1_upper": 1.0,
+      "UMAP_2_lower": 0.0,
+      "UMAP_2_upper": 0.5
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 0.75,
+      "UMAP_2": 0.75,
+      "UMAP_1_lower": 0.5,
+      "UMAP_1_upper": 1.0,
+      "UMAP_2_lower": 0.5,
+      "UMAP_2_upper": 1.0
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 0.75,
+      "UMAP_2": 1.25,
+      "UMAP_1_lower": 0.5,
+      "UMAP_1_upper": 1.0,
+      "UMAP_2_lower": 1.0,
+      "UMAP_2_upper": 1.5
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 1.25,
+      "UMAP_2": 0.25,
+      "UMAP_1_lower": 1.0,
+      "UMAP_1_upper": 1.5,
+      "UMAP_2_lower": 0.0,
+      "UMAP_2_upper": 0.5
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 1.25,
+      "UMAP_2": 0.75,
+      "UMAP_1_lower": 1.0,
+      "UMAP_1_upper": 1.5,
+      "UMAP_2_lower": 0.5,
+      "UMAP_2_upper": 1.0
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 1.25,
+      "UMAP_2": 1.25,
+      "UMAP_1_lower": 1.0,
+      "UMAP_1_upper": 1.5,
+      "UMAP_2_lower": 1.0,
+      "UMAP_2_upper": 1.5
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 1.75,
+      "UMAP_2": 0.25,
+      "UMAP_1_lower": 1.5,
+      "UMAP_1_upper": 2.0,
+      "UMAP_2_lower": 0.0,
+      "UMAP_2_upper": 0.5
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 2.25,
+      "UMAP_2": 0.25,
+      "UMAP_1_lower": 2.0,
+      "UMAP_1_upper": 2.5,
+      "UMAP_2_lower": 0.0,
+      "UMAP_2_upper": 0.5
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 1.75,
+      "UMAP_2": 0.75,
+      "UMAP_1_lower": 1.5,
+      "UMAP_1_upper": 2.0,
+      "UMAP_2_lower": 0.5,
+      "UMAP_2_upper": 1.0
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 1.75,
+      "UMAP_2": 1.25,
+      "UMAP_1_lower": 1.5,
+      "UMAP_1_upper": 2.0,
+      "UMAP_2_lower": 1.0,
+      "UMAP_2_upper": 1.5
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 2.25,
+      "UMAP_2": 0.75,
+      "UMAP_1_lower": 2.0,
+      "UMAP_1_upper": 2.5,
+      "UMAP_2_lower": 0.5,
+      "UMAP_2_upper": 1.0
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 2.25,
+      "UMAP_2": 1.25,
+      "UMAP_1_lower": 2.0,
+      "UMAP_1_upper": 2.5,
+      "UMAP_2_lower": 1.0,
+      "UMAP_2_upper": 1.5
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 2.75,
+      "UMAP_2": -2.5,
+      "UMAP_1_lower": 2.5,
+      "UMAP_1_upper": 3.0,
+      "UMAP_2_lower": -3.0,
+      "UMAP_2_upper": -2.0
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 2.75,
+      "UMAP_2": -1.75,
+      "UMAP_1_lower": 2.5,
+      "UMAP_1_upper": 3.0,
+      "UMAP_2_lower": -2.0,
+      "UMAP_2_upper": -1.5
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 2.75,
+      "UMAP_2": -1.25,
+      "UMAP_1_lower": 2.5,
+      "UMAP_1_upper": 3.0,
+      "UMAP_2_lower": -1.5,
+      "UMAP_2_upper": -1.0
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 3.5,
+      "UMAP_2": -2.25,
+      "UMAP_1_lower": 3.0,
+      "UMAP_1_upper": 4.0,
+      "UMAP_2_lower": -3.0,
+      "UMAP_2_upper": -1.5
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 3.25,
+      "UMAP_2": -1.25,
+      "UMAP_1_lower": 3.0,
+      "UMAP_1_upper": 3.5,
+      "UMAP_2_lower": -1.5,
+      "UMAP_2_upper": -1.0
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 4.0,
+      "UMAP_2": -1.25,
+      "UMAP_1_lower": 3.5,
+      "UMAP_1_upper": 4.5,
+      "UMAP_2_lower": -1.5,
+      "UMAP_2_upper": -1.0
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 2.75,
+      "UMAP_2": -0.75,
+      "UMAP_1_lower": 2.5,
+      "UMAP_1_upper": 3.0,
+      "UMAP_2_lower": -1.0,
+      "UMAP_2_upper": -0.5
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 2.75,
+      "UMAP_2": -0.25,
+      "UMAP_1_lower": 2.5,
+      "UMAP_1_upper": 3.0,
+      "UMAP_2_lower": -0.5,
+      "UMAP_2_upper": 0.0
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 3.25,
+      "UMAP_2": -0.75,
+      "UMAP_1_lower": 3.0,
+      "UMAP_1_upper": 3.5,
+      "UMAP_2_lower": -1.0,
+      "UMAP_2_upper": -0.5
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 3.25,
+      "UMAP_2": -0.25,
+      "UMAP_1_lower": 3.0,
+      "UMAP_1_upper": 3.5,
+      "UMAP_2_lower": -0.5,
+      "UMAP_2_upper": 0.0
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 3.75,
+      "UMAP_2": -0.75,
+      "UMAP_1_lower": 3.5,
+      "UMAP_1_upper": 4.0,
+      "UMAP_2_lower": -1.0,
+      "UMAP_2_upper": -0.5
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 3.75,
+      "UMAP_2": -0.25,
+      "UMAP_1_lower": 3.5,
+      "UMAP_1_upper": 4.0,
+      "UMAP_2_lower": -0.5,
+      "UMAP_2_upper": 0.0
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 4.5,
+      "UMAP_2": -0.5,
+      "UMAP_1_lower": 4.0,
+      "UMAP_1_upper": 5.0,
+      "UMAP_2_lower": -1.0,
+      "UMAP_2_upper": 0.0
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 2.75,
+      "UMAP_2": 0.25,
+      "UMAP_1_lower": 2.5,
+      "UMAP_1_upper": 3.0,
+      "UMAP_2_lower": 0.0,
+      "UMAP_2_upper": 0.5
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 2.75,
+      "UMAP_2": 0.75,
+      "UMAP_1_lower": 2.5,
+      "UMAP_1_upper": 3.0,
+      "UMAP_2_lower": 0.5,
+      "UMAP_2_upper": 1.0
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 2.75,
+      "UMAP_2": 1.25,
+      "UMAP_1_lower": 2.5,
+      "UMAP_1_upper": 3.0,
+      "UMAP_2_lower": 1.0,
+      "UMAP_2_upper": 1.5
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 3.25,
+      "UMAP_2": 0.25,
+      "UMAP_1_lower": 3.0,
+      "UMAP_1_upper": 3.5,
+      "UMAP_2_lower": 0.0,
+      "UMAP_2_upper": 0.5
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 3.25,
+      "UMAP_2": 0.75,
+      "UMAP_1_lower": 3.0,
+      "UMAP_1_upper": 3.5,
+      "UMAP_2_lower": 0.5,
+      "UMAP_2_upper": 1.0
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 3.25,
+      "UMAP_2": 1.25,
+      "UMAP_1_lower": 3.0,
+      "UMAP_1_upper": 3.5,
+      "UMAP_2_lower": 1.0,
+      "UMAP_2_upper": 1.5
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 3.75,
+      "UMAP_2": 0.25,
+      "UMAP_1_lower": 3.5,
+      "UMAP_1_upper": 4.0,
+      "UMAP_2_lower": 0.0,
+      "UMAP_2_upper": 0.5
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 3.75,
+      "UMAP_2": 0.75,
+      "UMAP_1_lower": 3.5,
+      "UMAP_1_upper": 4.0,
+      "UMAP_2_lower": 0.5,
+      "UMAP_2_upper": 1.0
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 3.75,
+      "UMAP_2": 1.25,
+      "UMAP_1_lower": 3.5,
+      "UMAP_1_upper": 4.0,
+      "UMAP_2_lower": 1.0,
+      "UMAP_2_upper": 1.5
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 4.5,
+      "UMAP_2": 0.25,
+      "UMAP_1_lower": 4.0,
+      "UMAP_1_upper": 5.0,
+      "UMAP_2_lower": 0.0,
+      "UMAP_2_upper": 0.5
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 4.5,
+      "UMAP_2": 0.75,
+      "UMAP_1_lower": 4.0,
+      "UMAP_1_upper": 5.0,
+      "UMAP_2_lower": 0.5,
+      "UMAP_2_upper": 1.0
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 4.5,
+      "UMAP_2": 1.25,
+      "UMAP_1_lower": 4.0,
+      "UMAP_1_upper": 5.0,
+      "UMAP_2_lower": 1.0,
+      "UMAP_2_upper": 1.5
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -0.75,
+      "UMAP_2": 2.0,
+      "UMAP_1_lower": -1.5,
+      "UMAP_1_upper": 0.0,
+      "UMAP_2_lower": 1.5,
+      "UMAP_2_upper": 2.5
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 0.25,
+      "UMAP_2": 2.0,
+      "UMAP_1_lower": 0.0,
+      "UMAP_1_upper": 0.5,
+      "UMAP_2_lower": 1.5,
+      "UMAP_2_upper": 2.5
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 0.75,
+      "UMAP_2": 1.75,
+      "UMAP_1_lower": 0.5,
+      "UMAP_1_upper": 1.0,
+      "UMAP_2_lower": 1.5,
+      "UMAP_2_upper": 2.0
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 0.75,
+      "UMAP_2": 2.25,
+      "UMAP_1_lower": 0.5,
+      "UMAP_1_upper": 1.0,
+      "UMAP_2_lower": 2.0,
+      "UMAP_2_upper": 2.5
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 1.25,
+      "UMAP_2": 1.75,
+      "UMAP_1_lower": 1.0,
+      "UMAP_1_upper": 1.5,
+      "UMAP_2_lower": 1.5,
+      "UMAP_2_upper": 2.0
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 1.25,
+      "UMAP_2": 2.25,
+      "UMAP_1_lower": 1.0,
+      "UMAP_1_upper": 1.5,
+      "UMAP_2_lower": 2.0,
+      "UMAP_2_upper": 2.5
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 1.75,
+      "UMAP_2": 1.75,
+      "UMAP_1_lower": 1.5,
+      "UMAP_1_upper": 2.0,
+      "UMAP_2_lower": 1.5,
+      "UMAP_2_upper": 2.0
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 1.75,
+      "UMAP_2": 2.25,
+      "UMAP_1_lower": 1.5,
+      "UMAP_1_upper": 2.0,
+      "UMAP_2_lower": 2.0,
+      "UMAP_2_upper": 2.5
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 2.25,
+      "UMAP_2": 1.75,
+      "UMAP_1_lower": 2.0,
+      "UMAP_1_upper": 2.5,
+      "UMAP_2_lower": 1.5,
+      "UMAP_2_upper": 2.0
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 2.25,
+      "UMAP_2": 2.25,
+      "UMAP_1_lower": 2.0,
+      "UMAP_1_upper": 2.5,
+      "UMAP_2_lower": 2.0,
+      "UMAP_2_upper": 2.5
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 2.75,
+      "UMAP_2": 1.75,
+      "UMAP_1_lower": 2.5,
+      "UMAP_1_upper": 3.0,
+      "UMAP_2_lower": 1.5,
+      "UMAP_2_upper": 2.0
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 2.75,
+      "UMAP_2": 2.25,
+      "UMAP_1_lower": 2.5,
+      "UMAP_1_upper": 3.0,
+      "UMAP_2_lower": 2.0,
+      "UMAP_2_upper": 2.5
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -0.5,
+      "UMAP_2": 2.75,
+      "UMAP_1_lower": -1.5,
+      "UMAP_1_upper": 0.5,
+      "UMAP_2_lower": 2.5,
+      "UMAP_2_upper": 3.0
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 0.0,
+      "UMAP_2": 3.25,
+      "UMAP_1_lower": -0.5,
+      "UMAP_1_upper": 0.5,
+      "UMAP_2_lower": 3.0,
+      "UMAP_2_upper": 3.5
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 0.75,
+      "UMAP_2": 2.75,
+      "UMAP_1_lower": 0.5,
+      "UMAP_1_upper": 1.0,
+      "UMAP_2_lower": 2.5,
+      "UMAP_2_upper": 3.0
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 0.75,
+      "UMAP_2": 3.25,
+      "UMAP_1_lower": 0.5,
+      "UMAP_1_upper": 1.0,
+      "UMAP_2_lower": 3.0,
+      "UMAP_2_upper": 3.5
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 0.25,
+      "UMAP_2": 3.75,
+      "UMAP_1_lower": -0.5,
+      "UMAP_1_upper": 1.0,
+      "UMAP_2_lower": 3.5,
+      "UMAP_2_upper": 4.0
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -0.25,
+      "UMAP_2": 4.75,
+      "UMAP_1_lower": -1.5,
+      "UMAP_1_upper": 1.0,
+      "UMAP_2_lower": 4.0,
+      "UMAP_2_upper": 5.5
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 1.25,
+      "UMAP_2": 2.75,
+      "UMAP_1_lower": 1.0,
+      "UMAP_1_upper": 1.5,
+      "UMAP_2_lower": 2.5,
+      "UMAP_2_upper": 3.0
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 1.25,
+      "UMAP_2": 3.25,
+      "UMAP_1_lower": 1.0,
+      "UMAP_1_upper": 1.5,
+      "UMAP_2_lower": 3.0,
+      "UMAP_2_upper": 3.5
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 1.25,
+      "UMAP_2": 3.75,
+      "UMAP_1_lower": 1.0,
+      "UMAP_1_upper": 1.5,
+      "UMAP_2_lower": 3.5,
+      "UMAP_2_upper": 4.0
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 1.25,
+      "UMAP_2": 4.25,
+      "UMAP_1_lower": 1.0,
+      "UMAP_1_upper": 1.5,
+      "UMAP_2_lower": 4.0,
+      "UMAP_2_upper": 4.5
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 1.25,
+      "UMAP_2": 5.0,
+      "UMAP_1_lower": 1.0,
+      "UMAP_1_upper": 1.5,
+      "UMAP_2_lower": 4.5,
+      "UMAP_2_upper": 5.5
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 1.75,
+      "UMAP_2": 2.75,
+      "UMAP_1_lower": 1.5,
+      "UMAP_1_upper": 2.0,
+      "UMAP_2_lower": 2.5,
+      "UMAP_2_upper": 3.0
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 2.25,
+      "UMAP_2": 2.75,
+      "UMAP_1_lower": 2.0,
+      "UMAP_1_upper": 2.5,
+      "UMAP_2_lower": 2.5,
+      "UMAP_2_upper": 3.0
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 1.75,
+      "UMAP_2": 3.25,
+      "UMAP_1_lower": 1.5,
+      "UMAP_1_upper": 2.0,
+      "UMAP_2_lower": 3.0,
+      "UMAP_2_upper": 3.5
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 2.25,
+      "UMAP_2": 3.25,
+      "UMAP_1_lower": 2.0,
+      "UMAP_1_upper": 2.5,
+      "UMAP_2_lower": 3.0,
+      "UMAP_2_upper": 3.5
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 2.0,
+      "UMAP_2": 3.75,
+      "UMAP_1_lower": 1.5,
+      "UMAP_1_upper": 2.5,
+      "UMAP_2_lower": 3.5,
+      "UMAP_2_upper": 4.0
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 2.0,
+      "UMAP_2": 5.25,
+      "UMAP_1_lower": 1.5,
+      "UMAP_1_upper": 2.5,
+      "UMAP_2_lower": 4.0,
+      "UMAP_2_upper": 6.5
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 2.75,
+      "UMAP_2": 2.75,
+      "UMAP_1_lower": 2.5,
+      "UMAP_1_upper": 3.0,
+      "UMAP_2_lower": 2.5,
+      "UMAP_2_upper": 3.0
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 2.75,
+      "UMAP_2": 3.25,
+      "UMAP_1_lower": 2.5,
+      "UMAP_1_upper": 3.0,
+      "UMAP_2_lower": 3.0,
+      "UMAP_2_upper": 3.5
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 2.75,
+      "UMAP_2": 4.75,
+      "UMAP_1_lower": 2.5,
+      "UMAP_1_upper": 3.0,
+      "UMAP_2_lower": 3.5,
+      "UMAP_2_upper": 6.0
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 3.25,
+      "UMAP_2": 1.75,
+      "UMAP_1_lower": 3.0,
+      "UMAP_1_upper": 3.5,
+      "UMAP_2_lower": 1.5,
+      "UMAP_2_upper": 2.0
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 3.25,
+      "UMAP_2": 2.25,
+      "UMAP_1_lower": 3.0,
+      "UMAP_1_upper": 3.5,
+      "UMAP_2_lower": 2.0,
+      "UMAP_2_upper": 2.5
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 3.75,
+      "UMAP_2": 1.75,
+      "UMAP_1_lower": 3.5,
+      "UMAP_1_upper": 4.0,
+      "UMAP_2_lower": 1.5,
+      "UMAP_2_upper": 2.0
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 3.75,
+      "UMAP_2": 2.25,
+      "UMAP_1_lower": 3.5,
+      "UMAP_1_upper": 4.0,
+      "UMAP_2_lower": 2.0,
+      "UMAP_2_upper": 2.5
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 4.25,
+      "UMAP_2": 1.75,
+      "UMAP_1_lower": 4.0,
+      "UMAP_1_upper": 4.5,
+      "UMAP_2_lower": 1.5,
+      "UMAP_2_upper": 2.0
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 4.25,
+      "UMAP_2": 2.25,
+      "UMAP_1_lower": 4.0,
+      "UMAP_1_upper": 4.5,
+      "UMAP_2_lower": 2.0,
+      "UMAP_2_upper": 2.5
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 4.75,
+      "UMAP_2": 2.0,
+      "UMAP_1_lower": 4.5,
+      "UMAP_1_upper": 5.0,
+      "UMAP_2_lower": 1.5,
+      "UMAP_2_upper": 2.5
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 3.25,
+      "UMAP_2": 2.75,
+      "UMAP_1_lower": 3.0,
+      "UMAP_1_upper": 3.5,
+      "UMAP_2_lower": 2.5,
+      "UMAP_2_upper": 3.0
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 3.75,
+      "UMAP_2": 2.75,
+      "UMAP_1_lower": 3.5,
+      "UMAP_1_upper": 4.0,
+      "UMAP_2_lower": 2.5,
+      "UMAP_2_upper": 3.0
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 4.25,
+      "UMAP_2": 2.75,
+      "UMAP_1_lower": 4.0,
+      "UMAP_1_upper": 4.5,
+      "UMAP_2_lower": 2.5,
+      "UMAP_2_upper": 3.0
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 4.75,
+      "UMAP_2": 2.75,
+      "UMAP_1_lower": 4.5,
+      "UMAP_1_upper": 5.0,
+      "UMAP_2_lower": 2.5,
+      "UMAP_2_upper": 3.0
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 3.25,
+      "UMAP_2": 3.25,
+      "UMAP_1_lower": 3.0,
+      "UMAP_1_upper": 3.5,
+      "UMAP_2_lower": 3.0,
+      "UMAP_2_upper": 3.5
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 3.75,
+      "UMAP_2": 3.25,
+      "UMAP_1_lower": 3.5,
+      "UMAP_1_upper": 4.0,
+      "UMAP_2_lower": 3.0,
+      "UMAP_2_upper": 3.5
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 4.5,
+      "UMAP_2": 3.25,
+      "UMAP_1_lower": 4.0,
+      "UMAP_1_upper": 5.0,
+      "UMAP_2_lower": 3.0,
+      "UMAP_2_upper": 3.5
+    },
+    {
+      "author_cell_type": "Central Venous LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 4.0,
+      "UMAP_2": 4.75,
+      "UMAP_1_lower": 3.0,
+      "UMAP_1_upper": 5.0,
+      "UMAP_2_lower": 3.5,
+      "UMAP_2_upper": 6.0
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -4.75,
+      "UMAP_2": -7.25,
+      "UMAP_1_lower": -5.0,
+      "UMAP_1_upper": -4.5,
+      "UMAP_2_lower": -7.5,
+      "UMAP_2_upper": -7.0
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -4.25,
+      "UMAP_2": -7.75,
+      "UMAP_1_lower": -4.5,
+      "UMAP_1_upper": -4.0,
+      "UMAP_2_lower": -8.0,
+      "UMAP_2_upper": -7.5
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -4.25,
+      "UMAP_2": -7.25,
+      "UMAP_1_lower": -4.5,
+      "UMAP_1_upper": -4.0,
+      "UMAP_2_lower": -7.5,
+      "UMAP_2_upper": -7.0
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -3.75,
+      "UMAP_2": -8.0,
+      "UMAP_1_lower": -4.0,
+      "UMAP_1_upper": -3.5,
+      "UMAP_2_lower": -8.5,
+      "UMAP_2_upper": -7.5
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -3.75,
+      "UMAP_2": -7.25,
+      "UMAP_1_lower": -4.0,
+      "UMAP_1_upper": -3.5,
+      "UMAP_2_lower": -7.5,
+      "UMAP_2_upper": -7.0
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -5.0,
+      "UMAP_2": -6.75,
+      "UMAP_1_lower": -5.5,
+      "UMAP_1_upper": -4.5,
+      "UMAP_2_lower": -7.0,
+      "UMAP_2_upper": -6.5
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -4.75,
+      "UMAP_2": -6.25,
+      "UMAP_1_lower": -5.0,
+      "UMAP_1_upper": -4.5,
+      "UMAP_2_lower": -6.5,
+      "UMAP_2_upper": -6.0
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -4.25,
+      "UMAP_2": -6.75,
+      "UMAP_1_lower": -4.5,
+      "UMAP_1_upper": -4.0,
+      "UMAP_2_lower": -7.0,
+      "UMAP_2_upper": -6.5
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -3.75,
+      "UMAP_2": -6.75,
+      "UMAP_1_lower": -4.0,
+      "UMAP_1_upper": -3.5,
+      "UMAP_2_lower": -7.0,
+      "UMAP_2_upper": -6.5
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -4.25,
+      "UMAP_2": -6.0,
+      "UMAP_1_lower": -4.5,
+      "UMAP_1_upper": -4.0,
+      "UMAP_2_lower": -6.5,
+      "UMAP_2_upper": -5.5
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -3.75,
+      "UMAP_2": -6.25,
+      "UMAP_1_lower": -4.0,
+      "UMAP_1_upper": -3.5,
+      "UMAP_2_lower": -6.5,
+      "UMAP_2_upper": -6.0
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -3.75,
+      "UMAP_2": -5.75,
+      "UMAP_1_lower": -4.0,
+      "UMAP_1_upper": -3.5,
+      "UMAP_2_lower": -6.0,
+      "UMAP_2_upper": -5.5
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -3.25,
+      "UMAP_2": -8.25,
+      "UMAP_1_lower": -3.5,
+      "UMAP_1_upper": -3.0,
+      "UMAP_2_lower": -8.5,
+      "UMAP_2_upper": -8.0
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -3.25,
+      "UMAP_2": -7.75,
+      "UMAP_1_lower": -3.5,
+      "UMAP_1_upper": -3.0,
+      "UMAP_2_lower": -8.0,
+      "UMAP_2_upper": -7.5
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -2.75,
+      "UMAP_2": -8.25,
+      "UMAP_1_lower": -3.0,
+      "UMAP_1_upper": -2.5,
+      "UMAP_2_lower": -8.5,
+      "UMAP_2_upper": -8.0
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -2.75,
+      "UMAP_2": -7.75,
+      "UMAP_1_lower": -3.0,
+      "UMAP_1_upper": -2.5,
+      "UMAP_2_lower": -8.0,
+      "UMAP_2_upper": -7.5
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -3.25,
+      "UMAP_2": -7.25,
+      "UMAP_1_lower": -3.5,
+      "UMAP_1_upper": -3.0,
+      "UMAP_2_lower": -7.5,
+      "UMAP_2_upper": -7.0
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -2.75,
+      "UMAP_2": -7.25,
+      "UMAP_1_lower": -3.0,
+      "UMAP_1_upper": -2.5,
+      "UMAP_2_lower": -7.5,
+      "UMAP_2_upper": -7.0
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -3.25,
+      "UMAP_2": -6.75,
+      "UMAP_1_lower": -3.5,
+      "UMAP_1_upper": -3.0,
+      "UMAP_2_lower": -7.0,
+      "UMAP_2_upper": -6.5
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -2.75,
+      "UMAP_2": -6.75,
+      "UMAP_1_lower": -3.0,
+      "UMAP_1_upper": -2.5,
+      "UMAP_2_lower": -7.0,
+      "UMAP_2_upper": -6.5
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -3.25,
+      "UMAP_2": -6.0,
+      "UMAP_1_lower": -3.5,
+      "UMAP_1_upper": -3.0,
+      "UMAP_2_lower": -6.5,
+      "UMAP_2_upper": -5.5
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -2.75,
+      "UMAP_2": -6.25,
+      "UMAP_1_lower": -3.0,
+      "UMAP_1_upper": -2.5,
+      "UMAP_2_lower": -6.5,
+      "UMAP_2_upper": -6.0
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -2.75,
+      "UMAP_2": -5.75,
+      "UMAP_1_lower": -3.0,
+      "UMAP_1_upper": -2.5,
+      "UMAP_2_lower": -6.0,
+      "UMAP_2_upper": -5.5
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -2.25,
+      "UMAP_2": -8.25,
+      "UMAP_1_lower": -2.5,
+      "UMAP_1_upper": -2.0,
+      "UMAP_2_lower": -8.5,
+      "UMAP_2_upper": -8.0
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -2.25,
+      "UMAP_2": -7.75,
+      "UMAP_1_lower": -2.5,
+      "UMAP_1_upper": -2.0,
+      "UMAP_2_lower": -8.0,
+      "UMAP_2_upper": -7.5
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -1.75,
+      "UMAP_2": -8.25,
+      "UMAP_1_lower": -2.0,
+      "UMAP_1_upper": -1.5,
+      "UMAP_2_lower": -8.5,
+      "UMAP_2_upper": -8.0
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -1.75,
+      "UMAP_2": -7.75,
+      "UMAP_1_lower": -2.0,
+      "UMAP_1_upper": -1.5,
+      "UMAP_2_lower": -8.0,
+      "UMAP_2_upper": -7.5
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -2.25,
+      "UMAP_2": -7.25,
+      "UMAP_1_lower": -2.5,
+      "UMAP_1_upper": -2.0,
+      "UMAP_2_lower": -7.5,
+      "UMAP_2_upper": -7.0
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -1.75,
+      "UMAP_2": -7.25,
+      "UMAP_1_lower": -2.0,
+      "UMAP_1_upper": -1.5,
+      "UMAP_2_lower": -7.5,
+      "UMAP_2_upper": -7.0
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -2.25,
+      "UMAP_2": -6.75,
+      "UMAP_1_lower": -2.5,
+      "UMAP_1_upper": -2.0,
+      "UMAP_2_lower": -7.0,
+      "UMAP_2_upper": -6.5
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -2.25,
+      "UMAP_2": -6.25,
+      "UMAP_1_lower": -2.5,
+      "UMAP_1_upper": -2.0,
+      "UMAP_2_lower": -6.5,
+      "UMAP_2_upper": -6.0
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -1.75,
+      "UMAP_2": -6.75,
+      "UMAP_1_lower": -2.0,
+      "UMAP_1_upper": -1.5,
+      "UMAP_2_lower": -7.0,
+      "UMAP_2_upper": -6.5
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -1.75,
+      "UMAP_2": -6.25,
+      "UMAP_1_lower": -2.0,
+      "UMAP_1_upper": -1.5,
+      "UMAP_2_lower": -6.5,
+      "UMAP_2_upper": -6.0
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -2.25,
+      "UMAP_2": -5.75,
+      "UMAP_1_lower": -2.5,
+      "UMAP_1_upper": -2.0,
+      "UMAP_2_lower": -6.0,
+      "UMAP_2_upper": -5.5
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -1.75,
+      "UMAP_2": -5.75,
+      "UMAP_1_lower": -2.0,
+      "UMAP_1_upper": -1.5,
+      "UMAP_2_lower": -6.0,
+      "UMAP_2_upper": -5.5
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -1.25,
+      "UMAP_2": -8.25,
+      "UMAP_1_lower": -1.5,
+      "UMAP_1_upper": -1.0,
+      "UMAP_2_lower": -8.5,
+      "UMAP_2_upper": -8.0
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -1.25,
+      "UMAP_2": -7.75,
+      "UMAP_1_lower": -1.5,
+      "UMAP_1_upper": -1.0,
+      "UMAP_2_lower": -8.0,
+      "UMAP_2_upper": -7.5
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -0.75,
+      "UMAP_2": -8.0,
+      "UMAP_1_lower": -1.0,
+      "UMAP_1_upper": -0.5,
+      "UMAP_2_lower": -8.5,
+      "UMAP_2_upper": -7.5
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -0.25,
+      "UMAP_2": -7.75,
+      "UMAP_1_lower": -0.5,
+      "UMAP_1_upper": 0.0,
+      "UMAP_2_lower": -8.0,
+      "UMAP_2_upper": -7.5
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -1.25,
+      "UMAP_2": -7.25,
+      "UMAP_1_lower": -1.5,
+      "UMAP_1_upper": -1.0,
+      "UMAP_2_lower": -7.5,
+      "UMAP_2_upper": -7.0
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -1.25,
+      "UMAP_2": -6.75,
+      "UMAP_1_lower": -1.5,
+      "UMAP_1_upper": -1.0,
+      "UMAP_2_lower": -7.0,
+      "UMAP_2_upper": -6.5
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -0.75,
+      "UMAP_2": -7.25,
+      "UMAP_1_lower": -1.0,
+      "UMAP_1_upper": -0.5,
+      "UMAP_2_lower": -7.5,
+      "UMAP_2_upper": -7.0
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -0.75,
+      "UMAP_2": -6.75,
+      "UMAP_1_lower": -1.0,
+      "UMAP_1_upper": -0.5,
+      "UMAP_2_lower": -7.0,
+      "UMAP_2_upper": -6.5
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -0.25,
+      "UMAP_2": -7.25,
+      "UMAP_1_lower": -0.5,
+      "UMAP_1_upper": 0.0,
+      "UMAP_2_lower": -7.5,
+      "UMAP_2_upper": -7.0
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -0.25,
+      "UMAP_2": -6.75,
+      "UMAP_1_lower": -0.5,
+      "UMAP_1_upper": 0.0,
+      "UMAP_2_lower": -7.0,
+      "UMAP_2_upper": -6.5
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -1.25,
+      "UMAP_2": -6.25,
+      "UMAP_1_lower": -1.5,
+      "UMAP_1_upper": -1.0,
+      "UMAP_2_lower": -6.5,
+      "UMAP_2_upper": -6.0
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -1.25,
+      "UMAP_2": -5.75,
+      "UMAP_1_lower": -1.5,
+      "UMAP_1_upper": -1.0,
+      "UMAP_2_lower": -6.0,
+      "UMAP_2_upper": -5.5
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -0.75,
+      "UMAP_2": -6.25,
+      "UMAP_1_lower": -1.0,
+      "UMAP_1_upper": -0.5,
+      "UMAP_2_lower": -6.5,
+      "UMAP_2_upper": -6.0
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -0.75,
+      "UMAP_2": -5.75,
+      "UMAP_1_lower": -1.0,
+      "UMAP_1_upper": -0.5,
+      "UMAP_2_lower": -6.0,
+      "UMAP_2_upper": -5.5
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -0.25,
+      "UMAP_2": -6.25,
+      "UMAP_1_lower": -0.5,
+      "UMAP_1_upper": 0.0,
+      "UMAP_2_lower": -6.5,
+      "UMAP_2_upper": -6.0
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -0.25,
+      "UMAP_2": -5.75,
+      "UMAP_1_lower": -0.5,
+      "UMAP_1_upper": 0.0,
+      "UMAP_2_lower": -6.0,
+      "UMAP_2_upper": -5.5
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": 0.25,
+      "UMAP_2": -7.5,
+      "UMAP_1_lower": 0.0,
+      "UMAP_1_upper": 0.5,
+      "UMAP_2_lower": -8.0,
+      "UMAP_2_upper": -7.0
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": 0.75,
+      "UMAP_2": -7.25,
+      "UMAP_1_lower": 0.5,
+      "UMAP_1_upper": 1.0,
+      "UMAP_2_lower": -7.5,
+      "UMAP_2_upper": -7.0
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": 0.25,
+      "UMAP_2": -6.75,
+      "UMAP_1_lower": 0.0,
+      "UMAP_1_upper": 0.5,
+      "UMAP_2_lower": -7.0,
+      "UMAP_2_upper": -6.5
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": 0.75,
+      "UMAP_2": -6.75,
+      "UMAP_1_lower": 0.5,
+      "UMAP_1_upper": 1.0,
+      "UMAP_2_lower": -7.0,
+      "UMAP_2_upper": -6.5
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": 0.25,
+      "UMAP_2": -6.25,
+      "UMAP_1_lower": 0.0,
+      "UMAP_1_upper": 0.5,
+      "UMAP_2_lower": -6.5,
+      "UMAP_2_upper": -6.0
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": 0.75,
+      "UMAP_2": -6.25,
+      "UMAP_1_lower": 0.5,
+      "UMAP_1_upper": 1.0,
+      "UMAP_2_lower": -6.5,
+      "UMAP_2_upper": -6.0
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": 0.25,
+      "UMAP_2": -5.75,
+      "UMAP_1_lower": 0.0,
+      "UMAP_1_upper": 0.5,
+      "UMAP_2_lower": -6.0,
+      "UMAP_2_upper": -5.5
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": 0.75,
+      "UMAP_2": -5.75,
+      "UMAP_1_lower": 0.5,
+      "UMAP_1_upper": 1.0,
+      "UMAP_2_lower": -6.0,
+      "UMAP_2_upper": -5.5
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": 1.25,
+      "UMAP_2": -7.0,
+      "UMAP_1_lower": 1.0,
+      "UMAP_1_upper": 1.5,
+      "UMAP_2_lower": -7.5,
+      "UMAP_2_upper": -6.5
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": 1.25,
+      "UMAP_2": -6.25,
+      "UMAP_1_lower": 1.0,
+      "UMAP_1_upper": 1.5,
+      "UMAP_2_lower": -6.5,
+      "UMAP_2_upper": -6.0
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": 2.0,
+      "UMAP_2": -6.5,
+      "UMAP_1_lower": 1.5,
+      "UMAP_1_upper": 2.5,
+      "UMAP_2_lower": -7.0,
+      "UMAP_2_upper": -6.0
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": 1.25,
+      "UMAP_2": -5.75,
+      "UMAP_1_lower": 1.0,
+      "UMAP_1_upper": 1.5,
+      "UMAP_2_lower": -6.0,
+      "UMAP_2_upper": -5.5
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": 1.75,
+      "UMAP_2": -5.75,
+      "UMAP_1_lower": 1.5,
+      "UMAP_1_upper": 2.0,
+      "UMAP_2_lower": -6.0,
+      "UMAP_2_upper": -5.5
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": 2.25,
+      "UMAP_2": -5.75,
+      "UMAP_1_lower": 2.0,
+      "UMAP_1_upper": 2.5,
+      "UMAP_2_lower": -6.0,
+      "UMAP_2_upper": -5.5
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -4.0,
+      "UMAP_2": -4.75,
+      "UMAP_1_lower": -5.0,
+      "UMAP_1_upper": -3.0,
+      "UMAP_2_lower": -5.5,
+      "UMAP_2_upper": -4.0
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -2.75,
+      "UMAP_2": -5.25,
+      "UMAP_1_lower": -3.0,
+      "UMAP_1_upper": -2.5,
+      "UMAP_2_lower": -5.5,
+      "UMAP_2_upper": -5.0
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -2.75,
+      "UMAP_2": -4.5,
+      "UMAP_1_lower": -3.0,
+      "UMAP_1_upper": -2.5,
+      "UMAP_2_lower": -5.0,
+      "UMAP_2_upper": -4.0
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -2.25,
+      "UMAP_2": -5.25,
+      "UMAP_1_lower": -2.5,
+      "UMAP_1_upper": -2.0,
+      "UMAP_2_lower": -5.5,
+      "UMAP_2_upper": -5.0
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -2.25,
+      "UMAP_2": -4.75,
+      "UMAP_1_lower": -2.5,
+      "UMAP_1_upper": -2.0,
+      "UMAP_2_lower": -5.0,
+      "UMAP_2_upper": -4.5
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -2.25,
+      "UMAP_2": -4.25,
+      "UMAP_1_lower": -2.5,
+      "UMAP_1_upper": -2.0,
+      "UMAP_2_lower": -4.5,
+      "UMAP_2_upper": -4.0
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -1.75,
+      "UMAP_2": -5.25,
+      "UMAP_1_lower": -2.0,
+      "UMAP_1_upper": -1.5,
+      "UMAP_2_lower": -5.5,
+      "UMAP_2_upper": -5.0
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -1.75,
+      "UMAP_2": -4.75,
+      "UMAP_1_lower": -2.0,
+      "UMAP_1_upper": -1.5,
+      "UMAP_2_lower": -5.0,
+      "UMAP_2_upper": -4.5
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -1.75,
+      "UMAP_2": -4.25,
+      "UMAP_1_lower": -2.0,
+      "UMAP_1_upper": -1.5,
+      "UMAP_2_lower": -4.5,
+      "UMAP_2_upper": -4.0
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -1.25,
+      "UMAP_2": -5.25,
+      "UMAP_1_lower": -1.5,
+      "UMAP_1_upper": -1.0,
+      "UMAP_2_lower": -5.5,
+      "UMAP_2_upper": -5.0
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -1.25,
+      "UMAP_2": -4.75,
+      "UMAP_1_lower": -1.5,
+      "UMAP_1_upper": -1.0,
+      "UMAP_2_lower": -5.0,
+      "UMAP_2_upper": -4.5
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -1.25,
+      "UMAP_2": -4.25,
+      "UMAP_1_lower": -1.5,
+      "UMAP_1_upper": -1.0,
+      "UMAP_2_lower": -4.5,
+      "UMAP_2_upper": -4.0
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -0.75,
+      "UMAP_2": -5.25,
+      "UMAP_1_lower": -1.0,
+      "UMAP_1_upper": -0.5,
+      "UMAP_2_lower": -5.5,
+      "UMAP_2_upper": -5.0
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -0.25,
+      "UMAP_2": -5.25,
+      "UMAP_1_lower": -0.5,
+      "UMAP_1_upper": 0.0,
+      "UMAP_2_lower": -5.5,
+      "UMAP_2_upper": -5.0
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -0.75,
+      "UMAP_2": -4.75,
+      "UMAP_1_lower": -1.0,
+      "UMAP_1_upper": -0.5,
+      "UMAP_2_lower": -5.0,
+      "UMAP_2_upper": -4.5
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -0.75,
+      "UMAP_2": -4.25,
+      "UMAP_1_lower": -1.0,
+      "UMAP_1_upper": -0.5,
+      "UMAP_2_lower": -4.5,
+      "UMAP_2_upper": -4.0
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -0.25,
+      "UMAP_2": -4.75,
+      "UMAP_1_lower": -0.5,
+      "UMAP_1_upper": 0.0,
+      "UMAP_2_lower": -5.0,
+      "UMAP_2_upper": -4.5
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -0.25,
+      "UMAP_2": -4.25,
+      "UMAP_1_lower": -0.5,
+      "UMAP_1_upper": 0.0,
+      "UMAP_2_lower": -4.5,
+      "UMAP_2_upper": -4.0
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": 0.25,
+      "UMAP_2": -5.25,
+      "UMAP_1_lower": 0.0,
+      "UMAP_1_upper": 0.5,
+      "UMAP_2_lower": -5.5,
+      "UMAP_2_upper": -5.0
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": 0.75,
+      "UMAP_2": -5.25,
+      "UMAP_1_lower": 0.5,
+      "UMAP_1_upper": 1.0,
+      "UMAP_2_lower": -5.5,
+      "UMAP_2_upper": -5.0
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": 0.25,
+      "UMAP_2": -4.75,
+      "UMAP_1_lower": 0.0,
+      "UMAP_1_upper": 0.5,
+      "UMAP_2_lower": -5.0,
+      "UMAP_2_upper": -4.5
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": 0.25,
+      "UMAP_2": -4.25,
+      "UMAP_1_lower": 0.0,
+      "UMAP_1_upper": 0.5,
+      "UMAP_2_lower": -4.5,
+      "UMAP_2_upper": -4.0
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": 0.75,
+      "UMAP_2": -4.75,
+      "UMAP_1_lower": 0.5,
+      "UMAP_1_upper": 1.0,
+      "UMAP_2_lower": -5.0,
+      "UMAP_2_upper": -4.5
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": 0.75,
+      "UMAP_2": -4.25,
+      "UMAP_1_lower": 0.5,
+      "UMAP_1_upper": 1.0,
+      "UMAP_2_lower": -4.5,
+      "UMAP_2_upper": -4.0
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": 1.25,
+      "UMAP_2": -5.25,
+      "UMAP_1_lower": 1.0,
+      "UMAP_1_upper": 1.5,
+      "UMAP_2_lower": -5.5,
+      "UMAP_2_upper": -5.0
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": 1.25,
+      "UMAP_2": -4.75,
+      "UMAP_1_lower": 1.0,
+      "UMAP_1_upper": 1.5,
+      "UMAP_2_lower": -5.0,
+      "UMAP_2_upper": -4.5
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": 1.25,
+      "UMAP_2": -4.25,
+      "UMAP_1_lower": 1.0,
+      "UMAP_1_upper": 1.5,
+      "UMAP_2_lower": -4.5,
+      "UMAP_2_upper": -4.0
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": 1.75,
+      "UMAP_2": -5.25,
+      "UMAP_1_lower": 1.5,
+      "UMAP_1_upper": 2.0,
+      "UMAP_2_lower": -5.5,
+      "UMAP_2_upper": -5.0
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": 2.25,
+      "UMAP_2": -5.25,
+      "UMAP_1_lower": 2.0,
+      "UMAP_1_upper": 2.5,
+      "UMAP_2_lower": -5.5,
+      "UMAP_2_upper": -5.0
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": 1.75,
+      "UMAP_2": -4.5,
+      "UMAP_1_lower": 1.5,
+      "UMAP_1_upper": 2.0,
+      "UMAP_2_lower": -5.0,
+      "UMAP_2_upper": -4.0
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": 2.25,
+      "UMAP_2": -4.75,
+      "UMAP_1_lower": 2.0,
+      "UMAP_1_upper": 2.5,
+      "UMAP_2_lower": -5.0,
+      "UMAP_2_upper": -4.5
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -3.75,
+      "UMAP_2": -3.75,
+      "UMAP_1_lower": -4.5,
+      "UMAP_1_upper": -3.0,
+      "UMAP_2_lower": -4.0,
+      "UMAP_2_upper": -3.5
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -4.25,
+      "UMAP_2": -3.0,
+      "UMAP_1_lower": -5.5,
+      "UMAP_1_upper": -3.0,
+      "UMAP_2_lower": -3.5,
+      "UMAP_2_upper": -2.5
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -2.75,
+      "UMAP_2": -3.75,
+      "UMAP_1_lower": -3.0,
+      "UMAP_1_upper": -2.5,
+      "UMAP_2_lower": -4.0,
+      "UMAP_2_upper": -3.5
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -2.75,
+      "UMAP_2": -3.0,
+      "UMAP_1_lower": -3.0,
+      "UMAP_1_upper": -2.5,
+      "UMAP_2_lower": -3.5,
+      "UMAP_2_upper": -2.5
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -2.25,
+      "UMAP_2": -3.25,
+      "UMAP_1_lower": -2.5,
+      "UMAP_1_upper": -2.0,
+      "UMAP_2_lower": -4.0,
+      "UMAP_2_upper": -2.5
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -1.75,
+      "UMAP_2": -3.75,
+      "UMAP_1_lower": -2.0,
+      "UMAP_1_upper": -1.5,
+      "UMAP_2_lower": -4.0,
+      "UMAP_2_upper": -3.5
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -1.25,
+      "UMAP_2": -3.75,
+      "UMAP_1_lower": -1.5,
+      "UMAP_1_upper": -1.0,
+      "UMAP_2_lower": -4.0,
+      "UMAP_2_upper": -3.5
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -1.5,
+      "UMAP_2": -3.0,
+      "UMAP_1_lower": -2.0,
+      "UMAP_1_upper": -1.0,
+      "UMAP_2_lower": -3.5,
+      "UMAP_2_upper": -2.5
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -0.75,
+      "UMAP_2": -3.75,
+      "UMAP_1_lower": -1.0,
+      "UMAP_1_upper": -0.5,
+      "UMAP_2_lower": -4.0,
+      "UMAP_2_upper": -3.5
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -0.25,
+      "UMAP_2": -3.75,
+      "UMAP_1_lower": -0.5,
+      "UMAP_1_upper": 0.0,
+      "UMAP_2_lower": -4.0,
+      "UMAP_2_upper": -3.5
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -0.75,
+      "UMAP_2": -3.0,
+      "UMAP_1_lower": -1.0,
+      "UMAP_1_upper": -0.5,
+      "UMAP_2_lower": -3.5,
+      "UMAP_2_upper": -2.5
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -0.25,
+      "UMAP_2": -3.0,
+      "UMAP_1_lower": -0.5,
+      "UMAP_1_upper": 0.0,
+      "UMAP_2_lower": -3.5,
+      "UMAP_2_upper": -2.5
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": 0.25,
+      "UMAP_2": -3.25,
+      "UMAP_1_lower": 0.0,
+      "UMAP_1_upper": 0.5,
+      "UMAP_2_lower": -4.0,
+      "UMAP_2_upper": -2.5
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": 0.75,
+      "UMAP_2": -3.75,
+      "UMAP_1_lower": 0.5,
+      "UMAP_1_upper": 1.0,
+      "UMAP_2_lower": -4.0,
+      "UMAP_2_upper": -3.5
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": 0.75,
+      "UMAP_2": -3.25,
+      "UMAP_1_lower": 0.5,
+      "UMAP_1_upper": 1.0,
+      "UMAP_2_lower": -3.5,
+      "UMAP_2_upper": -3.0
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": 0.75,
+      "UMAP_2": -2.75,
+      "UMAP_1_lower": 0.5,
+      "UMAP_1_upper": 1.0,
+      "UMAP_2_lower": -3.0,
+      "UMAP_2_upper": -2.5
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": 1.25,
+      "UMAP_2": -3.5,
+      "UMAP_1_lower": 1.0,
+      "UMAP_1_upper": 1.5,
+      "UMAP_2_lower": -4.0,
+      "UMAP_2_upper": -3.0
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": 1.25,
+      "UMAP_2": -2.75,
+      "UMAP_1_lower": 1.0,
+      "UMAP_1_upper": 1.5,
+      "UMAP_2_lower": -3.0,
+      "UMAP_2_upper": -2.5
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": 2.0,
+      "UMAP_2": -3.25,
+      "UMAP_1_lower": 1.5,
+      "UMAP_1_upper": 2.5,
+      "UMAP_2_lower": -4.0,
+      "UMAP_2_upper": -2.5
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -1.5,
+      "UMAP_2": -2.25,
+      "UMAP_1_lower": -3.5,
+      "UMAP_1_upper": 0.5,
+      "UMAP_2_lower": -2.5,
+      "UMAP_2_upper": -2.0
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": 0.75,
+      "UMAP_2": -2.25,
+      "UMAP_1_lower": 0.5,
+      "UMAP_1_upper": 1.0,
+      "UMAP_2_lower": -2.5,
+      "UMAP_2_upper": -2.0
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": 1.25,
+      "UMAP_2": -2.25,
+      "UMAP_1_lower": 1.0,
+      "UMAP_1_upper": 1.5,
+      "UMAP_2_lower": -2.5,
+      "UMAP_2_upper": -2.0
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": 2.25,
+      "UMAP_2": -2.25,
+      "UMAP_1_lower": 1.5,
+      "UMAP_1_upper": 3.0,
+      "UMAP_2_lower": -2.5,
+      "UMAP_2_upper": -2.0
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -2.0,
+      "UMAP_2": -1.75,
+      "UMAP_1_lower": -4.5,
+      "UMAP_1_upper": 0.5,
+      "UMAP_2_lower": -2.0,
+      "UMAP_2_upper": -1.5
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": 0.75,
+      "UMAP_2": -1.75,
+      "UMAP_1_lower": 0.5,
+      "UMAP_1_upper": 1.0,
+      "UMAP_2_lower": -2.0,
+      "UMAP_2_upper": -1.5
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": 2.25,
+      "UMAP_2": -1.75,
+      "UMAP_1_lower": 1.0,
+      "UMAP_1_upper": 3.5,
+      "UMAP_2_lower": -2.0,
+      "UMAP_2_upper": -1.5
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -3.5,
+      "UMAP_2": 0.25,
+      "UMAP_1_lower": -5.0,
+      "UMAP_1_upper": -2.0,
+      "UMAP_2_lower": -1.5,
+      "UMAP_2_upper": 2.0
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -1.5,
+      "UMAP_2": 0.25,
+      "UMAP_1_lower": -2.0,
+      "UMAP_1_upper": -1.0,
+      "UMAP_2_lower": -1.5,
+      "UMAP_2_upper": 2.0
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -0.25,
+      "UMAP_2": 1.25,
+      "UMAP_1_lower": -1.0,
+      "UMAP_1_upper": 0.5,
+      "UMAP_2_lower": -1.5,
+      "UMAP_2_upper": 4.0
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": 0.75,
+      "UMAP_2": 1.0,
+      "UMAP_1_lower": 0.5,
+      "UMAP_1_upper": 1.0,
+      "UMAP_2_lower": -1.5,
+      "UMAP_2_upper": 3.5
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": 3.0,
+      "UMAP_2": -1.25,
+      "UMAP_1_lower": 1.0,
+      "UMAP_1_upper": 5.0,
+      "UMAP_2_lower": -1.5,
+      "UMAP_2_upper": -1.0
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": 2.75,
+      "UMAP_2": -0.75,
+      "UMAP_1_lower": 1.0,
+      "UMAP_1_upper": 4.5,
+      "UMAP_2_lower": -1.0,
+      "UMAP_2_upper": -0.5
+    },
+    {
+      "author_cell_type": "Hepatic Artery",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": 3.25,
+      "UMAP_2": 4.25,
+      "UMAP_1_lower": 1.0,
+      "UMAP_1_upper": 5.5,
+      "UMAP_2_lower": -0.5,
+      "UMAP_2_upper": 9.0
+    },
+    {
+      "author_cell_type": "LSEC",
+      "endothelial_bed_group": "Broad LSEC",
+      "UMAP_1": 1.0,
+      "UMAP_2": 1.25,
+      "UMAP_1_lower": 0.0,
+      "UMAP_1_upper": 2.0,
+      "UMAP_2_lower": -1.5,
+      "UMAP_2_upper": 4.0
+    },
+    {
+      "author_cell_type": "LSEC",
+      "endothelial_bed_group": "Broad LSEC",
+      "UMAP_1": 4.0,
+      "UMAP_2": 0.75,
+      "UMAP_1_lower": 2.0,
+      "UMAP_1_upper": 6.0,
+      "UMAP_2_lower": -1.0,
+      "UMAP_2_upper": 2.5
+    },
+    {
+      "author_cell_type": "LSEC",
+      "endothelial_bed_group": "Broad LSEC",
+      "UMAP_1": 3.5,
+      "UMAP_2": 3.25,
+      "UMAP_1_lower": 2.0,
+      "UMAP_1_upper": 5.0,
+      "UMAP_2_lower": 2.5,
+      "UMAP_2_upper": 4.0
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -4.0,
+      "UMAP_2": -1.5,
+      "UMAP_1_lower": -5.0,
+      "UMAP_1_upper": -3.0,
+      "UMAP_2_lower": -2.0,
+      "UMAP_2_upper": -1.0
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -2.75,
+      "UMAP_2": -5.0,
+      "UMAP_1_lower": -3.0,
+      "UMAP_1_upper": -2.5,
+      "UMAP_2_lower": -8.5,
+      "UMAP_2_upper": -1.5
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -2.75,
+      "UMAP_2": -1.25,
+      "UMAP_1_lower": -3.0,
+      "UMAP_1_upper": -2.5,
+      "UMAP_2_lower": -1.5,
+      "UMAP_2_upper": -1.0
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -0.25,
+      "UMAP_2": -6.25,
+      "UMAP_1_lower": -2.5,
+      "UMAP_1_upper": 2.0,
+      "UMAP_2_lower": -8.5,
+      "UMAP_2_upper": -4.0
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 0.0,
+      "UMAP_2": -3.25,
+      "UMAP_1_lower": -2.0,
+      "UMAP_1_upper": 2.0,
+      "UMAP_2_lower": -4.0,
+      "UMAP_2_upper": -2.5
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 0.0,
+      "UMAP_2": -2.0,
+      "UMAP_1_lower": -2.5,
+      "UMAP_1_upper": 2.5,
+      "UMAP_2_lower": -2.5,
+      "UMAP_2_upper": -1.5
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -2.25,
+      "UMAP_2": -1.25,
+      "UMAP_1_lower": -2.5,
+      "UMAP_1_upper": -2.0,
+      "UMAP_2_lower": -1.5,
+      "UMAP_2_upper": -1.0
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -1.75,
+      "UMAP_2": -1.25,
+      "UMAP_1_lower": -2.0,
+      "UMAP_1_upper": -1.5,
+      "UMAP_2_lower": -1.5,
+      "UMAP_2_upper": -1.0
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 0.0,
+      "UMAP_2": -1.25,
+      "UMAP_1_lower": -1.5,
+      "UMAP_1_upper": 1.5,
+      "UMAP_2_lower": -1.5,
+      "UMAP_2_upper": -1.0
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -3.5,
+      "UMAP_2": -0.75,
+      "UMAP_1_lower": -4.0,
+      "UMAP_1_upper": -3.0,
+      "UMAP_2_lower": -1.0,
+      "UMAP_2_upper": -0.5
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -2.75,
+      "UMAP_2": -0.75,
+      "UMAP_1_lower": -3.0,
+      "UMAP_1_upper": -2.5,
+      "UMAP_2_lower": -1.0,
+      "UMAP_2_upper": -0.5
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -2.25,
+      "UMAP_2": -0.75,
+      "UMAP_1_lower": -2.5,
+      "UMAP_1_upper": -2.0,
+      "UMAP_2_lower": -1.0,
+      "UMAP_2_upper": -0.5
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -1.75,
+      "UMAP_2": -0.75,
+      "UMAP_1_lower": -2.0,
+      "UMAP_1_upper": -1.5,
+      "UMAP_2_lower": -1.0,
+      "UMAP_2_upper": -0.5
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -1.25,
+      "UMAP_2": -0.75,
+      "UMAP_1_lower": -1.5,
+      "UMAP_1_upper": -1.0,
+      "UMAP_2_lower": -1.0,
+      "UMAP_2_upper": -0.5
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 0.25,
+      "UMAP_2": -0.75,
+      "UMAP_1_lower": -1.0,
+      "UMAP_1_upper": 1.5,
+      "UMAP_2_lower": -1.0,
+      "UMAP_2_upper": -0.5
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -3.5,
+      "UMAP_2": -0.25,
+      "UMAP_1_lower": -4.0,
+      "UMAP_1_upper": -3.0,
+      "UMAP_2_lower": -0.5,
+      "UMAP_2_upper": 0.0
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -3.5,
+      "UMAP_2": 0.25,
+      "UMAP_1_lower": -4.0,
+      "UMAP_1_upper": -3.0,
+      "UMAP_2_lower": 0.0,
+      "UMAP_2_upper": 0.5
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -2.75,
+      "UMAP_2": -0.25,
+      "UMAP_1_lower": -3.0,
+      "UMAP_1_upper": -2.5,
+      "UMAP_2_lower": -0.5,
+      "UMAP_2_upper": 0.0
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -2.75,
+      "UMAP_2": 0.25,
+      "UMAP_1_lower": -3.0,
+      "UMAP_1_upper": -2.5,
+      "UMAP_2_lower": 0.0,
+      "UMAP_2_upper": 0.5
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -2.25,
+      "UMAP_2": -0.25,
+      "UMAP_1_lower": -2.5,
+      "UMAP_1_upper": -2.0,
+      "UMAP_2_lower": -0.5,
+      "UMAP_2_upper": 0.0
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -2.25,
+      "UMAP_2": 0.25,
+      "UMAP_1_lower": -2.5,
+      "UMAP_1_upper": -2.0,
+      "UMAP_2_lower": 0.0,
+      "UMAP_2_upper": 0.5
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -1.75,
+      "UMAP_2": -0.25,
+      "UMAP_1_lower": -2.0,
+      "UMAP_1_upper": -1.5,
+      "UMAP_2_lower": -0.5,
+      "UMAP_2_upper": 0.0
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -1.75,
+      "UMAP_2": 0.25,
+      "UMAP_1_lower": -2.0,
+      "UMAP_1_upper": -1.5,
+      "UMAP_2_lower": 0.0,
+      "UMAP_2_upper": 0.5
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -1.25,
+      "UMAP_2": -0.25,
+      "UMAP_1_lower": -1.5,
+      "UMAP_1_upper": -1.0,
+      "UMAP_2_lower": -0.5,
+      "UMAP_2_upper": 0.0
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -1.25,
+      "UMAP_2": 0.25,
+      "UMAP_1_lower": -1.5,
+      "UMAP_1_upper": -1.0,
+      "UMAP_2_lower": 0.0,
+      "UMAP_2_upper": 0.5
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -0.75,
+      "UMAP_2": -0.25,
+      "UMAP_1_lower": -1.0,
+      "UMAP_1_upper": -0.5,
+      "UMAP_2_lower": -0.5,
+      "UMAP_2_upper": 0.0
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -0.75,
+      "UMAP_2": 0.25,
+      "UMAP_1_lower": -1.0,
+      "UMAP_1_upper": -0.5,
+      "UMAP_2_lower": 0.0,
+      "UMAP_2_upper": 0.5
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -0.25,
+      "UMAP_2": -0.25,
+      "UMAP_1_lower": -0.5,
+      "UMAP_1_upper": 0.0,
+      "UMAP_2_lower": -0.5,
+      "UMAP_2_upper": 0.0
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -0.25,
+      "UMAP_2": 0.25,
+      "UMAP_1_lower": -0.5,
+      "UMAP_1_upper": 0.0,
+      "UMAP_2_lower": 0.0,
+      "UMAP_2_upper": 0.5
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 0.75,
+      "UMAP_2": 0.0,
+      "UMAP_1_lower": 0.0,
+      "UMAP_1_upper": 1.5,
+      "UMAP_2_lower": -0.5,
+      "UMAP_2_upper": 0.5
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -5.0,
+      "UMAP_2": 1.5,
+      "UMAP_1_lower": -5.5,
+      "UMAP_1_upper": -4.5,
+      "UMAP_2_lower": 1.0,
+      "UMAP_2_upper": 2.0
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -4.0,
+      "UMAP_2": 1.25,
+      "UMAP_1_lower": -4.5,
+      "UMAP_1_upper": -3.5,
+      "UMAP_2_lower": 0.5,
+      "UMAP_2_upper": 2.0
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -3.25,
+      "UMAP_2": 0.75,
+      "UMAP_1_lower": -3.5,
+      "UMAP_1_upper": -3.0,
+      "UMAP_2_lower": 0.5,
+      "UMAP_2_upper": 1.0
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -3.25,
+      "UMAP_2": 1.25,
+      "UMAP_1_lower": -3.5,
+      "UMAP_1_upper": -3.0,
+      "UMAP_2_lower": 1.0,
+      "UMAP_2_upper": 1.5
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -3.25,
+      "UMAP_2": 1.75,
+      "UMAP_1_lower": -3.5,
+      "UMAP_1_upper": -3.0,
+      "UMAP_2_lower": 1.5,
+      "UMAP_2_upper": 2.0
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -2.75,
+      "UMAP_2": 0.75,
+      "UMAP_1_lower": -3.0,
+      "UMAP_1_upper": -2.5,
+      "UMAP_2_lower": 0.5,
+      "UMAP_2_upper": 1.0
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -2.75,
+      "UMAP_2": 1.25,
+      "UMAP_1_lower": -3.0,
+      "UMAP_1_upper": -2.5,
+      "UMAP_2_lower": 1.0,
+      "UMAP_2_upper": 1.5
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -2.75,
+      "UMAP_2": 1.75,
+      "UMAP_1_lower": -3.0,
+      "UMAP_1_upper": -2.5,
+      "UMAP_2_lower": 1.5,
+      "UMAP_2_upper": 2.0
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -2.25,
+      "UMAP_2": 0.75,
+      "UMAP_1_lower": -2.5,
+      "UMAP_1_upper": -2.0,
+      "UMAP_2_lower": 0.5,
+      "UMAP_2_upper": 1.0
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -2.25,
+      "UMAP_2": 1.25,
+      "UMAP_1_lower": -2.5,
+      "UMAP_1_upper": -2.0,
+      "UMAP_2_lower": 1.0,
+      "UMAP_2_upper": 1.5
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -2.25,
+      "UMAP_2": 1.75,
+      "UMAP_1_lower": -2.5,
+      "UMAP_1_upper": -2.0,
+      "UMAP_2_lower": 1.5,
+      "UMAP_2_upper": 2.0
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -1.75,
+      "UMAP_2": 0.75,
+      "UMAP_1_lower": -2.0,
+      "UMAP_1_upper": -1.5,
+      "UMAP_2_lower": 0.5,
+      "UMAP_2_upper": 1.0
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -1.75,
+      "UMAP_2": 1.25,
+      "UMAP_1_lower": -2.0,
+      "UMAP_1_upper": -1.5,
+      "UMAP_2_lower": 1.0,
+      "UMAP_2_upper": 1.5
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -1.25,
+      "UMAP_2": 0.75,
+      "UMAP_1_lower": -1.5,
+      "UMAP_1_upper": -1.0,
+      "UMAP_2_lower": 0.5,
+      "UMAP_2_upper": 1.0
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -1.25,
+      "UMAP_2": 1.25,
+      "UMAP_1_lower": -1.5,
+      "UMAP_1_upper": -1.0,
+      "UMAP_2_lower": 1.0,
+      "UMAP_2_upper": 1.5
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -1.75,
+      "UMAP_2": 1.75,
+      "UMAP_1_lower": -2.0,
+      "UMAP_1_upper": -1.5,
+      "UMAP_2_lower": 1.5,
+      "UMAP_2_upper": 2.0
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -1.25,
+      "UMAP_2": 1.75,
+      "UMAP_1_lower": -1.5,
+      "UMAP_1_upper": -1.0,
+      "UMAP_2_lower": 1.5,
+      "UMAP_2_upper": 2.0
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -0.75,
+      "UMAP_2": 0.75,
+      "UMAP_1_lower": -1.0,
+      "UMAP_1_upper": -0.5,
+      "UMAP_2_lower": 0.5,
+      "UMAP_2_upper": 1.0
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -0.75,
+      "UMAP_2": 1.25,
+      "UMAP_1_lower": -1.0,
+      "UMAP_1_upper": -0.5,
+      "UMAP_2_lower": 1.0,
+      "UMAP_2_upper": 1.5
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -0.75,
+      "UMAP_2": 1.75,
+      "UMAP_1_lower": -1.0,
+      "UMAP_1_upper": -0.5,
+      "UMAP_2_lower": 1.5,
+      "UMAP_2_upper": 2.0
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -0.25,
+      "UMAP_2": 1.0,
+      "UMAP_1_lower": -0.5,
+      "UMAP_1_upper": 0.0,
+      "UMAP_2_lower": 0.5,
+      "UMAP_2_upper": 1.5
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -0.25,
+      "UMAP_2": 1.75,
+      "UMAP_1_lower": -0.5,
+      "UMAP_1_upper": 0.0,
+      "UMAP_2_lower": 1.5,
+      "UMAP_2_upper": 2.0
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 2.25,
+      "UMAP_2": 1.0,
+      "UMAP_1_lower": 0.0,
+      "UMAP_1_upper": 4.5,
+      "UMAP_2_lower": 0.5,
+      "UMAP_2_upper": 1.5
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 0.5,
+      "UMAP_2": 1.75,
+      "UMAP_1_lower": 0.0,
+      "UMAP_1_upper": 1.0,
+      "UMAP_2_lower": 1.5,
+      "UMAP_2_upper": 2.0
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -5.0,
+      "UMAP_2": 2.75,
+      "UMAP_1_lower": -5.5,
+      "UMAP_1_upper": -4.5,
+      "UMAP_2_lower": 2.0,
+      "UMAP_2_upper": 3.5
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -4.25,
+      "UMAP_2": 2.75,
+      "UMAP_1_lower": -4.5,
+      "UMAP_1_upper": -4.0,
+      "UMAP_2_lower": 2.0,
+      "UMAP_2_upper": 3.5
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -3.75,
+      "UMAP_2": 2.25,
+      "UMAP_1_lower": -4.0,
+      "UMAP_1_upper": -3.5,
+      "UMAP_2_lower": 2.0,
+      "UMAP_2_upper": 2.5
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -3.75,
+      "UMAP_2": 2.75,
+      "UMAP_1_lower": -4.0,
+      "UMAP_1_upper": -3.5,
+      "UMAP_2_lower": 2.5,
+      "UMAP_2_upper": 3.0
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -3.75,
+      "UMAP_2": 3.25,
+      "UMAP_1_lower": -4.0,
+      "UMAP_1_upper": -3.5,
+      "UMAP_2_lower": 3.0,
+      "UMAP_2_upper": 3.5
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -3.25,
+      "UMAP_2": 2.25,
+      "UMAP_1_lower": -3.5,
+      "UMAP_1_upper": -3.0,
+      "UMAP_2_lower": 2.0,
+      "UMAP_2_upper": 2.5
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -3.25,
+      "UMAP_2": 2.75,
+      "UMAP_1_lower": -3.5,
+      "UMAP_1_upper": -3.0,
+      "UMAP_2_lower": 2.5,
+      "UMAP_2_upper": 3.0
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -2.75,
+      "UMAP_2": 2.25,
+      "UMAP_1_lower": -3.0,
+      "UMAP_1_upper": -2.5,
+      "UMAP_2_lower": 2.0,
+      "UMAP_2_upper": 2.5
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -2.75,
+      "UMAP_2": 2.75,
+      "UMAP_1_lower": -3.0,
+      "UMAP_1_upper": -2.5,
+      "UMAP_2_lower": 2.5,
+      "UMAP_2_upper": 3.0
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -3.25,
+      "UMAP_2": 3.25,
+      "UMAP_1_lower": -3.5,
+      "UMAP_1_upper": -3.0,
+      "UMAP_2_lower": 3.0,
+      "UMAP_2_upper": 3.5
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -2.75,
+      "UMAP_2": 3.25,
+      "UMAP_1_lower": -3.0,
+      "UMAP_1_upper": -2.5,
+      "UMAP_2_lower": 3.0,
+      "UMAP_2_upper": 3.5
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -2.25,
+      "UMAP_2": 2.25,
+      "UMAP_1_lower": -2.5,
+      "UMAP_1_upper": -2.0,
+      "UMAP_2_lower": 2.0,
+      "UMAP_2_upper": 2.5
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -2.25,
+      "UMAP_2": 2.75,
+      "UMAP_1_lower": -2.5,
+      "UMAP_1_upper": -2.0,
+      "UMAP_2_lower": 2.5,
+      "UMAP_2_upper": 3.0
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -1.75,
+      "UMAP_2": 2.25,
+      "UMAP_1_lower": -2.0,
+      "UMAP_1_upper": -1.5,
+      "UMAP_2_lower": 2.0,
+      "UMAP_2_upper": 2.5
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -1.75,
+      "UMAP_2": 2.75,
+      "UMAP_1_lower": -2.0,
+      "UMAP_1_upper": -1.5,
+      "UMAP_2_lower": 2.5,
+      "UMAP_2_upper": 3.0
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -2.25,
+      "UMAP_2": 3.25,
+      "UMAP_1_lower": -2.5,
+      "UMAP_1_upper": -2.0,
+      "UMAP_2_lower": 3.0,
+      "UMAP_2_upper": 3.5
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -1.75,
+      "UMAP_2": 3.25,
+      "UMAP_1_lower": -2.0,
+      "UMAP_1_upper": -1.5,
+      "UMAP_2_lower": 3.0,
+      "UMAP_2_upper": 3.5
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -1.25,
+      "UMAP_2": 2.25,
+      "UMAP_1_lower": -1.5,
+      "UMAP_1_upper": -1.0,
+      "UMAP_2_lower": 2.0,
+      "UMAP_2_upper": 2.5
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -1.25,
+      "UMAP_2": 2.75,
+      "UMAP_1_lower": -1.5,
+      "UMAP_1_upper": -1.0,
+      "UMAP_2_lower": 2.5,
+      "UMAP_2_upper": 3.0
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -1.25,
+      "UMAP_2": 3.25,
+      "UMAP_1_lower": -1.5,
+      "UMAP_1_upper": -1.0,
+      "UMAP_2_lower": 3.0,
+      "UMAP_2_upper": 3.5
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -0.75,
+      "UMAP_2": 2.25,
+      "UMAP_1_lower": -1.0,
+      "UMAP_1_upper": -0.5,
+      "UMAP_2_lower": 2.0,
+      "UMAP_2_upper": 2.5
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -0.75,
+      "UMAP_2": 2.75,
+      "UMAP_1_lower": -1.0,
+      "UMAP_1_upper": -0.5,
+      "UMAP_2_lower": 2.5,
+      "UMAP_2_upper": 3.0
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -0.75,
+      "UMAP_2": 3.25,
+      "UMAP_1_lower": -1.0,
+      "UMAP_1_upper": -0.5,
+      "UMAP_2_lower": 3.0,
+      "UMAP_2_upper": 3.5
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -0.25,
+      "UMAP_2": 2.25,
+      "UMAP_1_lower": -0.5,
+      "UMAP_1_upper": 0.0,
+      "UMAP_2_lower": 2.0,
+      "UMAP_2_upper": 2.5
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -0.25,
+      "UMAP_2": 2.75,
+      "UMAP_1_lower": -0.5,
+      "UMAP_1_upper": 0.0,
+      "UMAP_2_lower": 2.5,
+      "UMAP_2_upper": 3.0
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -0.25,
+      "UMAP_2": 3.25,
+      "UMAP_1_lower": -0.5,
+      "UMAP_1_upper": 0.0,
+      "UMAP_2_lower": 3.0,
+      "UMAP_2_upper": 3.5
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 0.25,
+      "UMAP_2": 2.25,
+      "UMAP_1_lower": 0.0,
+      "UMAP_1_upper": 0.5,
+      "UMAP_2_lower": 2.0,
+      "UMAP_2_upper": 2.5
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 0.25,
+      "UMAP_2": 2.75,
+      "UMAP_1_lower": 0.0,
+      "UMAP_1_upper": 0.5,
+      "UMAP_2_lower": 2.5,
+      "UMAP_2_upper": 3.0
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 0.25,
+      "UMAP_2": 3.25,
+      "UMAP_1_lower": 0.0,
+      "UMAP_1_upper": 0.5,
+      "UMAP_2_lower": 3.0,
+      "UMAP_2_upper": 3.5
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 0.75,
+      "UMAP_2": 2.5,
+      "UMAP_1_lower": 0.5,
+      "UMAP_1_upper": 1.0,
+      "UMAP_2_lower": 2.0,
+      "UMAP_2_upper": 3.0
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 0.75,
+      "UMAP_2": 3.25,
+      "UMAP_1_lower": 0.5,
+      "UMAP_1_upper": 1.0,
+      "UMAP_2_lower": 3.0,
+      "UMAP_2_upper": 3.5
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 2.5,
+      "UMAP_2": 2.75,
+      "UMAP_1_lower": 1.0,
+      "UMAP_1_upper": 4.0,
+      "UMAP_2_lower": 2.0,
+      "UMAP_2_upper": 3.5
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -4.0,
+      "UMAP_2": 3.75,
+      "UMAP_1_lower": -4.5,
+      "UMAP_1_upper": -3.5,
+      "UMAP_2_lower": 3.5,
+      "UMAP_2_upper": 4.0
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -4.0,
+      "UMAP_2": 4.25,
+      "UMAP_1_lower": -4.5,
+      "UMAP_1_upper": -3.5,
+      "UMAP_2_lower": 4.0,
+      "UMAP_2_upper": 4.5
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -3.25,
+      "UMAP_2": 3.75,
+      "UMAP_1_lower": -3.5,
+      "UMAP_1_upper": -3.0,
+      "UMAP_2_lower": 3.5,
+      "UMAP_2_upper": 4.0
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -3.25,
+      "UMAP_2": 4.25,
+      "UMAP_1_lower": -3.5,
+      "UMAP_1_upper": -3.0,
+      "UMAP_2_lower": 4.0,
+      "UMAP_2_upper": 4.5
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -2.75,
+      "UMAP_2": 3.75,
+      "UMAP_1_lower": -3.0,
+      "UMAP_1_upper": -2.5,
+      "UMAP_2_lower": 3.5,
+      "UMAP_2_upper": 4.0
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -2.75,
+      "UMAP_2": 4.25,
+      "UMAP_1_lower": -3.0,
+      "UMAP_1_upper": -2.5,
+      "UMAP_2_lower": 4.0,
+      "UMAP_2_upper": 4.5
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -2.25,
+      "UMAP_2": 3.75,
+      "UMAP_1_lower": -2.5,
+      "UMAP_1_upper": -2.0,
+      "UMAP_2_lower": 3.5,
+      "UMAP_2_upper": 4.0
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -2.25,
+      "UMAP_2": 4.25,
+      "UMAP_1_lower": -2.5,
+      "UMAP_1_upper": -2.0,
+      "UMAP_2_lower": 4.0,
+      "UMAP_2_upper": 4.5
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -1.75,
+      "UMAP_2": 3.75,
+      "UMAP_1_lower": -2.0,
+      "UMAP_1_upper": -1.5,
+      "UMAP_2_lower": 3.5,
+      "UMAP_2_upper": 4.0
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -1.75,
+      "UMAP_2": 4.25,
+      "UMAP_1_lower": -2.0,
+      "UMAP_1_upper": -1.5,
+      "UMAP_2_lower": 4.0,
+      "UMAP_2_upper": 4.5
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -3.75,
+      "UMAP_2": 5.0,
+      "UMAP_1_lower": -4.0,
+      "UMAP_1_upper": -3.5,
+      "UMAP_2_lower": 4.5,
+      "UMAP_2_upper": 5.5
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -3.25,
+      "UMAP_2": 4.75,
+      "UMAP_1_lower": -3.5,
+      "UMAP_1_upper": -3.0,
+      "UMAP_2_lower": 4.5,
+      "UMAP_2_upper": 5.0
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -3.25,
+      "UMAP_2": 5.25,
+      "UMAP_1_lower": -3.5,
+      "UMAP_1_upper": -3.0,
+      "UMAP_2_lower": 5.0,
+      "UMAP_2_upper": 5.5
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -2.75,
+      "UMAP_2": 4.75,
+      "UMAP_1_lower": -3.0,
+      "UMAP_1_upper": -2.5,
+      "UMAP_2_lower": 4.5,
+      "UMAP_2_upper": 5.0
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -2.75,
+      "UMAP_2": 5.5,
+      "UMAP_1_lower": -3.0,
+      "UMAP_1_upper": -2.5,
+      "UMAP_2_lower": 5.0,
+      "UMAP_2_upper": 6.0
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -2.25,
+      "UMAP_2": 4.75,
+      "UMAP_1_lower": -2.5,
+      "UMAP_1_upper": -2.0,
+      "UMAP_2_lower": 4.5,
+      "UMAP_2_upper": 5.0
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -2.25,
+      "UMAP_2": 5.25,
+      "UMAP_1_lower": -2.5,
+      "UMAP_1_upper": -2.0,
+      "UMAP_2_lower": 5.0,
+      "UMAP_2_upper": 5.5
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -2.25,
+      "UMAP_2": 6.0,
+      "UMAP_1_lower": -2.5,
+      "UMAP_1_upper": -2.0,
+      "UMAP_2_lower": 5.5,
+      "UMAP_2_upper": 6.5
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -1.75,
+      "UMAP_2": 4.75,
+      "UMAP_1_lower": -2.0,
+      "UMAP_1_upper": -1.5,
+      "UMAP_2_lower": 4.5,
+      "UMAP_2_upper": 5.0
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -1.75,
+      "UMAP_2": 5.25,
+      "UMAP_1_lower": -2.0,
+      "UMAP_1_upper": -1.5,
+      "UMAP_2_lower": 5.0,
+      "UMAP_2_upper": 5.5
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -1.75,
+      "UMAP_2": 5.75,
+      "UMAP_1_lower": -2.0,
+      "UMAP_1_upper": -1.5,
+      "UMAP_2_lower": 5.5,
+      "UMAP_2_upper": 6.0
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -1.75,
+      "UMAP_2": 6.5,
+      "UMAP_1_lower": -2.0,
+      "UMAP_1_upper": -1.5,
+      "UMAP_2_lower": 6.0,
+      "UMAP_2_upper": 7.0
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -1.25,
+      "UMAP_2": 3.75,
+      "UMAP_1_lower": -1.5,
+      "UMAP_1_upper": -1.0,
+      "UMAP_2_lower": 3.5,
+      "UMAP_2_upper": 4.0
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -1.25,
+      "UMAP_2": 4.25,
+      "UMAP_1_lower": -1.5,
+      "UMAP_1_upper": -1.0,
+      "UMAP_2_lower": 4.0,
+      "UMAP_2_upper": 4.5
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -0.75,
+      "UMAP_2": 3.75,
+      "UMAP_1_lower": -1.0,
+      "UMAP_1_upper": -0.5,
+      "UMAP_2_lower": 3.5,
+      "UMAP_2_upper": 4.0
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -0.75,
+      "UMAP_2": 4.25,
+      "UMAP_1_lower": -1.0,
+      "UMAP_1_upper": -0.5,
+      "UMAP_2_lower": 4.0,
+      "UMAP_2_upper": 4.5
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -1.25,
+      "UMAP_2": 4.75,
+      "UMAP_1_lower": -1.5,
+      "UMAP_1_upper": -1.0,
+      "UMAP_2_lower": 4.5,
+      "UMAP_2_upper": 5.0
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -0.75,
+      "UMAP_2": 4.75,
+      "UMAP_1_lower": -1.0,
+      "UMAP_1_upper": -0.5,
+      "UMAP_2_lower": 4.5,
+      "UMAP_2_upper": 5.0
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -1.25,
+      "UMAP_2": 5.25,
+      "UMAP_1_lower": -1.5,
+      "UMAP_1_upper": -1.0,
+      "UMAP_2_lower": 5.0,
+      "UMAP_2_upper": 5.5
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -0.75,
+      "UMAP_2": 5.25,
+      "UMAP_1_lower": -1.0,
+      "UMAP_1_upper": -0.5,
+      "UMAP_2_lower": 5.0,
+      "UMAP_2_upper": 5.5
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -1.25,
+      "UMAP_2": 5.75,
+      "UMAP_1_lower": -1.5,
+      "UMAP_1_upper": -1.0,
+      "UMAP_2_lower": 5.5,
+      "UMAP_2_upper": 6.0
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -0.75,
+      "UMAP_2": 5.75,
+      "UMAP_1_lower": -1.0,
+      "UMAP_1_upper": -0.5,
+      "UMAP_2_lower": 5.5,
+      "UMAP_2_upper": 6.0
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -1.25,
+      "UMAP_2": 6.5,
+      "UMAP_1_lower": -1.5,
+      "UMAP_1_upper": -1.0,
+      "UMAP_2_lower": 6.0,
+      "UMAP_2_upper": 7.0
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -0.75,
+      "UMAP_2": 6.75,
+      "UMAP_1_lower": -1.0,
+      "UMAP_1_upper": -0.5,
+      "UMAP_2_lower": 6.0,
+      "UMAP_2_upper": 7.5
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -0.25,
+      "UMAP_2": 3.75,
+      "UMAP_1_lower": -0.5,
+      "UMAP_1_upper": 0.0,
+      "UMAP_2_lower": 3.5,
+      "UMAP_2_upper": 4.0
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -0.25,
+      "UMAP_2": 4.25,
+      "UMAP_1_lower": -0.5,
+      "UMAP_1_upper": 0.0,
+      "UMAP_2_lower": 4.0,
+      "UMAP_2_upper": 4.5
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -0.25,
+      "UMAP_2": 4.75,
+      "UMAP_1_lower": -0.5,
+      "UMAP_1_upper": 0.0,
+      "UMAP_2_lower": 4.5,
+      "UMAP_2_upper": 5.0
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -0.25,
+      "UMAP_2": 5.25,
+      "UMAP_1_lower": -0.5,
+      "UMAP_1_upper": 0.0,
+      "UMAP_2_lower": 5.0,
+      "UMAP_2_upper": 5.5
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -0.25,
+      "UMAP_2": 5.75,
+      "UMAP_1_lower": -0.5,
+      "UMAP_1_upper": 0.0,
+      "UMAP_2_lower": 5.5,
+      "UMAP_2_upper": 6.0
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": -0.25,
+      "UMAP_2": 6.5,
+      "UMAP_1_lower": -0.5,
+      "UMAP_1_upper": 0.0,
+      "UMAP_2_lower": 6.0,
+      "UMAP_2_upper": 7.0
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 0.25,
+      "UMAP_2": 3.75,
+      "UMAP_1_lower": 0.0,
+      "UMAP_1_upper": 0.5,
+      "UMAP_2_lower": 3.5,
+      "UMAP_2_upper": 4.0
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 0.25,
+      "UMAP_2": 4.25,
+      "UMAP_1_lower": 0.0,
+      "UMAP_1_upper": 0.5,
+      "UMAP_2_lower": 4.0,
+      "UMAP_2_upper": 4.5
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 0.25,
+      "UMAP_2": 4.75,
+      "UMAP_1_lower": 0.0,
+      "UMAP_1_upper": 0.5,
+      "UMAP_2_lower": 4.5,
+      "UMAP_2_upper": 5.0
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 0.25,
+      "UMAP_2": 5.25,
+      "UMAP_1_lower": 0.0,
+      "UMAP_1_upper": 0.5,
+      "UMAP_2_lower": 5.0,
+      "UMAP_2_upper": 5.5
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 2.0,
+      "UMAP_2": 3.75,
+      "UMAP_1_lower": 0.5,
+      "UMAP_1_upper": 3.5,
+      "UMAP_2_lower": 3.5,
+      "UMAP_2_upper": 4.0
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 1.5,
+      "UMAP_2": 4.25,
+      "UMAP_1_lower": 0.5,
+      "UMAP_1_upper": 2.5,
+      "UMAP_2_lower": 4.0,
+      "UMAP_2_upper": 4.5
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 1.0,
+      "UMAP_2": 4.75,
+      "UMAP_1_lower": 0.5,
+      "UMAP_1_upper": 1.5,
+      "UMAP_2_lower": 4.5,
+      "UMAP_2_upper": 5.0
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 1.0,
+      "UMAP_2": 5.25,
+      "UMAP_1_lower": 0.5,
+      "UMAP_1_upper": 1.5,
+      "UMAP_2_lower": 5.0,
+      "UMAP_2_upper": 5.5
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 0.25,
+      "UMAP_2": 5.75,
+      "UMAP_1_lower": 0.0,
+      "UMAP_1_upper": 0.5,
+      "UMAP_2_lower": 5.5,
+      "UMAP_2_upper": 6.0
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 0.25,
+      "UMAP_2": 6.5,
+      "UMAP_1_lower": 0.0,
+      "UMAP_1_upper": 0.5,
+      "UMAP_2_lower": 6.0,
+      "UMAP_2_upper": 7.0
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 0.75,
+      "UMAP_2": 5.75,
+      "UMAP_1_lower": 0.5,
+      "UMAP_1_upper": 1.0,
+      "UMAP_2_lower": 5.5,
+      "UMAP_2_upper": 6.0
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 0.75,
+      "UMAP_2": 6.5,
+      "UMAP_1_lower": 0.5,
+      "UMAP_1_upper": 1.0,
+      "UMAP_2_lower": 6.0,
+      "UMAP_2_upper": 7.0
+    },
+    {
+      "author_cell_type": "Periportal LSEC",
+      "endothelial_bed_group": "Sinusoidal LSEC",
+      "UMAP_1": 2.0,
+      "UMAP_2": 6.5,
+      "UMAP_1_lower": 1.0,
+      "UMAP_1_upper": 3.0,
+      "UMAP_2_lower": 5.5,
+      "UMAP_2_upper": 7.5
+    },
+    {
+      "author_cell_type": "Portal Vein",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -5.25,
+      "UMAP_2": -4.5,
+      "UMAP_1_lower": -5.5,
+      "UMAP_1_upper": -5.0,
+      "UMAP_2_lower": -5.0,
+      "UMAP_2_upper": -4.0
+    },
+    {
+      "author_cell_type": "Portal Vein",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -5.5,
+      "UMAP_2": -3.75,
+      "UMAP_1_lower": -6.0,
+      "UMAP_1_upper": -5.0,
+      "UMAP_2_lower": -4.0,
+      "UMAP_2_upper": -3.5
+    },
+    {
+      "author_cell_type": "Portal Vein",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -5.5,
+      "UMAP_2": -3.25,
+      "UMAP_1_lower": -6.0,
+      "UMAP_1_upper": -5.0,
+      "UMAP_2_lower": -3.5,
+      "UMAP_2_upper": -3.0
+    },
+    {
+      "author_cell_type": "Portal Vein",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -4.75,
+      "UMAP_2": -4.75,
+      "UMAP_1_lower": -5.0,
+      "UMAP_1_upper": -4.5,
+      "UMAP_2_lower": -5.5,
+      "UMAP_2_upper": -4.0
+    },
+    {
+      "author_cell_type": "Portal Vein",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -4.75,
+      "UMAP_2": -3.75,
+      "UMAP_1_lower": -5.0,
+      "UMAP_1_upper": -4.5,
+      "UMAP_2_lower": -4.0,
+      "UMAP_2_upper": -3.5
+    },
+    {
+      "author_cell_type": "Portal Vein",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -4.75,
+      "UMAP_2": -3.25,
+      "UMAP_1_lower": -5.0,
+      "UMAP_1_upper": -4.5,
+      "UMAP_2_lower": -3.5,
+      "UMAP_2_upper": -3.0
+    },
+    {
+      "author_cell_type": "Portal Vein",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -4.25,
+      "UMAP_2": -4.75,
+      "UMAP_1_lower": -4.5,
+      "UMAP_1_upper": -4.0,
+      "UMAP_2_lower": -5.5,
+      "UMAP_2_upper": -4.0
+    },
+    {
+      "author_cell_type": "Portal Vein",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -4.25,
+      "UMAP_2": -3.75,
+      "UMAP_1_lower": -4.5,
+      "UMAP_1_upper": -4.0,
+      "UMAP_2_lower": -4.0,
+      "UMAP_2_upper": -3.5
+    },
+    {
+      "author_cell_type": "Portal Vein",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -4.25,
+      "UMAP_2": -3.25,
+      "UMAP_1_lower": -4.5,
+      "UMAP_1_upper": -4.0,
+      "UMAP_2_lower": -3.5,
+      "UMAP_2_upper": -3.0
+    },
+    {
+      "author_cell_type": "Portal Vein",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -3.75,
+      "UMAP_2": -4.5,
+      "UMAP_1_lower": -4.0,
+      "UMAP_1_upper": -3.5,
+      "UMAP_2_lower": -5.5,
+      "UMAP_2_upper": -3.5
+    },
+    {
+      "author_cell_type": "Portal Vein",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -3.25,
+      "UMAP_2": -5.0,
+      "UMAP_1_lower": -3.5,
+      "UMAP_1_upper": -3.0,
+      "UMAP_2_lower": -6.5,
+      "UMAP_2_upper": -3.5
+    },
+    {
+      "author_cell_type": "Portal Vein",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -1.5,
+      "UMAP_2": -5.0,
+      "UMAP_1_lower": -3.0,
+      "UMAP_1_upper": 0.0,
+      "UMAP_2_lower": -6.5,
+      "UMAP_2_upper": -3.5
+    },
+    {
+      "author_cell_type": "Portal Vein",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -1.75,
+      "UMAP_2": -3.25,
+      "UMAP_1_lower": -4.0,
+      "UMAP_1_upper": 0.5,
+      "UMAP_2_lower": -3.5,
+      "UMAP_2_upper": -3.0
+    },
+    {
+      "author_cell_type": "Portal Vein",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -5.5,
+      "UMAP_2": -2.5,
+      "UMAP_1_lower": -6.0,
+      "UMAP_1_upper": -5.0,
+      "UMAP_2_lower": -3.0,
+      "UMAP_2_upper": -2.0
+    },
+    {
+      "author_cell_type": "Portal Vein",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -4.75,
+      "UMAP_2": -2.75,
+      "UMAP_1_lower": -5.0,
+      "UMAP_1_upper": -4.5,
+      "UMAP_2_lower": -3.0,
+      "UMAP_2_upper": -2.5
+    },
+    {
+      "author_cell_type": "Portal Vein",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -4.75,
+      "UMAP_2": -2.25,
+      "UMAP_1_lower": -5.0,
+      "UMAP_1_upper": -4.5,
+      "UMAP_2_lower": -2.5,
+      "UMAP_2_upper": -2.0
+    },
+    {
+      "author_cell_type": "Portal Vein",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -4.25,
+      "UMAP_2": -2.75,
+      "UMAP_1_lower": -4.5,
+      "UMAP_1_upper": -4.0,
+      "UMAP_2_lower": -3.0,
+      "UMAP_2_upper": -2.5
+    },
+    {
+      "author_cell_type": "Portal Vein",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -4.25,
+      "UMAP_2": -2.25,
+      "UMAP_1_lower": -4.5,
+      "UMAP_1_upper": -4.0,
+      "UMAP_2_lower": -2.5,
+      "UMAP_2_upper": -2.0
+    },
+    {
+      "author_cell_type": "Portal Vein",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -3.75,
+      "UMAP_2": -2.75,
+      "UMAP_1_lower": -4.0,
+      "UMAP_1_upper": -3.5,
+      "UMAP_2_lower": -3.0,
+      "UMAP_2_upper": -2.5
+    },
+    {
+      "author_cell_type": "Portal Vein",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -3.75,
+      "UMAP_2": -2.25,
+      "UMAP_1_lower": -4.0,
+      "UMAP_1_upper": -3.5,
+      "UMAP_2_lower": -2.5,
+      "UMAP_2_upper": -2.0
+    },
+    {
+      "author_cell_type": "Portal Vein",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -3.25,
+      "UMAP_2": -2.75,
+      "UMAP_1_lower": -3.5,
+      "UMAP_1_upper": -3.0,
+      "UMAP_2_lower": -3.0,
+      "UMAP_2_upper": -2.5
+    },
+    {
+      "author_cell_type": "Portal Vein",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -3.25,
+      "UMAP_2": -2.25,
+      "UMAP_1_lower": -3.5,
+      "UMAP_1_upper": -3.0,
+      "UMAP_2_lower": -2.5,
+      "UMAP_2_upper": -2.0
+    },
+    {
+      "author_cell_type": "Portal Vein",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -2.75,
+      "UMAP_2": -2.75,
+      "UMAP_1_lower": -3.0,
+      "UMAP_1_upper": -2.5,
+      "UMAP_2_lower": -3.0,
+      "UMAP_2_upper": -2.5
+    },
+    {
+      "author_cell_type": "Portal Vein",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -2.75,
+      "UMAP_2": -2.25,
+      "UMAP_1_lower": -3.0,
+      "UMAP_1_upper": -2.5,
+      "UMAP_2_lower": -2.5,
+      "UMAP_2_upper": -2.0
+    },
+    {
+      "author_cell_type": "Portal Vein",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -2.25,
+      "UMAP_2": -2.75,
+      "UMAP_1_lower": -2.5,
+      "UMAP_1_upper": -2.0,
+      "UMAP_2_lower": -3.0,
+      "UMAP_2_upper": -2.5
+    },
+    {
+      "author_cell_type": "Portal Vein",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -2.25,
+      "UMAP_2": -2.25,
+      "UMAP_1_lower": -2.5,
+      "UMAP_1_upper": -2.0,
+      "UMAP_2_lower": -2.5,
+      "UMAP_2_upper": -2.0
+    },
+    {
+      "author_cell_type": "Portal Vein",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -1.0,
+      "UMAP_2": -2.5,
+      "UMAP_1_lower": -2.0,
+      "UMAP_1_upper": 0.0,
+      "UMAP_2_lower": -3.0,
+      "UMAP_2_upper": -2.0
+    },
+    {
+      "author_cell_type": "Portal Vein",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -4.25,
+      "UMAP_2": -1.75,
+      "UMAP_1_lower": -5.0,
+      "UMAP_1_upper": -3.5,
+      "UMAP_2_lower": -2.0,
+      "UMAP_2_upper": -1.5
+    },
+    {
+      "author_cell_type": "Portal Vein",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -3.25,
+      "UMAP_2": -1.75,
+      "UMAP_1_lower": -3.5,
+      "UMAP_1_upper": -3.0,
+      "UMAP_2_lower": -2.0,
+      "UMAP_2_upper": -1.5
+    },
+    {
+      "author_cell_type": "Portal Vein",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -2.75,
+      "UMAP_2": -1.75,
+      "UMAP_1_lower": -3.0,
+      "UMAP_1_upper": -2.5,
+      "UMAP_2_lower": -2.0,
+      "UMAP_2_upper": -1.5
+    },
+    {
+      "author_cell_type": "Portal Vein",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -1.0,
+      "UMAP_2": -1.75,
+      "UMAP_1_lower": -2.5,
+      "UMAP_1_upper": 0.5,
+      "UMAP_2_lower": -2.0,
+      "UMAP_2_upper": -1.5
+    },
+    {
+      "author_cell_type": "Portal Vein",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -4.0,
+      "UMAP_2": -1.25,
+      "UMAP_1_lower": -4.5,
+      "UMAP_1_upper": -3.5,
+      "UMAP_2_lower": -1.5,
+      "UMAP_2_upper": -1.0
+    },
+    {
+      "author_cell_type": "Portal Vein",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -3.25,
+      "UMAP_2": -1.25,
+      "UMAP_1_lower": -3.5,
+      "UMAP_1_upper": -3.0,
+      "UMAP_2_lower": -1.5,
+      "UMAP_2_upper": -1.0
+    },
+    {
+      "author_cell_type": "Portal Vein",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -2.75,
+      "UMAP_2": -1.25,
+      "UMAP_1_lower": -3.0,
+      "UMAP_1_upper": -2.5,
+      "UMAP_2_lower": -1.5,
+      "UMAP_2_upper": -1.0
+    },
+    {
+      "author_cell_type": "Portal Vein",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": -1.0,
+      "UMAP_2": -1.25,
+      "UMAP_1_lower": -2.5,
+      "UMAP_1_upper": 0.5,
+      "UMAP_2_lower": -1.5,
+      "UMAP_2_upper": -1.0
+    },
+    {
+      "author_cell_type": "Portal Vein",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": 0.25,
+      "UMAP_2": 3.75,
+      "UMAP_1_lower": -4.5,
+      "UMAP_1_upper": 5.0,
+      "UMAP_2_lower": -1.0,
+      "UMAP_2_upper": 8.5
+    },
+    {
+      "author_cell_type": "Vascular Endothelial Cell",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": 0.25,
+      "UMAP_2": 0.0,
+      "UMAP_1_lower": -4.5,
+      "UMAP_1_upper": 5.0,
+      "UMAP_2_lower": -5.0,
+      "UMAP_2_upper": 5.0
+    },
+    {
+      "author_cell_type": "Vascular Endothelial Cell",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": 1.5,
+      "UMAP_2": 6.0,
+      "UMAP_1_lower": 0.5,
+      "UMAP_1_upper": 2.5,
+      "UMAP_2_lower": 5.5,
+      "UMAP_2_upper": 6.5
+    },
+    {
+      "author_cell_type": "Vascular Endothelial Cell",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": 3.5,
+      "UMAP_2": 5.75,
+      "UMAP_1_lower": 2.5,
+      "UMAP_1_upper": 4.5,
+      "UMAP_2_lower": 5.0,
+      "UMAP_2_upper": 6.5
+    },
+    {
+      "author_cell_type": "Vascular Endothelial Cell",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": 1.25,
+      "UMAP_2": 6.75,
+      "UMAP_1_lower": 0.5,
+      "UMAP_1_upper": 2.0,
+      "UMAP_2_lower": 6.5,
+      "UMAP_2_upper": 7.0
+    },
+    {
+      "author_cell_type": "Vascular Endothelial Cell",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": 2.25,
+      "UMAP_2": 6.75,
+      "UMAP_1_lower": 2.0,
+      "UMAP_1_upper": 2.5,
+      "UMAP_2_lower": 6.5,
+      "UMAP_2_upper": 7.0
+    },
+    {
+      "author_cell_type": "Vascular Endothelial Cell",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": 2.75,
+      "UMAP_2": 6.75,
+      "UMAP_1_lower": 2.5,
+      "UMAP_1_upper": 3.0,
+      "UMAP_2_lower": 6.5,
+      "UMAP_2_upper": 7.0
+    },
+    {
+      "author_cell_type": "Vascular Endothelial Cell",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": 3.25,
+      "UMAP_2": 6.75,
+      "UMAP_1_lower": 3.0,
+      "UMAP_1_upper": 3.5,
+      "UMAP_2_lower": 6.5,
+      "UMAP_2_upper": 7.0
+    },
+    {
+      "author_cell_type": "Vascular Endothelial Cell",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": 4.0,
+      "UMAP_2": 6.75,
+      "UMAP_1_lower": 3.5,
+      "UMAP_1_upper": 4.5,
+      "UMAP_2_lower": 6.5,
+      "UMAP_2_upper": 7.0
+    },
+    {
+      "author_cell_type": "Vascular Endothelial Cell",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": 1.5,
+      "UMAP_2": 7.25,
+      "UMAP_1_lower": 1.0,
+      "UMAP_1_upper": 2.0,
+      "UMAP_2_lower": 7.0,
+      "UMAP_2_upper": 7.5
+    },
+    {
+      "author_cell_type": "Vascular Endothelial Cell",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": 2.25,
+      "UMAP_2": 7.25,
+      "UMAP_1_lower": 2.0,
+      "UMAP_1_upper": 2.5,
+      "UMAP_2_lower": 7.0,
+      "UMAP_2_upper": 7.5
+    },
+    {
+      "author_cell_type": "Vascular Endothelial Cell",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": 2.75,
+      "UMAP_2": 7.25,
+      "UMAP_1_lower": 2.5,
+      "UMAP_1_upper": 3.0,
+      "UMAP_2_lower": 7.0,
+      "UMAP_2_upper": 7.5
+    },
+    {
+      "author_cell_type": "Vascular Endothelial Cell",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": 3.25,
+      "UMAP_2": 7.25,
+      "UMAP_1_lower": 3.0,
+      "UMAP_1_upper": 3.5,
+      "UMAP_2_lower": 7.0,
+      "UMAP_2_upper": 7.5
+    },
+    {
+      "author_cell_type": "Vascular Endothelial Cell",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": 3.75,
+      "UMAP_2": 7.25,
+      "UMAP_1_lower": 3.5,
+      "UMAP_1_upper": 4.0,
+      "UMAP_2_lower": 7.0,
+      "UMAP_2_upper": 7.5
+    },
+    {
+      "author_cell_type": "Vascular Endothelial Cell",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": 4.75,
+      "UMAP_2": 7.25,
+      "UMAP_1_lower": 4.0,
+      "UMAP_1_upper": 5.5,
+      "UMAP_2_lower": 7.0,
+      "UMAP_2_upper": 7.5
+    },
+    {
+      "author_cell_type": "Vascular Endothelial Cell",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": 2.25,
+      "UMAP_2": 8.0,
+      "UMAP_1_lower": 1.5,
+      "UMAP_1_upper": 3.0,
+      "UMAP_2_lower": 7.5,
+      "UMAP_2_upper": 8.5
+    },
+    {
+      "author_cell_type": "Vascular Endothelial Cell",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": 3.25,
+      "UMAP_2": 7.75,
+      "UMAP_1_lower": 3.0,
+      "UMAP_1_upper": 3.5,
+      "UMAP_2_lower": 7.5,
+      "UMAP_2_upper": 8.0
+    },
+    {
+      "author_cell_type": "Vascular Endothelial Cell",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": 3.25,
+      "UMAP_2": 8.5,
+      "UMAP_1_lower": 3.0,
+      "UMAP_1_upper": 3.5,
+      "UMAP_2_lower": 8.0,
+      "UMAP_2_upper": 9.0
+    },
+    {
+      "author_cell_type": "Vascular Endothelial Cell",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": 3.75,
+      "UMAP_2": 7.75,
+      "UMAP_1_lower": 3.5,
+      "UMAP_1_upper": 4.0,
+      "UMAP_2_lower": 7.5,
+      "UMAP_2_upper": 8.0
+    },
+    {
+      "author_cell_type": "Vascular Endothelial Cell",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": 3.75,
+      "UMAP_2": 8.25,
+      "UMAP_1_lower": 3.5,
+      "UMAP_1_upper": 4.0,
+      "UMAP_2_lower": 8.0,
+      "UMAP_2_upper": 8.5
+    },
+    {
+      "author_cell_type": "Vascular Endothelial Cell",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": 3.75,
+      "UMAP_2": 8.75,
+      "UMAP_1_lower": 3.5,
+      "UMAP_1_upper": 4.0,
+      "UMAP_2_lower": 8.5,
+      "UMAP_2_upper": 9.0
+    },
+    {
+      "author_cell_type": "Vascular Endothelial Cell",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": 4.25,
+      "UMAP_2": 7.75,
+      "UMAP_1_lower": 4.0,
+      "UMAP_1_upper": 4.5,
+      "UMAP_2_lower": 7.5,
+      "UMAP_2_upper": 8.0
+    },
+    {
+      "author_cell_type": "Vascular Endothelial Cell",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": 4.25,
+      "UMAP_2": 8.25,
+      "UMAP_1_lower": 4.0,
+      "UMAP_1_upper": 4.5,
+      "UMAP_2_lower": 8.0,
+      "UMAP_2_upper": 8.5
+    },
+    {
+      "author_cell_type": "Vascular Endothelial Cell",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": 4.25,
+      "UMAP_2": 8.75,
+      "UMAP_1_lower": 4.0,
+      "UMAP_1_upper": 4.5,
+      "UMAP_2_lower": 8.5,
+      "UMAP_2_upper": 9.0
+    },
+    {
+      "author_cell_type": "Vascular Endothelial Cell",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": 5.0,
+      "UMAP_2": 7.75,
+      "UMAP_1_lower": 4.5,
+      "UMAP_1_upper": 5.5,
+      "UMAP_2_lower": 7.5,
+      "UMAP_2_upper": 8.0
+    },
+    {
+      "author_cell_type": "Vascular Endothelial Cell",
+      "endothelial_bed_group": "Non-sinusoidal vascular EC",
+      "UMAP_1": 5.0,
+      "UMAP_2": 8.5,
+      "UMAP_1_lower": 4.5,
+      "UMAP_1_upper": 5.5,
+      "UMAP_2_lower": 8.0,
+      "UMAP_2_upper": 9.0
+    }
+  ]
+}

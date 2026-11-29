@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="11.30 53.58 148.61 65.23" width="160" height="160">
+<defs>
+    <radialGradient id="nudeSkin" cx="45%" cy="38%" r="62%">
+      <stop offset="0%" stop-color="#FADBD8"/>
+      <stop offset="68%" stop-color="#E6B0AA"/>
+      <stop offset="100%" stop-color="#C38179"/>
+    </radialGradient>
+  </defs>
+  <path d="M 98 92 C 126 94, 144 102, 152 94" fill="none" stroke="#D98880" stroke-width="4.2" stroke-linecap="round"/>
+  <ellipse cx="42" cy="108" rx="11" ry="6" transform="rotate(-24 42 108)" fill="#E6B0AA" stroke="#925B54" stroke-width="1.5"/>
+  <ellipse cx="92" cy="108" rx="12" ry="6.5" transform="rotate(22 92 108)" fill="#E6B0AA" stroke="#925B54" stroke-width="1.5"/>
+  <ellipse cx="44" cy="64" rx="10" ry="6" transform="rotate(24 44 64)" fill="#E6B0AA" stroke="#925B54" stroke-width="1.5"/>
+  <ellipse cx="92" cy="64" rx="11" ry="6" transform="rotate(-22 92 64)" fill="#E6B0AA" stroke="#925B54" stroke-width="1.5"/>
+  <path d="M 18 86 C 18 72, 34 62, 58 62 C 84 62, 108 68, 108 86 C 108 104, 84 110, 58 110 C 34 110, 18 100, 18 86 Z"
+        fill="url(#nudeSkin)" stroke="#925B54" stroke-width="2.0"/>
+  <circle cx="34" cy="74" r="7.5" fill="#F5B7B1" stroke="#925B54" stroke-width="1.4"/>
+  <circle cx="34" cy="98" r="7.5" fill="#F5B7B1" stroke="#925B54" stroke-width="1.4"/>
+  <circle cx="24" cy="81" r="1.8" fill="#641E16"/>
+  <circle cx="24" cy="91" r="1.8" fill="#641E16"/>
+  <ellipse cx="68" cy="84" rx="15" ry="10" fill="#B3E5FC" fill-opacity="0.82" stroke="#0288D1" stroke-width="1.6" stroke-dasharray="3 2"/>
+</svg>

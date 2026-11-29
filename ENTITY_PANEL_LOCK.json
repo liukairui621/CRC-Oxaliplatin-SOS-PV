@@ -1,0 +1,153 @@
+{
+  "schema_version": "1.1",
+  "study_mode": "pure_dry_lab",
+  "axes": {
+    "sinusoidal_capillarization_axis": [
+      "CD34",
+      "ESM1",
+      "FLT1",
+      "PECAM1",
+      "PLVAP",
+      "THBS1",
+      "TIE1",
+      "VWF"
+    ],
+    "lsec_fenestration_homeostasis_axis": [
+      "CLEC4G",
+      "DNASE1L3",
+      "FCGR2B",
+      "LYVE1",
+      "STAB2"
+    ],
+    "c3_cell_cycle_negative_control": [
+      "CCNB1",
+      "MKI67",
+      "PCNA",
+      "TOP2A"
+    ],
+    "c3_housekeeping_negative_control": [
+      "ACTB",
+      "RPLP0",
+      "RPS27A"
+    ]
+  },
+  "primary_endpoints": [
+    "GSE32384_Grade3_SOS_capillarization",
+    "GSE104645_oxaliplatin_ORR_orthogonal_safety",
+    "FAERS_nonJP_SOS_VOD_aOR_IPTW"
+  ],
+  "canonical_negative_controls": [
+    "MKI67",
+    "TOP2A",
+    "PCNA",
+    "CCNB1",
+    "RPLP0",
+    "RPS27A",
+    "ACTB",
+    "FAERS_generic_DILI"
+  ],
+  "cohorts": [
+    {
+      "cohort_id": "GSE32384",
+      "planned_role": "discovery",
+      "matrix_source": "author_processed",
+      "c1_pass": true,
+      "contact_history": "scouted_outcome",
+      "n_total": 24,
+      "total_events": 9,
+      "min_events_per_stratum": 9,
+      "exposure_type": "group",
+      "ci_metric": "smd",
+      "outcome_type": "binary",
+      "computed_tier": "exploratory",
+      "tier_reasons": [
+        "min_events_per_stratum=9 (< 10)"
+      ]
+    },
+    {
+      "cohort_id": "HLiCA_confirmed_EC",
+      "planned_role": "compartment_reference",
+      "matrix_source": "raw_counts",
+      "c1_pass": true,
+      "contact_history": "scouted_outcome",
+      "n_total": 103,
+      "min_n_per_group": 96,
+      "outcome_type": "continuous",
+      "ci_metric": "smd",
+      "ci_halfwidth": 0.25,
+      "computed_tier": "supporting",
+      "tier_reasons": [
+        "contact_history='scouted_outcome' (outcome data seen before plan lock; this cohort cannot close the evidence chain)",
+        "ci_halfwidth=0.25 on 'smd' scale (> 0.15)"
+      ]
+    },
+    {
+      "cohort_id": "GSE39396",
+      "planned_role": "purity_localization_support",
+      "matrix_source": "author_processed",
+      "c1_pass": true,
+      "contact_history": "metadata_only",
+      "n_total": 6,
+      "min_n_per_group": 6,
+      "outcome_type": "continuous",
+      "ci_metric": "smd",
+      "computed_tier": "exploratory",
+      "tier_reasons": [
+        "min_n_per_group=6 (< 30)"
+      ]
+    },
+    {
+      "cohort_id": "GSE104645",
+      "planned_role": "orthogonal_tumor_safety",
+      "matrix_source": "author_processed",
+      "c1_pass": true,
+      "contact_history": "metadata_only",
+      "n_total": 113,
+      "total_events": 66,
+      "min_events_per_stratum": 47,
+      "exposure_type": "continuous",
+      "multivariable_adjusted": true,
+      "n_covariates": 3,
+      "ci_metric": "or",
+      "ci_halfwidth": 0.38,
+      "computed_tier": "confirmatory",
+      "tier_reasons": []
+    },
+    {
+      "cohort_id": "FAERS_nonJP",
+      "planned_role": "primary_endpoint",
+      "matrix_source": "author_processed",
+      "c1_pass": true,
+      "contact_history": "metadata_only",
+      "n_total": 22663,
+      "total_events": 201,
+      "min_events_per_stratum": 40,
+      "exposure_type": "binary",
+      "multivariable_adjusted": true,
+      "n_covariates": 4,
+      "ci_metric": "or",
+      "ci_halfwidth": 0.34,
+      "computed_tier": "confirmatory",
+      "tier_reasons": []
+    },
+    {
+      "cohort_id": "JADER_202610",
+      "planned_role": "external_supportive_replication",
+      "matrix_source": "author_processed",
+      "c1_pass": true,
+      "contact_history": "metadata_only",
+      "n_total": 12539,
+      "total_events": 84,
+      "min_events_per_stratum": 20,
+      "exposure_type": "binary",
+      "multivariable_adjusted": true,
+      "n_covariates": 4,
+      "ci_metric": "or",
+      "ci_halfwidth": 0.46,
+      "computed_tier": "supporting",
+      "tier_reasons": [
+        "ci_halfwidth=0.46 on ln(or) scale (> 0.4)"
+      ]
+    }
+  ]
+}

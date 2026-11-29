@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="26.86 25.44 106.27 123.12" width="160" height="160">
+<defs>
+    <linearGradient id="dbSide" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#90CAF9"/>
+      <stop offset="45%" stop-color="#E3F2FD"/>
+      <stop offset="100%" stop-color="#42A5F5"/>
+    </linearGradient>
+    <linearGradient id="dbTop" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#E3F2FD"/>
+      <stop offset="100%" stop-color="#BBDEFB"/>
+    </linearGradient>
+  </defs>
+  <path d="M 32 104 L 32 130 A 48 13 0 0 0 128 130 L 128 104 Z" fill="url(#dbSide)" stroke="#1E3A5F" stroke-width="2.0"/>  <ellipse cx="80" cy="104" rx="48" ry="13" fill="url(#dbTop)" stroke="#1E3A5F" stroke-width="2.0"/>
+  <path d="M 32 74 L 32 100 A 48 13 0 0 0 128 100 L 128 74 Z" fill="url(#dbSide)" stroke="#1E3A5F" stroke-width="2.0"/>  <ellipse cx="80" cy="74" rx="48" ry="13" fill="url(#dbTop)" stroke="#1E3A5F" stroke-width="2.0"/>
+  <path d="M 32 44 L 32 70 A 48 13 0 0 0 128 70 L 128 44 Z" fill="url(#dbSide)" stroke="#1E3A5F" stroke-width="2.0"/>  <ellipse cx="80" cy="44" rx="48" ry="13" fill="url(#dbTop)" stroke="#1E3A5F" stroke-width="2.0"/>
+</svg>

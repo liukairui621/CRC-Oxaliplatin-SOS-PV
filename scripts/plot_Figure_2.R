@@ -1,6 +1,6 @@
 #!/usr/bin/env Rscript
 # ==============================================================================
-# plot_Figure_2.R (FIG v3.1 Native Laser-Aligned Asymmetric Composite)
+# plot_Figure_2.R (FIG v2.0 / v3.3 Bento 2D-Spanning Composite)
 # Endothelial Compartment Localization in HLiCA (N=96/103) & GSE39396 (N=6)
 # 100% dynamic lookup from plot_data/ & TRUTH_CARD.tsv; uncropped stratum axes
 # ==============================================================================
@@ -64,7 +64,7 @@ theme_panel_card <- function(base_size = 8.6, legend_pos = "bottom") {
     )
 }
 
-embed_complex_heatmap_panel <- function(ht_obj, width_px, height_px, tag_lbl, title_txt) {
+embed_complex_heatmap_panel <- function(ht_obj, width_px, height_px, tag_lbl, title_txt, sub_txt = NULL) {
   tmp_png <- tempfile(fileext = ".png")
   grDevices::png(tmp_png, width = width_px, height = height_px, res = 340, bg = "white")
   ComplexHeatmap::draw(
@@ -76,10 +76,11 @@ embed_complex_heatmap_panel <- function(ht_obj, width_px, height_px, tag_lbl, ti
   )
   grDevices::dev.off()
   im <- magick::image_trim(magick::image_read(tmp_png), fuzz = 2)
-  im <- magick::image_border(im, "white", "18x14")
+  im <- magick::image_border(im, "white", "16x12")
   magick::image_write(im, tmp_png, format = "png")
   on.exit(unlink(tmp_png), add = TRUE)
-  sci_embed_external_image_panel(tmp_png, tag = tag_lbl, title = title_txt)
+  p_img <- sci_embed_external_image_panel(tmp_png)
+  style_sci_panel(p_img, tag_lbl, title_txt, subtitle_text = sub_txt, wrap_blackbox = TRUE)
 }
 
 n_donors_umap <- as.integer(tc_num("S1-008", "N"))
@@ -104,7 +105,7 @@ umap_bins <- read_tsv(
     )
   )
 
-# Panel 2A: Native HLiCA 5-group UMAP with L-arrows & centroid pills
+# Panel 2A: Hero Native HLiCA 5-group UMAP (spans 2 sub-rows in bento_6_spatial)
 cent_2a <- umap_bins %>%
   group_by(fine_bed) %>%
   summarise(cx = median(UMAP_1), cy = median(UMAP_2), .groups = "drop")
@@ -117,7 +118,7 @@ ax_x0 <- xr2[1] - 0.03 * dx2
 ax_y0 <- yr2[1] - 0.03 * dy2
 
 p2a_raw <- ggplot(umap_bins, aes(x = UMAP_1, y = UMAP_2, colour = fine_bed, size = n_cells)) +
-  geom_point(alpha = 0.86) +
+  geom_point(alpha = 0.88) +
   scale_colour_manual(
     values = c(
       "Periportal LSEC" = "#0F766E",
@@ -128,23 +129,24 @@ p2a_raw <- ggplot(umap_bins, aes(x = UMAP_1, y = UMAP_2, colour = fine_bed, size
     ),
     guide = "none"
   ) +
-  scale_size_continuous(range = c(1.0, 3.8), breaks = c(25, 250, 1000), name = "Cells/bin") +
+  scale_size_continuous(range = c(1.2, 4.4), breaks = c(25, 250, 1000), name = "Cells/bin") +
   ggrepel::geom_label_repel(
     data = cent_2a, aes(x = cx, y = cy, label = fine_bed), inherit.aes = FALSE,
-    size = 2.45, fontface = "bold", fill = alpha("white", 0.90), linewidth = 0.16,
-    colour = pal$dark, box.padding = 0.25, seed = 42
+    size = 2.65, fontface = "bold", fill = alpha("white", 0.92), linewidth = 0.18,
+    colour = pal$dark, box.padding = 0.30, seed = 42
   ) +
-  annotate("segment", x = ax_x0, xend = ax_x0 + 0.19 * dx2, y = ax_y0, yend = ax_y0,
-           colour = pal$dark, linewidth = 0.55, arrow = arrow(length = unit(1.5, "mm"), type = "closed")) +
-  annotate("segment", x = ax_x0, xend = ax_x0, y = ax_y0, yend = ax_y0 + 0.19 * dy2,
-           colour = pal$dark, linewidth = 0.55, arrow = arrow(length = unit(1.5, "mm"), type = "closed")) +
-  annotate("text", x = ax_x0 + 0.095 * dx2, y = ax_y0 - 0.05 * dy2, label = "UMAP 1", size = 2.4, fontface = "bold") +
-  annotate("text", x = ax_x0 - 0.055 * dx2, y = ax_y0 + 0.095 * dy2, label = "UMAP 2", size = 2.4, fontface = "bold", angle = 90) +
+  annotate("segment", x = ax_x0, xend = ax_x0 + 0.18 * dx2, y = ax_y0, yend = ax_y0,
+           colour = pal$dark, linewidth = 0.58, arrow = arrow(length = unit(1.6, "mm"), type = "closed")) +
+  annotate("segment", x = ax_x0, xend = ax_x0, y = ax_y0, yend = ax_y0 + 0.18 * dy2,
+           colour = pal$dark, linewidth = 0.58, arrow = arrow(length = unit(1.6, "mm"), type = "closed")) +
+  annotate("text", x = ax_x0 + 0.09 * dx2, y = ax_y0 - 0.045 * dy2, label = "UMAP 1", size = 2.5, fontface = "bold") +
+  annotate("text", x = ax_x0 - 0.05 * dx2, y = ax_y0 + 0.09 * dy2, label = "UMAP 2", size = 2.5, fontface = "bold", angle = 90) +
   coord_cartesian(xlim = c(xr2[1] - 0.10 * dx2, xr2[2] + 0.07 * dx2), ylim = c(yr2[1] - 0.10 * dy2, yr2[2] + 0.07 * dy2), expand = FALSE) +
   theme_void() +
   theme(
     panel.background = element_rect(fill = "#F8FAFC", colour = "#CBD5E1", linewidth = 0.42),
-    legend.position = "bottom", legend.title = element_text(size = 7.8, face = "bold"), legend.text = element_text(size = 7.4)
+    legend.position = "bottom", legend.direction = "horizontal",
+    legend.title = element_text(size = 8.0, face = "bold"), legend.text = element_text(size = 7.6)
   )
 p2a <- style_sci_panel(
   p2a_raw, "A", "Healthy Liver Endothelial UMAP",
@@ -200,54 +202,16 @@ p2c_raw <- ggplot(h96_bins, aes(x = bed, y = mean_z, group = bin_id, colour = mo
   geom_point(size = 2.15) +
   scale_colour_manual(values = c("8-Gene Capillarization" = pal$injury, "5-Gene Fenestration" = pal$lsec), name = NULL) +
   annotate(
-    "text", x = 1.5, y = 1.33, hjust = 0.5, vjust = 1,
+    "text", x = 1.5, y = 1.35, hjust = 0.5, vjust = 1,
     label = sprintf("8-Gene Δ=%.2f (%s)\n5-Gene Δ=+%.2f (%s)", d_8g_h, fmt_p(p_8g_h), d_5g_h, fmt_p(p_5g_h)),
-    size = 2.50, fontface = "italic", colour = pal$dark
+    size = 2.48, fontface = "italic", colour = pal$dark
   ) +
-  coord_cartesian(ylim = c(-1.68, 1.40)) +
+  coord_cartesian(ylim = c(-1.68, 1.44)) +
   labs(x = sprintf("Paired Donor Beds (%d Strata × %d Pairs, N = %d)", n_strata, n_per_stratum, n_pairs), y = "Donor-Stratum Mean Score (z)") +
   theme_panel_card(base_size = 8.6, legend_pos = "bottom")
 p2c <- style_sci_panel(p2c_raw, "C", "Donor-Pair Stratum Trajectories", subtitle_text = "Each score independently ordered by paired bed difference")
 
-# Panel 2D: Paired Healthy Donor Bed Contrasts (N=96)
-hlica_comp <- read_tsv(
-  file.path(proj_dir, "plot_data/Gate2/HLiCA_compartment_plot_data.tsv"),
-  show_col_types = FALSE
-) %>%
-  filter(feature %in% c(
-    "SOS_Capillarization_8G", "SOS_Capillarization_7G_NoFLT1",
-    "LSEC_Fenestration_5G", "FLT1", "CD34", "VWF", "PECAM1", "PLVAP", "STAB2", "LYVE1"
-  )) %>%
-  mutate(
-    scale_group = factor(
-      if_else(
-        feature %in% c("SOS_Capillarization_8G", "SOS_Capillarization_7G_NoFLT1", "LSEC_Fenestration_5G"),
-        "Composites (z)", "Markers (log2 CPM+1)"
-      ),
-      levels = c("Composites (z)", "Markers (log2 CPM+1)")
-    ),
-    feat_label = recode(
-      feature,
-      "SOS_Capillarization_8G" = "8-Gene Score",
-      "SOS_Capillarization_7G_NoFLT1" = "7-Gene Subscore",
-      "LSEC_Fenestration_5G" = "5-Gene LSEC"
-    ),
-    direction = if_else(paired_mean_difference > 0, "Sinusoidal LSEC enriched", "Continuous EC enriched")
-  ) %>%
-  arrange(scale_group, paired_mean_difference) %>%
-  mutate(feat_label = factor(feat_label, levels = unique(feat_label)))
-
-p2d_raw <- ggplot(hlica_comp, aes(x = paired_mean_difference, y = feat_label, colour = direction)) +
-  geom_vline(xintercept = 0, linetype = "dashed", colour = pal$ref, linewidth = 0.45) +
-  geom_linerange(aes(xmin = paired_mean_ci95_low, xmax = paired_mean_ci95_high), linewidth = 0.72) +
-  geom_point(size = 2.35) +
-  facet_wrap(~ scale_group, scales = "free", ncol = 2) +
-  scale_colour_manual(values = c("Sinusoidal LSEC enriched" = pal$lsec, "Continuous EC enriched" = pal$injury), name = NULL) +
-  labs(x = "Paired Donor Δ (Sinusoidal LSEC − Continuous EC, 95% CI)", y = NULL) +
-  theme_panel_card(base_size = 8.6, legend_pos = "bottom")
-p2d <- style_sci_panel(p2d_raw, "D", "Paired Donor Bed Contrasts", subtitle_text = sprintf("Explicit sinusoidal LSEC vs continuous vascular EC (N = %d)", n_pairs))
-
-# Hero Panel 2E: Sorted Primary Colorectal Cancer ComplexHeatmap (GSE39396)
+# Hero Panel 2D: Sorted Primary Colorectal Cancer ComplexHeatmap (GSE39396; bottom-left wide slot in bento_6_spatial)
 gene_order_20 <- c(
   "CD34", "VWF", "PECAM1", "PLVAP", "TIE1", "ESM1", "FLT1", "THBS1",
   "STAB2", "FCGR2B", "LYVE1", "CLEC4G", "DNASE1L3",
@@ -306,7 +270,78 @@ ht_f2 <- Heatmap(
   border = "#334155",
   heatmap_legend_param = list(direction = "horizontal", title_gp = gpar(fontsize = 7.8, fontface = "bold"), labels_gp = gpar(fontsize = 7.2))
 )
-p2e <- embed_complex_heatmap_panel(ht_f2, width_px = 2650, height_px = 2100, tag_lbl = "E", title_txt = "Sorted CRC Cell-Fraction Matrix")
+p2d <- embed_complex_heatmap_panel(
+  ht_f2, width_px = 2700, height_px = 1950, tag_lbl = "D",
+  title_txt = "Sorted CRC Cell-Fraction Matrix",
+  sub_txt = sprintf("GSE39396 matched primary colorectal fractions (N = %d, %d arrays)", n_facs, n_arrays)
+)
+
+# Panel 2E: Cross-Cohort Endothelial Localization Dot-Heatmap (HLiCA N=96 & GSE39396 N=6; 0 errorbar clutter)
+feat_keep_2e <- c(
+  "SOS_Capillarization_8G", "SOS_Capillarization_7G_NoFLT1", "LSEC_Fenestration_5G",
+  "FLT1", "CD34", "VWF", "PECAM1", "PLVAP", "STAB2", "LYVE1"
+)
+feat_disp_2e <- c(
+  "SOS_Capillarization_8G" = "8-Gene Score",
+  "SOS_Capillarization_7G_NoFLT1" = "7-Gene Subscore",
+  "LSEC_Fenestration_5G" = "5-Gene LSEC",
+  "FLT1" = "FLT1",
+  "CD34" = "CD34",
+  "VWF" = "VWF",
+  "PECAM1" = "PECAM1",
+  "PLVAP" = "PLVAP",
+  "STAB2" = "STAB2",
+  "LYVE1" = "LYVE1"
+)
+
+col_hlica <- sprintf("HLiCA LSEC vs Vasc. EC (N=%d)", n_pairs)
+col_facs  <- sprintf("CRC CD31+ vs Non-EC (N=%d)", n_facs)
+
+hlica_2e <- read_tsv(file.path(proj_dir, "plot_data/Gate2/HLiCA_compartment_plot_data.tsv"), show_col_types = FALSE) %>%
+  filter(feature %in% feat_keep_2e) %>%
+  transmute(
+    feature,
+    comp_lbl = col_hlica,
+    dz_val = paired_cohen_dz,
+    p_val = paired_t_p
+  )
+
+facs_2e <- read_tsv(file.path(proj_dir, "plot_data/Gate2/FACS_localization_plot_data.tsv"), show_col_types = FALSE) %>%
+  filter(feature %in% feat_keep_2e) %>%
+  transmute(
+    feature,
+    comp_lbl = col_facs,
+    dz_val = paired_cohen_dz,
+    p_val = sign_flip_p_exact_two_sided
+  )
+
+d_flt1_h <- tc_num("S4-008", "estimate")
+p_flt1_h <- tc_num("S4-008", "P")
+
+f2e_df <- bind_rows(hlica_2e, facs_2e) %>%
+  mutate(
+    asinh_dz = asinh(dz_val),
+    comp_lbl = factor(comp_lbl, levels = c(col_hlica, col_facs)),
+    feat_lbl = factor(unname(feat_disp_2e[feature]), levels = rev(unname(feat_disp_2e[feat_keep_2e])))
+  )
+
+p2e_base <- plot_effect_dot_heatmap(
+  df = f2e_df,
+  row_col = "feat_lbl",
+  col_col = "comp_lbl",
+  effect_col = "asinh_dz",
+  p_col = "p_val",
+  effect_lim = 4.20,
+  effect_name = "asinh(dz)"
+) +
+  theme(
+    axis.text.y = element_text(face = "bold", size = 8.0, colour = pal$dark),
+    axis.text.x = element_text(angle = 16, hjust = 1, face = "bold", size = 7.9, colour = pal$dark)
+  )
+p2e <- style_sci_panel(
+  p2e_base, "E", "Paired Compartment Localization",
+  subtitle_text = sprintf("HLiCA FLT1 Δ=+%.2f log2(CPM+1) (%s)", d_flt1_h, fmt_p(p_flt1_h))
+)
 
 # Panel 2F: Patient-Paired FACS Trajectory (independent S4-047 & S4-033 lookups + log2 RMA)
 d_facs_8g   <- tc_num("S4-047", "estimate")
@@ -326,17 +361,15 @@ p2f_raw <- ggplot(facs_pat, aes(x = frac_grp, y = SOS_Capillarization_8G)) +
       "CD31+ vs non-EC (N=%d):\n8-Gene Δ=+%.2f z (P=%.5f)\nFLT1 Δ=+%.2f log2 RMA (P=%.5f)",
       n_facs, d_facs_8g, p_facs_8g, d_facs_flt1, p_facs_flt1
     ),
-    size = 2.40, fontface = "italic", colour = pal$dark
+    size = 2.38, fontface = "italic", colour = pal$dark
   ) +
   coord_cartesian(ylim = c(-0.85, 2.42)) +
   labs(x = sprintf("FACS-Sorted Colorectal Fractions (N = %d, %d Arrays)", n_facs, n_arrays), y = "8-Gene Capillarization Score (z)") +
   theme_panel_card(base_size = 8.6, legend_pos = "none")
 p2f <- style_sci_panel(p2f_raw, "F", "Paired CD31+ Fraction Trajectory", subtitle_text = "Exact patient-matched sign-flip contrasts")
 
-top_f2 <- (p2a | p2b | p2c) + plot_layout(widths = c(1.08, 1.32, 0.96))
-bot_f2 <- (p2d | p2e | p2f) + plot_layout(widths = c(1.08, 1.38, 0.90))
-fig2 <- (top_f2 / bot_f2) + plot_layout(heights = c(1.0, 1.18))
+fig2 <- assemble_sci_bento(list(p2a, p2b, p2c, p2d, p2e, p2f), preset = "bento_6_spatial")
 
-ggsave(file.path(out_dir, "Figure_2.pdf"), fig2, width = 16.2, height = 10.9, units = "in", bg = "white", device = cairo_pdf)
-ggsave(file.path(out_dir, "Figure_2.png"), fig2, width = 16.2, height = 10.9, units = "in", dpi = 320, bg = "white")
+ggsave(file.path(out_dir, "Figure_2.pdf"), fig2, width = 16.6, height = 11.6, units = "in", bg = "white", device = cairo_pdf)
+ggsave(file.path(out_dir, "Figure_2.png"), fig2, width = 16.6, height = 11.6, units = "in", dpi = 320, bg = "white")
 message("[OK] Rendered Figure_2 (.pdf & .png)")

@@ -1,20 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- cohort_patients.svg | Pure-Code Vector Bio-Icon | CC0-1.0 Zero-Watermark -->
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
-  <defs>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="11.74 24.86 136.51 106.27" width="160" height="160">
+<defs>
     <linearGradient id="patBlue" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#5DADE2"/>
-      <stop offset="100%" stop-color="#2874A6"/>
+      <stop offset="0%" stop-color="#64B5F6"/>
+      <stop offset="100%" stop-color="#1565C0"/>
     </linearGradient>
     <linearGradient id="patCoral" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#EC7063"/>
-      <stop offset="100%" stop-color="#B03A2E"/>
+      <stop offset="0%" stop-color="#EF9A9A"/>
+      <stop offset="100%" stop-color="#C62828"/>
     </linearGradient>
   </defs>
-  <circle cx="32" cy="40" r="10" fill="#85C1E9" stroke="#1B4F72" stroke-width="1.8"/>
-  <path d="M 16 86 C 16 64, 48 64, 48 86 Z" fill="url(#patBlue)" stroke="#1B4F72" stroke-width="1.8"/>
-  <circle cx="88" cy="40" r="10" fill="#F5B7B1" stroke="#78281F" stroke-width="1.8"/>
-  <path d="M 72 86 C 72 64, 104 64, 104 86 Z" fill="url(#patCoral)" stroke="#78281F" stroke-width="1.8"/>
-  <circle cx="60" cy="34" r="12" fill="#AED6F1" stroke="#154360" stroke-width="2.0"/>
-  <path d="M 40 92 C 40 64, 80 64, 80 92 Z" fill="url(#patBlue)" stroke="#154360" stroke-width="2.2"/>
+  <circle cx="42" cy="54" r="14" fill="#90CAF9" stroke="#0D47A1" stroke-width="2.0"/>
+  <path d="M 18 118 C 18 88, 66 88, 66 118 Z" fill="url(#patBlue)" stroke="#0D47A1" stroke-width="2.0"/>
+  <circle cx="118" cy="54" r="14" fill="#FFCDD2" stroke="#8E0000" stroke-width="2.0"/>
+  <path d="M 94 118 C 94 88, 142 88, 142 118 Z" fill="url(#patCoral)" stroke="#8E0000" stroke-width="2.0"/>
+  <circle cx="80" cy="46" r="16" fill="#BBDEFB" stroke="#0D47A1" stroke-width="2.4"/>
+  <path d="M 52 126 C 52 88, 108 88, 108 126 Z" fill="url(#patBlue)" stroke="#0D47A1" stroke-width="2.4"/>
 </svg>

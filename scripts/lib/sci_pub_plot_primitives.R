@@ -1,21 +1,22 @@
 #!/usr/bin/env Rscript
 # ==============================================================================
-# sci_pub_plot_primitives.R (v1.0)
+# sci_pub_plot_primitives.R (v1.3 — Bento 2D Spanning, 3:1 Breathing Gutter & Zero-Top-Gap Edition)
 # High-Density CAS Tier-1 / Tier-2-Top Bioinformatics Publication Primitives
 # ("重脚本做确定性手脚 + 薄文字做高维科学大脑" — Anti-Dust One-Call Visual Library)
 #
-# Eliminates monotonous bare dot-whisker / matplotlib stick plots by providing
-# 1-call, patchwork-compatible, zero-overlap publication builders:
-#   1. SCI_PALETTES & theme_sci_pub()        : NPG / Lancet / JCO / Cell low-saturation palettes
-#   2. style_sci_panel()                     : Uppercase A-H or Nature lowercase a-h + centered title
-#   3. sci_raincloud_panel()                 : Half-violin density + narrow box + donor jitter/paired lines
-#   4. sci_complex_heatmap_grob()            : ComplexHeatmap + clinical top tracks + right forest -> patchwork!
-#   5. sci_risk_triad_grob()                 : Waterfall risk + event track + gene heatmap triad
-#   6. sci_forest_table_grob()               : Zebra-striped aligned text columns + forest CI bars
-#   7. sci_umap_manifold_panel()             : ggrastr velvet micro-cloud OR Nebulosa/2D kernel density glow
-#   8. sci_chord_network_grob()              : circlize chord diagram (ZERO overlapping edge numbers!)
-#   9. sci_roc_with_inset_table()            : Merged ROC + bottom-right Delta-AUC/DeLong mini-table
-#  10. sci_embed_external_image_panel()      : Losslessly embed headless PyMOL 3D / WSI / HPA into patchwork
+# Eliminates monotonous bare dot-whisker / matplotlib stick plots AND fixes patchwork
+# `guide-box-top` title-gap chasms, panel crowding, and mechanical shelf-stacking:
+#   1. SCI_PALETTES, theme_sci_pub(), theme_legend_inside() : Zero `guide-box-top` inflation!
+#   2. style_sci_panel()                     : 3:1 Gestalt outer-to-inner breathing margins (26pt row / 24pt col gutter)
+#   3. assemble_sci_bento()                  : 2D cross-row Bento spanning layouts (`(pA | (pB / pC))` + asymmetric presets)
+#   4. sci_raincloud_panel()                 : Half-violin density + narrow box + donor jitter/paired lines
+#   5. sci_complex_heatmap_grob()            : ComplexHeatmap + clinical top tracks + right effect bars -> patchwork!
+#   6. sci_risk_triad_grob()                 : Waterfall risk + event track + gene heatmap triad (inside micro-legend)
+#   7. sci_forest_table_grob()               : Capped <=1 per paper; blocks sensitivity/ablation pseudo-forests!
+#   8. sci_umap_manifold_panel()             : ggrastr velvet micro-cloud OR 2D kernel density glow
+#   9. sci_chord_network_grob()              : circlize chord diagram (ZERO overlapping edge numbers!)
+#  10. sci_roc_with_inset_table(), sci_calibration_panel(), sci_dca_panel() : Unified aspect.ratio=1 + inside legends!
+#  11. sci_scurve_rank_panel(), sci_effect_dot_heatmap(), sci_dumbbell_shift_panel(), sci_scatter_hull_panel()
 # ==============================================================================
 
 suppressPackageStartupMessages({
@@ -63,11 +64,50 @@ theme_sci_pub <- function(base_size = 9.5, legend_pos = "bottom") {
     )
 }
 
-#' Align bold panel tag (A..H or Nature lowercase a..h) horizontally with centered panel title
-#' Default `wrap_blackbox = FALSE` keeps native ggplot2 objects so patchwork aligns axes & collects legends!
+#' Place discrete 2-4 group legends cleanly INSIDE an empty plot quadrant (`guide-box-top` = 0pt!)
+theme_legend_inside <- function(pos = "topright", ncol = 1, text_size = 8.0, bg_alpha = 0.86) {
+  if (is.character(pos)) {
+    pos <- match.arg(pos, c("topright", "topleft", "bottomright", "bottomleft"))
+    xy <- switch(
+      pos,
+      topright    = c(0.97, 0.97),
+      topleft     = c(0.03, 0.97),
+      bottomright = c(0.97, 0.04),
+      bottomleft  = c(0.03, 0.04)
+    )
+    just <- switch(
+      pos,
+      topright    = c(1, 1),
+      topleft     = c(0, 1),
+      bottomright = c(1, 0),
+      bottomleft  = c(0, 0)
+    )
+  } else {
+    xy <- as.numeric(pos)[1:2]
+    just <- c(ifelse(xy[1] >= 0.5, 1, 0), ifelse(xy[2] >= 0.5, 1, 0))
+  }
+  theme(
+    legend.position = "inside",
+    legend.position.inside = xy,
+    legend.justification = just,
+    legend.direction = if (ncol > 1) "horizontal" else "vertical",
+    legend.background = element_rect(fill = scales::alpha("#FFFFFF", bg_alpha), colour = NA),
+    legend.key = element_blank(),
+    legend.key.size = unit(3.4, "mm"),
+    legend.spacing.y = unit(1.0, "pt"),
+    legend.margin = margin(t = 2, r = 3, b = 2, l = 3),
+    legend.title = element_text(face = "bold", size = text_size + 0.3, colour = "#0F172A"),
+    legend.text = element_text(size = text_size, colour = "#1E293B")
+  )
+}
+
+#' Align bold panel tag (A..H or Nature lowercase a..h) horizontally with centered panel title.
+#' Enforces 3:1 Gestalt outer-to-inner breathing margins (`t=12, r=13, b=14, l=11` -> 26pt row / 24pt col gutter,
+#' while keeping title-to-plot tight at 5.5pt so titles NEVER detach from their own plot or hug upper panels!).
 style_sci_panel <- function(
   p, tag_label, title_text, subtitle_text = NULL,
-  lowercase_tag = FALSE, title_size = 10.5, tag_size = 13.5, wrap_blackbox = FALSE
+  lowercase_tag = FALSE, title_size = 10.5, tag_size = 13.5, wrap_blackbox = FALSE,
+  outer_margin = margin(t = 12, r = 13, b = 14, l = 11)
 ) {
   tag_final <- if (isTRUE(lowercase_tag)) tolower(tag_label) else toupper(tag_label)
   has_sub <- !is.null(subtitle_text) && nzchar(subtitle_text)
@@ -83,17 +123,17 @@ style_sci_panel <- function(
         plot.title.position = "panel",
         plot.title = element_text(
           hjust = 0.5, vjust = 1, face = "bold", size = title_size, colour = "#0F172A",
-          margin = margin(t = 1.5, b = if (has_sub) 2 else 5)
+          margin = margin(t = 1.5, b = if (has_sub) 2.0 else 5.5)
         ),
         plot.subtitle = if (has_sub) {
-          element_text(hjust = 0.5, size = title_size * 0.80, colour = "#64748B", margin = margin(b = 5))
+          element_text(hjust = 0.5, size = title_size * 0.80, colour = "#64748B", margin = margin(b = 5.5))
         } else {
           element_blank()
         },
         plot.tag.location = "plot",
-        plot.tag.position = c(0.008, 0.992),
+        plot.tag.position = c(0.006, 0.992),
         plot.tag = element_text(face = "bold", size = tag_size, hjust = 0, vjust = 1, colour = "#000000"),
-        plot.margin = margin(t = 6, r = 8, b = 5, l = 6)
+        plot.margin = outer_margin
       )
     return(p_native)
   }
@@ -102,11 +142,11 @@ style_sci_panel <- function(
     labs(title = title_text, subtitle = if (has_sub) subtitle_text else NULL, tag = tag_final) +
     theme(
       plot.title.position = "panel",
-      plot.title = element_text(hjust = 0.5, vjust = 0.5, face = "bold", size = title_size, colour = "#0F172A", margin = margin(b = if (has_sub) 2 else 5)),
-      plot.subtitle = if (has_sub) element_text(hjust = 0.5, size = title_size * 0.80, colour = "#64748B", margin = margin(b = 5)) else element_blank(),
+      plot.title = element_text(hjust = 0.5, vjust = 0.5, face = "bold", size = title_size, colour = "#0F172A", margin = margin(b = if (has_sub) 2.0 else 5.5)),
+      plot.subtitle = if (has_sub) element_text(hjust = 0.5, size = title_size * 0.80, colour = "#64748B", margin = margin(b = 5.5)) else element_blank(),
       plot.tag.position = "topleft",
-      plot.tag = element_text(face = "bold", size = tag_size, hjust = 0, vjust = 0.5, colour = "#000000", margin = margin(b = 5)),
-      plot.margin = margin(t = 5, r = 8, b = 5, l = 5)
+      plot.tag = element_text(face = "bold", size = tag_size, hjust = 0, vjust = 0.5, colour = "#000000", margin = margin(b = 5.5)),
+      plot.margin = outer_margin
     )
   old_dev <- grDevices::dev.cur()
   grDevices::pdf(NULL)
@@ -124,6 +164,69 @@ style_sci_panel <- function(
     gt$layout$r[i_tag] <- 2
   }
   patchwork::wrap_elements(full = gt)
+}
+
+#' 2D Spanning Bento Mosaic Composer (Eliminates mechanical equal-height shelf stacking!)
+#' Supports asymmetric 2D cross-row spanning presets where Hero panels span 2 rows alongside stacked Satellites:
+#'   - "hero_left_3"       (3 panels): Left Hero A spans 2 rows | Right stacks B / C
+#'   - "hero_right_3"      (3 panels): Left stacks A / B | Right Hero C spans 2 rows
+#'   - "asymmetric_quad_4" (4 panels): Top (1 : 1.42) / Bottom (1.22 : 1) staggered interlock
+#'   - "hero_left_4"       (4 panels): Top (Hero A spanning 2 sub-rows | (B / C)) / Bottom wide D
+#'   - "clinical_2_over_3" (5 panels): Top (A | wide Hero B) / Bottom unified 1:1:1 triad (C | D | E)
+#'   - "bento_5_hero_tl"   (5 panels): Top (Hero A spanning 2 sub-rows | (B / C)) / Bottom (wide D | E)
+#'   - "bento_6_spatial"   (6 panels): Top (Hero A spanning 2 sub-rows | (B / C)) / Bottom (Hero D | E | F)
+#'   - "clinical_triad_6"  (6 panels): Aligned 2x3 with wide left anchor (1.62 : 1 : 1) and generous row corridor
+assemble_sci_bento <- function(panels, preset = "auto", collect_guides = FALSE, figure_margin = margin(10, 12, 10, 12)) {
+  stopifnot(is.list(panels), length(panels) >= 2)
+  n <- length(panels)
+  if (identical(preset, "auto")) {
+    preset <- switch(
+      as.character(n),
+      "2" = "pair_asymmetric",
+      "3" = "hero_left_3",
+      "4" = "asymmetric_quad_4",
+      "5" = "bento_5_hero_tl",
+      "6" = "bento_6_spatial",
+      "custom_grid"
+    )
+  }
+
+  composed <- switch(
+    preset,
+    pair_asymmetric = (panels[[1]] | panels[[2]]) + plot_layout(widths = c(1.32, 1.0)),
+    hero_left_3 = (panels[[1]] | (panels[[2]] / panels[[3]])) + plot_layout(widths = c(1.22, 1.0)),
+    hero_right_3 = ((panels[[1]] / panels[[2]]) | panels[[3]]) + plot_layout(widths = c(1.0, 1.22)),
+    asymmetric_quad_4 = (
+      ((panels[[1]] | panels[[2]]) + plot_layout(widths = c(1.0, 1.42))) /
+      ((panels[[3]] | panels[[4]]) + plot_layout(widths = c(1.22, 1.0)))
+    ) + plot_layout(heights = c(1.06, 1.0)),
+    hero_left_4 = (
+      ((panels[[1]] | (panels[[2]] / panels[[3]])) + plot_layout(widths = c(1.18, 1.0))) /
+      panels[[4]]
+    ) + plot_layout(heights = c(1.85, 0.95)),
+    clinical_2_over_3 = (
+      ((panels[[1]] | panels[[2]]) + plot_layout(widths = c(1.0, 1.65))) /
+      ((panels[[3]] | panels[[4]] | panels[[5]]) + plot_layout(widths = c(1.0, 1.0, 1.0)))
+    ) + plot_layout(heights = c(1.15, 1.0)),
+    bento_5_hero_tl = (
+      ((panels[[1]] | (panels[[2]] / panels[[3]])) + plot_layout(widths = c(1.18, 1.0))) /
+      ((panels[[4]] | panels[[5]]) + plot_layout(widths = c(1.28, 1.0)))
+    ) + plot_layout(heights = c(1.82, 1.05)),
+    bento_6_spatial = (
+      ((panels[[1]] | (panels[[2]] / panels[[3]])) + plot_layout(widths = c(1.16, 1.0))) /
+      ((panels[[4]] | panels[[5]] | panels[[6]]) + plot_layout(widths = c(1.38, 1.0, 1.0)))
+    ) + plot_layout(heights = c(1.85, 1.05)),
+    clinical_triad_6 = (
+      ((panels[[1]] | panels[[2]] | panels[[3]]) + plot_layout(widths = c(1.62, 1.0, 1.0))) /
+      ((panels[[4]] | panels[[5]] | panels[[6]]) + plot_layout(widths = c(1.62, 1.0, 1.0)))
+    ) + plot_layout(heights = c(1.10, 1.0)),
+    patchwork::wrap_plots(panels, ncol = min(3L, n))
+  )
+
+  if (isTRUE(collect_guides)) {
+    composed <- composed + plot_layout(guides = "collect") & theme(legend.position = "bottom", legend.direction = "horizontal")
+  }
+  composed + plot_annotation(theme = theme(plot.margin = figure_margin))
 }
 
 #' 1. Raincloud Plot (Half-eye kernel density + narrow boxplot + individual donor points / optional paired lines)
@@ -252,11 +355,15 @@ sci_complex_heatmap_grob <- function(
 }
 
 #' 3. Publication Table-Embedded Forest Plot (Zebra-striped text columns + CI forest + optional Meta Diamond)
+#' NOTE (v3.2 Anti-Pseudo-Forest Iron Law): Strictly capped at <= 1 panel across ALL Main Figures, reserved
+#' ONLY for >= 3 distinct independent cohorts (1 row per cohort) or 1 multivariable clinical covariate comparison.
+#' Confounder ladders, ablation checklists, and repeated single-cohort endpoints MUST go to Supplementary_Tables.xlsx!
 sci_forest_table_grob <- function(
   df, label_col, sub_col = NULL, n_col = NULL,
   est_col = "est", low_col = "low", high_col = "high", p_col = "p_txt", summary_col = NULL,
   null_val = 1.0, log_scale = FALSE, xlab = "Adjusted Effect (95% CI)",
-  subtitle = NULL, tag = NULL, title = NULL, lowercase_tag = FALSE
+  subtitle = NULL, tag = NULL, title = NULL, lowercase_tag = FALSE,
+  allow_supplementary = FALSE
 ) {
   df <- df[seq_len(nrow(df)), , drop = FALSE]
   df$row_idx <- rev(seq_len(nrow(df)))
@@ -270,6 +377,30 @@ sci_forest_table_grob <- function(
   }
   if (!is.null(n_col) && n_col %in% colnames(df)) {
     df$full_label <- paste0(df$full_label, " (n=", df[[n_col]], ")")
+  }
+
+  if (!isTRUE(allow_supplementary)) {
+    hdr_blob <- paste(c(title, subtitle), collapse = " ")
+    reg_labels <- df$full_label[!df$is_meta]
+    if (grepl("confounder\\s+control|coordinate[\\s\\-]+ablation|\\bablation\\b|sensitivity\\s+analysis|robustness\\s+check", hdr_blob, ignore.case = TRUE) ||
+        sum(grepl("\\bablation\\b|mean[\\s\\-]+pooling|\\bunadjusted\\b|\\badjusted\\s*:|\\badj\\.", reg_labels, ignore.case = TRUE)) >= 2) {
+      stop(
+        "[G7_AUDIT_SENSITIVITY_PSEUDO_FOREST] sci_forest_table_grob(): Confounder-adjustment ladders, ablation checklists, ",
+        "and unadjusted-vs-adjusted sensitivity stacks are STRICTLY FORBIDDEN in formal Main Figures! ",
+        "Move sensitivity/ablation rows to Supplementary_Tables.xlsx and plot real distributions (KM, calibration, scatter+density, or fold raincloud) in Main Figures."
+      )
+    }
+    cohort_Ids <- regmatches(
+      reg_labels,
+      regexpr("\\b(?:GSE[0-9]+|TCGA-[A-Z0-9]+|E-MTAB-[0-9]+|CPTAC(?:-[A-Z0-9]+)?|ICGC(?:-[A-Z0-9]+)?|METABRIC|CGGA(?:_[0-9]+)?|TARGET-[A-Z0-9]+)\\b", reg_labels)
+    )
+    if (length(cohort_Ids) > 0 && any(table(cohort_Ids) >= 2)) {
+      dup_coh <- names(which(table(cohort_Ids) >= 2))[1]
+      stop(
+        sprintf("[G7_AUDIT_SENSITIVITY_PSEUDO_FOREST] sci_forest_table_grob(): Cohort '%s' is repeated across multiple rows in a Main-Figure forest plot! ", dup_coh),
+        "A main-figure multi-cohort forest plot MUST represent independent cohorts with strictly 1 primary-endpoint row per cohort; move alternate endpoints/adjustments to Supplementary_Tables.xlsx."
+      )
+    }
   }
 
   zebra_df <- df[df$row_idx %% 2 == 0, , drop = FALSE]
@@ -343,9 +474,10 @@ sci_risk_triad_grob <- function(
     geom_point(size = 0.9) +
     geom_hline(yintercept = cutpoint, linetype = "dashed", colour = "#475569", linewidth = 0.4) +
     geom_vline(xintercept = cut_x, linetype = "dotted", colour = "#475569", linewidth = 0.4) +
-    scale_colour_manual(values = c("Low" = "#0F766E", "High" = "#B91C1C"), name = "Stratum") +
+    scale_colour_manual(values = c("Low" = "#0F766E", "High" = "#B91C1C"), name = NULL) +
     labs(x = NULL, y = "Score") +
-    theme_sci_pub(base_size = 8.5, legend_pos = "top") +
+    theme_sci_pub(base_size = 8.5, legend_pos = "none") +
+    theme_legend_inside("topleft", ncol = 2, text_size = 7.6) +
     theme(axis.text.x = element_blank(), axis.ticks.x = element_blank(), axis.line.x = element_blank(), plot.margin = margin(2, 6, 1, 6))
 
   d$ev_lbl <- ifelse(d[[event_col]] == 1, "Event", "Censored / Non-event")
@@ -457,7 +589,7 @@ sci_umap_manifold_panel <- function(
              colour = arrow_col, linewidth = 0.55, arrow = arrow(length = unit(1.6, "mm"), type = "closed")) +
     annotate("text", x = ax_x0 + 0.09 * dx, y = ax_y0 - 0.045 * dy, label = x_col, size = 2.5, fontface = "bold", colour = arrow_col) +
     annotate("text", x = ax_x0 - 0.045 * dx, y = ax_y0 + 0.09 * dy, label = y_col, size = 2.5, fontface = "bold", angle = 90, colour = arrow_col) +
-    coord_cartesian(xlim = c(xr[1] - 0.08 * dx, xr[2] + 0.05 * dx), ylim = c(yr[1] - 0.08 * dy, yr[2] + 0.05 * dy), expand = FALSE) +
+    coord_cartesian(xlim = c(xr[1] - 0.12 * dx, xr[2] + 0.06 * dx), ylim = c(yr[1] - 0.12 * dy, yr[2] + 0.06 * dy), expand = FALSE) +
     theme_void() +
     theme(
       panel.background = element_rect(fill = bg_col, colour = NA),
@@ -522,31 +654,81 @@ sci_chord_network_grob <- function(
   p
 }
 
-#' 7. Merged Multi-Model ROC + Bottom-Right Delta-AUC / DeLong Inset Mini-Table (1 Panel = 2 Views!)
+#' 7. Merged Multi-Model ROC + Bottom-Right Delta-AUC / DeLong Inset Mini-Table (aspect.ratio=1 + inside legend!)
 sci_roc_with_inset_table <- function(
   roc_df, model_col = "model", fpr_col = "fpr", tpr_col = "tpr",
-  inset_lines = NULL, palette = "npg", tag = NULL, title = NULL, lowercase_tag = FALSE
+  inset_lines = NULL, palette = "npg", subtitle = NULL, tag = NULL, title = NULL, lowercase_tag = FALSE
 ) {
   models <- unique(as.character(roc_df[[model_col]]))
   cols <- get_sci_palette(palette, length(models))
+  has_inset <- !is.null(inset_lines) && length(inset_lines) > 0
+  leg_xy <- if (has_inset) c(0.97, 0.30) else c(0.97, 0.05)
+
   p <- ggplot(roc_df, aes(x = .data[[fpr_col]], y = .data[[tpr_col]], colour = .data[[model_col]])) +
     geom_abline(slope = 1, intercept = 0, linetype = "dotted", colour = "#94A3B8", linewidth = 0.45) +
-    geom_path(linewidth = 0.85) +
+    geom_path(linewidth = 0.88) +
     scale_colour_manual(values = cols, name = NULL) +
-    coord_equal(xlim = c(0, 1), ylim = c(0, 1), expand = FALSE) +
+    coord_cartesian(xlim = c(0, 1), ylim = c(0, 1), expand = FALSE) +
     labs(x = "1 - Specificity (False Positive Rate)", y = "Sensitivity (True Positive Rate)") +
-    theme_sci_pub(legend_pos = "bottom") +
-    guides(colour = guide_legend(ncol = 2))
+    theme_sci_pub(legend_pos = "none") +
+    theme(aspect.ratio = 1) +
+    theme_legend_inside(pos = leg_xy, ncol = 1, text_size = 7.8)
 
-  if (!is.null(inset_lines) && length(inset_lines) > 0) {
+  if (has_inset) {
     p <- p + annotate(
-      "label", x = 0.97, y = 0.04, hjust = 1, vjust = 0,
+      "label", x = 0.97, y = 0.03, hjust = 1, vjust = 0,
       label = paste(inset_lines, collapse = "\n"),
-      size = 2.55, fill = scales::alpha("#F8FAFC", 0.92), colour = "#0F172A",
-      label.size = 0.25
+      size = 2.45, fill = scales::alpha("#F8FAFC", 0.92), colour = "#0F172A",
+      linewidth = 0.22
     )
   }
-  if (!is.null(tag) && !is.null(title)) return(style_sci_panel(p, tag, title, lowercase_tag = lowercase_tag))
+  if (!is.null(tag) && !is.null(title)) return(style_sci_panel(p, tag, title, subtitle_text = subtitle, lowercase_tag = lowercase_tag))
+  p
+}
+
+#' 7b. Unified Calibration Curve Panel (aspect.ratio=1 + top-left inside legend; matches ROC & DCA box height 1:1!)
+sci_calibration_panel <- function(
+  cal_df, pred_col = "pred", obs_col = "obs", model_col = "model",
+  low_col = NULL, high_col = NULL, xlab = "Predicted Event Probability", ylab = "Observed Event Fraction",
+  palette = "npg", subtitle = NULL, tag = NULL, title = NULL, lowercase_tag = FALSE
+) {
+  models <- unique(as.character(cal_df[[model_col]]))
+  cols <- get_sci_palette(palette, length(models))
+  p <- ggplot(cal_df, aes(x = .data[[pred_col]], y = .data[[obs_col]], colour = .data[[model_col]])) +
+    geom_abline(slope = 1, intercept = 0, linetype = "dashed", colour = "#94A3B8", linewidth = 0.45)
+  if (!is.null(low_col) && !is.null(high_col) && all(c(low_col, high_col) %in% colnames(cal_df))) {
+    p <- p + geom_errorbar(aes(ymin = .data[[low_col]], ymax = .data[[high_col]]), width = 0.018, linewidth = 0.45, alpha = 0.72)
+  }
+  p <- p +
+    geom_line(linewidth = 0.85) +
+    geom_point(size = 2.0) +
+    scale_colour_manual(values = cols, name = NULL) +
+    labs(x = xlab, y = ylab) +
+    theme_sci_pub(legend_pos = "none") +
+    theme(aspect.ratio = 1) +
+    theme_legend_inside("topleft", ncol = 1, text_size = 7.8)
+  if (!is.null(tag) && !is.null(title)) return(style_sci_panel(p, tag, title, subtitle_text = subtitle, lowercase_tag = lowercase_tag))
+  p
+}
+
+#' 7c. Unified Decision Curve Analysis (DCA) Panel (aspect.ratio=1 + top-right inside legend; matches ROC & Calibration!)
+sci_dca_panel <- function(
+  dca_df, thresh_col = "threshold", nb_col = "net_benefit", model_col = "model",
+  xlab = "Threshold Probability", ylab = "Net Benefit",
+  palette = "npg", subtitle = NULL, tag = NULL, title = NULL, lowercase_tag = FALSE
+) {
+  models <- unique(as.character(dca_df[[model_col]]))
+  cols <- get_sci_palette(palette, length(models))
+  p <- ggplot(dca_df, aes(x = .data[[thresh_col]], y = .data[[nb_col]], colour = .data[[model_col]], linetype = .data[[model_col]])) +
+    geom_hline(yintercept = 0, linetype = "dashed", colour = "#64748B", linewidth = 0.45) +
+    geom_line(linewidth = 0.82) +
+    scale_colour_manual(values = cols, name = NULL) +
+    scale_linetype_discrete(name = NULL) +
+    labs(x = xlab, y = ylab) +
+    theme_sci_pub(legend_pos = "none") +
+    theme(aspect.ratio = 1) +
+    theme_legend_inside("topright", ncol = 1, text_size = 7.8)
+  if (!is.null(tag) && !is.null(title)) return(style_sci_panel(p, tag, title, subtitle_text = subtitle, lowercase_tag = lowercase_tag))
   p
 }
 
@@ -603,7 +785,10 @@ sci_scurve_rank_panel <- function(
       max.overlaps = Inf, seed = 42
     )
   }
-  p <- p + labs(x = xlab, y = ylab) + theme_sci_pub(legend_pos = "top")
+  p <- p + labs(x = xlab, y = ylab) + theme_sci_pub(legend_pos = "none")
+  if (!is.null(status_col) && status_col %in% colnames(d)) {
+    p <- p + theme_legend_inside("topright", ncol = 1, text_size = 7.8)
+  }
   if (!is.null(tag) && !is.null(title)) return(style_sci_panel(p, tag, title, subtitle_text = subtitle, lowercase_tag = lowercase_tag))
   p
 }
@@ -611,13 +796,19 @@ sci_scurve_rank_panel <- function(
 #' 10. Cross-Modal / Multi-Cohort Effect-Size Dot-Heatmap with Significance Stars & ND Markers
 sci_effect_dot_heatmap <- function(
   df, row_col = "gene", col_col = "modality", effect_col = "effect", p_col = "p_val",
-  nd_col = NULL, effect_lim = 1.5, effect_name = "Effect (β / log2FC)",
+  nd_col = NULL, effect_lim = 1.5, p_cap = NULL, effect_name = "Effect (β / log2FC)",
   subtitle = NULL, tag = NULL, title = NULL, lowercase_tag = FALSE
 ) {
   d <- df
   d$is_nd <- if (!is.null(nd_col) && nd_col %in% colnames(d)) as.logical(d[[nd_col]]) else is.na(d[[effect_col]])
-  d$eff_cap <- pmax(pmin(d[[effect_col]], effect_lim), -effect_lim)
-  d$neg_log_p <- ifelse(is.na(d[[p_col]]) | d$is_nd, 0.2, pmin(-log10(pmax(d[[p_col]], 1e-12)), 8.0))
+  obs_eff <- d[[effect_col]][!d$is_nd]
+  max_abs_eff <- if (length(obs_eff) > 0 && any(is.finite(obs_eff))) max(abs(obs_eff), na.rm = TRUE) else effect_lim
+  eff_bound <- max(effect_lim, ceiling(max_abs_eff * 20) / 20)
+  d$eff_cap <- d[[effect_col]]
+  raw_nlp <- ifelse(is.na(d[[p_col]]) | d$is_nd, NA_real_, -log10(pmax(d[[p_col]], 1e-300)))
+  max_nlp <- if (any(is.finite(raw_nlp))) max(raw_nlp, na.rm = TRUE) else 1.5
+  p_bound <- if (is.null(p_cap)) ceiling(max_nlp * 10) / 10 else max(p_cap, ceiling(max_nlp * 10) / 10)
+  d$neg_log_p <- ifelse(is.na(raw_nlp), 0.2, pmin(raw_nlp, p_bound))
   d$star_lbl <- ifelse(
     d$is_nd, "",
     ifelse(d[[p_col]] < 0.001, "***", ifelse(d[[p_col]] < 0.01, "**", ifelse(d[[p_col]] < 0.05, "*", "")))
@@ -630,8 +821,8 @@ sci_effect_dot_heatmap <- function(
     geom_tile(fill = "#F8FAFC", colour = "#E2E8F0", linewidth = 0.4) +
     geom_point(data = obs_d, aes(size = neg_log_p, fill = eff_cap), shape = 21, colour = "#1E293B", stroke = 0.45) +
     geom_text(data = obs_d, aes(label = star_lbl), vjust = 0.72, size = 3.1, fontface = "bold", colour = "#0F172A") +
-    scale_fill_gradient2(low = "#2166AC", mid = "#FFFFFF", high = "#B2182B", midpoint = 0, limits = c(-effect_lim, effect_lim), name = effect_name) +
-    scale_size_continuous(range = c(3.2, 8.8), name = expression(-log[10](italic(P)))) +
+    scale_fill_gradient2(low = "#2166AC", mid = "#FFFFFF", high = "#B2182B", midpoint = 0, limits = c(-eff_bound, eff_bound), name = effect_name) +
+    scale_size_continuous(range = c(3.2, 8.8), limits = c(0, p_bound), name = expression(-log[10](italic(P)))) +
     labs(x = NULL, y = NULL) +
     theme_sci_pub(legend_pos = "right") +
     theme(
@@ -686,7 +877,8 @@ sci_dumbbell_shift_panel <- function(
     scale_colour_manual(values = stats::setNames(c("#475569", "#0F766E"), c(raw_label, adj_label)), name = NULL) +
     scale_y_continuous(breaks = d$row_idx, labels = d[[label_col]]) +
     labs(x = xlab, y = NULL) +
-    theme_sci_pub(legend_pos = "top") +
+    theme_sci_pub(legend_pos = "none") +
+    theme_legend_inside("bottomright", ncol = 1, text_size = 7.8) +
     theme(
       axis.line.y = element_blank(),
       axis.ticks.y = element_blank(),
@@ -720,7 +912,8 @@ sci_scatter_hull_panel <- function(
     scale_colour_manual(values = cols, name = NULL) +
     scale_fill_manual(values = cols, name = NULL) +
     labs(x = xlab, y = ylab) +
-    theme_sci_pub(legend_pos = "top")
+    theme_sci_pub(legend_pos = "none") +
+    theme_legend_inside("topleft", ncol = 1, text_size = 7.8)
 
   if (!is.null(stat_lines) && length(stat_lines) > 0) {
     xr <- range(df[[x_col]], na.rm = TRUE)
@@ -746,8 +939,9 @@ plot_risk_triad           <- sci_risk_triad_grob
 plot_velvet_umap          <- sci_umap_manifold_panel
 plot_clean_chord          <- sci_chord_network_grob
 plot_roc_with_delta_inset <- sci_roc_with_inset_table
+plot_calibration_curve    <- sci_calibration_panel
+plot_dca_curve            <- sci_dca_panel
 plot_scurve_rank          <- sci_scurve_rank_panel
 plot_effect_dot_heatmap   <- sci_effect_dot_heatmap
 plot_dumbbell_shift       <- sci_dumbbell_shift_panel
 plot_scatter_hull         <- sci_scatter_hull_panel
-

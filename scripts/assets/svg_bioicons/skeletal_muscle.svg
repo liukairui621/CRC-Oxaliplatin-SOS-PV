@@ -1,14 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- skeletal_muscle.svg | Pure-Code Vector Bio-Icon | CC0-1.0 Zero-Watermark -->
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
-  <defs>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="8.72 49.33 142.56 61.34" width="160" height="160">
+<defs>
     <linearGradient id="musGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#F5CBA7"/>
-      <stop offset="25%" stop-color="#CD6155"/>
-      <stop offset="75%" stop-color="#CD6155"/>
-      <stop offset="100%" stop-color="#F5CBA7"/>
+      <stop offset="0%" stop-color="#FED7AA"/>
+      <stop offset="25%" stop-color="#DC2626"/>
+      <stop offset="75%" stop-color="#DC2626"/>
+      <stop offset="100%" stop-color="#FED7AA"/>
     </linearGradient>
   </defs>
-  <path d="M 12 60 C 28 34, 92 34, 108 60 C 92 86, 28 86, 12 60 Z" fill="url(#musGrad)" stroke="#7B241C" stroke-width="2.4"/>
-  <path d="M 28 53 Q 60 44, 92 53 M 24 60 Q 60 60, 96 60 M 28 67 Q 60 76, 92 67" fill="none" stroke="#FADBD8" stroke-width="1.8"/>
+  <path d="M 16 80 C 38 44, 122 44, 144 80 C 122 116, 38 116, 16 80 Z" fill="url(#musGrad)" stroke="#7F1D1D" stroke-width="2.8"/>
+  <path d="M 38 70 Q 80 58, 122 70 M 32 80 Q 80 80, 128 80 M 38 90 Q 80 102, 122 90" fill="none" stroke="#FEE2E2" stroke-width="2.2"/>
 </svg>

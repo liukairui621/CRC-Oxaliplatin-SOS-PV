@@ -1,8 +1,8 @@
 #!/usr/bin/env Rscript
 # ==============================================================================
-# plot_Figure_1.R (FIG v3.1 Native Laser-Aligned Asymmetric Composite)
+# plot_Figure_1.R (FIG v2.0 / v3.3 Bento 2D-Spanning Composite)
 # Host Non-Tumor Liver Sinusoidal Capillarization & Ligand Context (GSE32384)
-# 100% dynamic lookup from plot_data/ & TRUTH_CARD.tsv; zero lollipop sticks
+# 100% dynamic lookup from plot_data/ & TRUTH_CARD.tsv; 0 forest / 0 dumbbell / 0 top-legend
 # ==============================================================================
 
 suppressPackageStartupMessages({
@@ -12,6 +12,7 @@ suppressPackageStartupMessages({
   library(circlize)
   library(grid)
   library(ggforce)
+  library(ggrepel)
   library(scales)
   library(dplyr)
   library(tidyr)
@@ -64,7 +65,7 @@ theme_panel_card <- function(base_size = 8.8, legend_pos = "bottom") {
     )
 }
 
-embed_complex_heatmap_panel <- function(ht_obj, width_px, height_px, tag_lbl, title_txt) {
+embed_complex_heatmap_panel <- function(ht_obj, width_px, height_px, tag_lbl, title_txt, sub_txt = NULL) {
   tmp_png <- tempfile(fileext = ".png")
   grDevices::png(tmp_png, width = width_px, height = height_px, res = 340, bg = "white")
   ComplexHeatmap::draw(
@@ -76,56 +77,20 @@ embed_complex_heatmap_panel <- function(ht_obj, width_px, height_px, tag_lbl, ti
   )
   grDevices::dev.off()
   im <- magick::image_trim(magick::image_read(tmp_png), fuzz = 2)
-  im <- magick::image_border(im, "white", "18x14")
+  im <- magick::image_border(im, "white", "16x12")
   magick::image_write(im, tmp_png, format = "png")
   on.exit(unlink(tmp_png), add = TRUE)
-  sci_embed_external_image_panel(tmp_png, tag = tag_lbl, title = title_txt)
+  p_img <- sci_embed_external_image_panel(tmp_png)
+  style_sci_panel(p_img, tag_lbl, title_txt, subtitle_text = sub_txt, wrap_blackbox = TRUE)
 }
 
-build_single_zebra_forest <- function(df, xlab_txt, null_val = 0.0, xlims = NULL, tag_lbl = NULL, title_txt = NULL, sub_txt = NULL) {
-  df <- df[seq_len(nrow(df)), , drop = FALSE]
-  df$row_idx <- rev(seq_len(nrow(df)))
-  df$sig_flag <- ifelse((df$low > null_val) | (df$high < null_val), "Sig", "NS")
-  df$right_col <- paste0(sprintf("%.2f (%.2f–%.2f)", df$est, df$low, df$high), "  ", df$p_txt)
-  zebra_df <- df[df$row_idx %% 2L == 0L, , drop = FALSE]
-  zebra_df$x_lo <- xlims[1]
-  zebra_df$x_hi <- xlims[2]
-
-  p <- ggplot(df, aes(y = row_idx)) +
-    geom_rect(
-      data = zebra_df,
-      aes(ymin = row_idx - 0.46, ymax = row_idx + 0.46, xmin = x_lo, xmax = x_hi),
-      inherit.aes = FALSE, fill = "#E2E8F0"
-    ) +
-    geom_vline(xintercept = null_val, linetype = "dashed", colour = pal$ref, linewidth = 0.48) +
-    geom_linerange(aes(xmin = low, xmax = high, colour = sig_flag), linewidth = 0.70) +
-    geom_point(aes(x = est, colour = sig_flag), size = 2.45, shape = 18) +
-    scale_colour_manual(values = c("Sig" = "#B91C1C", "NS" = "#334155")) +
-    scale_x_continuous(limits = xlims, expand = c(0, 0)) +
-    scale_y_continuous(
-      breaks = df$row_idx,
-      labels = df$disp_lbl,
-      sec.axis = sec_axis(~., breaks = df$row_idx, labels = df$right_col),
-      expand = expansion(add = c(0.55, 0.55))
-    ) +
-    labs(x = xlab_txt, y = NULL) +
-    theme_panel_card(base_size = 8.8, legend_pos = "none") +
-    theme(
-      axis.line.y = element_blank(),
-      axis.ticks.y = element_blank(),
-      axis.text.y.left = element_text(hjust = 1, face = "bold", size = 8.0, colour = pal$dark),
-      axis.text.y.right = element_text(hjust = 0, size = 7.5, colour = "#1E293B"),
-      panel.grid.major.y = element_blank()
-    )
-  style_sci_panel(p, tag_lbl, title_txt, subtitle_text = sub_txt)
-}
-
-# Dynamic denominators from TRUTH_CARD.tsv
+# Dynamic denominators and permutation anchors from TRUTH_CARD.tsv
 n_exp  <- as.integer(tc_num("S1-002", "N"))
 n_all  <- as.integer(tc_num("S1-003", "N"))
 n_g3   <- as.integer(tc_num("S1-005", "N"))
 n_g0   <- as.integer(tc_num("S1-006", "N"))
 n_untr <- as.integer(tc_num("S1-007", "N"))
+n_g3_u <- n_g3 + n_untr
 n_perm <- as.integer(tc_num("S3-002", "n_permutations"))
 
 lbl_untr <- sprintf("Untreated (n=%d)", n_untr)
@@ -148,7 +113,7 @@ gene_mod_vec <- factor(
   levels = c("Capillarization (8)", "Fenestration (5)", "Cell-Cycle (4)", "Housekeeping (3)")
 )
 
-# Panel 1A: Hero 20-Gene x 24-Biopsy ComplexHeatmap
+# Panel 1A: Hero 20-Gene x 24-Biopsy ComplexHeatmap (spans 2 sub-rows in bento_5_hero_tl)
 pat_ord <- gse32384_pat %>%
   mutate(
     hist_grp = factor(
@@ -209,14 +174,18 @@ ht_f1 <- Heatmap(
   cluster_rows = FALSE,
   show_column_names = FALSE,
   row_names_gp = gpar(fontsize = 8.0, fontface = "italic"),
-  column_title_gp = gpar(fontsize = 8.1, fontface = "bold"),
+  column_title_gp = gpar(fontsize = 8.0, fontface = "bold"),
   row_title_gp = gpar(fontsize = 7.8, fontface = "bold"),
   row_title_rot = 0,
   border = "#334155",
   heatmap_legend_param = list(direction = "horizontal", title_gp = gpar(fontsize = 8, fontface = "bold"), labels_gp = gpar(fontsize = 7.5))
 )
 
-p1a <- embed_complex_heatmap_panel(ht_f1, width_px = 3150, height_px = 2350, tag_lbl = "A", title_txt = "20-Gene Liver Biopsy Heatmap")
+p1a <- embed_complex_heatmap_panel(
+  ht_f1, width_px = 2850, height_px = 2450, tag_lbl = "A",
+  title_txt = "20-Gene Liver Biopsy Heatmap",
+  sub_txt = sprintf("GSE32384 non-tumor liver biopsies (N = %d; CD34* 20-gene BH q < 0.05)", n_all)
+)
 
 # Panel 1B: Exposed Composite Scores (Boxplot + Jitter; n < 15)
 gse32384_exp <- gse32384_pat %>%
@@ -244,17 +213,18 @@ exp_cols <- setNames(c(pal$protect, pal$injury), c(lbl_g0, lbl_g3))
 p1b_raw <- ggplot(exp_long, aes(x = score_name, y = z_val, colour = grp_lbl, fill = grp_lbl)) +
   geom_hline(yintercept = 0, linetype = "dashed", colour = pal$ref, linewidth = 0.42) +
   geom_boxplot(width = 0.56, outlier.shape = NA, alpha = 0.22, position = position_dodge(width = 0.68), linewidth = 0.48) +
-  geom_point(position = position_jitterdodge(jitter.width = 0.10, dodge.width = 0.68, seed = 42), size = 1.80, alpha = 0.92) +
+  geom_point(position = position_jitterdodge(jitter.width = 0.10, dodge.width = 0.68, seed = 42), size = 1.85, alpha = 0.92) +
   scale_colour_manual(values = exp_cols, name = NULL) +
   scale_fill_manual(values = exp_cols, name = NULL) +
   annotate(
-    "text", x = 2.50, y = 2.48, hjust = 0.5, vjust = 1,
+    "text", x = 0.58, y = 2.52, hjust = 0, vjust = 1,
     label = sprintf("8-Gene g=%.2f (%s, q=%.3f)\n5-Gene g=%.2f (%s)", g_8g, fmt_p(p_8g), q_8g, g_5g, fmt_p(p_5g)),
-    size = 2.52, fontface = "italic", colour = pal$dark
+    size = 2.50, fontface = "italic", colour = pal$dark
   ) +
-  coord_cartesian(ylim = c(-1.55, 2.56)) +
+  coord_cartesian(ylim = c(-1.60, 2.62)) +
   labs(x = NULL, y = sprintf("Standardized Score (z, N = %d)", n_exp)) +
-  theme_panel_card(base_size = 8.8, legend_pos = "bottom")
+  theme_panel_card(base_size = 8.8, legend_pos = "none") +
+  theme_legend_inside("topright", ncol = 1, text_size = 7.4)
 p1b <- style_sci_panel(p1b_raw, "B", "Exposed Liver Composite Scores", subtitle_text = sprintf("Oxaliplatin-exposed non-tumor liver (N = %d)", n_exp))
 
 # Panel 1C: Inverse Coupling Scatter with Honest Rounded Convex Hulls (plot_scatter_hull)
@@ -278,124 +248,90 @@ p1c_hull <- plot_scatter_hull(
   scale_colour_manual(values = exp_cols, name = NULL) +
   scale_fill_manual(values = exp_cols, name = NULL) +
   annotate(
-    "text", x = 1.56, y = 1.72, hjust = 1, vjust = 1,
+    "text", x = 1.58, y = 1.78, hjust = 1, vjust = 1,
     label = sprintf("Spearman ρ=%.2f (%s)\nPearson r=%.2f (%s)", coup_exp$spearman_rho[1], fmt_p(coup_exp$spearman_p_two_sided[1]), coup_exp$pearson_r[1], fmt_p(coup_exp$pearson_p_two_sided[1])),
-    size = 2.55, fontface = "italic", colour = pal$dark
+    size = 2.52, fontface = "italic", colour = pal$dark
   ) +
-  coord_cartesian(xlim = c(-1.66, 1.62), ylim = c(-1.38, 1.82)) +
-  theme_panel_card(base_size = 8.8, legend_pos = "bottom")
+  coord_cartesian(xlim = c(-1.68, 1.64), ylim = c(-1.62, 1.88)) +
+  theme_panel_card(base_size = 8.8, legend_pos = "none") +
+  theme_legend_inside("bottomleft", ncol = 1, text_size = 7.4)
 p1c <- style_sci_panel(p1c_hull, "C", "Inverse Fenestration Coupling", subtitle_text = sprintf("Non-parametric hulls (n = %d & %d; N = %d)", n_g0, n_g3, n_exp))
 
-# Panel 1D: Zebra Table-Forest of Composite & Top Marker Effects
+# Panel 1D: Multi-Contrast Host Sinusoidal & Control Dot-Heatmap (replaces forest + dumbbell!)
 q_cd34 <- tc_num("S2-002", "q")
 cd34_lbl <- sprintf("CD34* (q=%.4f)", q_cd34)
-lbl_8g_19 <- sprintf("8-Gene Score (N=%d)", n_exp)
-lbl_7g_19 <- sprintf("7-Gene No FLT1 (N=%d)", n_exp)
-lbl_8g_24 <- sprintf("8-Gene Score (N=%d)", n_all)
-lbl_5g_19 <- sprintf("5-Gene LSEC (N=%d)", n_exp)
 
-f1d_rows <- bind_rows(
-  host_eff_all %>%
-    filter(contrast == "grade3_vs_grade0", feature %in% c("SOS_Capillarization_8G", "SOS_Capillarization_7G_NoFLT1", "LSEC_Fenestration_5G", "CD34", "VWF", "PECAM1", "PLVAP", "FLT1")) %>%
-    mutate(scope_n = n_exp),
-  host_eff_all %>%
-    filter(contrast == "grade3_vs_combined_reference", feature == "SOS_Capillarization_8G") %>%
-    mutate(scope_n = n_all)
-) %>%
-  mutate(
-    disp_lbl = case_when(
-      feature == "SOS_Capillarization_8G" & scope_n == n_exp ~ lbl_8g_19,
-      feature == "SOS_Capillarization_8G" & scope_n == n_all ~ lbl_8g_24,
-      feature == "SOS_Capillarization_7G_NoFLT1" ~ lbl_7g_19,
-      feature == "LSEC_Fenestration_5G" ~ lbl_5g_19,
-      feature == "CD34" ~ cd34_lbl,
-      TRUE ~ sprintf("%s (N=%d)", feature, scope_n)
-    ),
-    est = hedges_g,
-    low = hedges_g_ci95_low,
-    high = hedges_g_ci95_high,
-    p_txt = fmt_p(wilcoxon_rank_sum_p)
-  )
-ord_1d <- c(
-  lbl_8g_19, lbl_7g_19, lbl_8g_24, cd34_lbl,
-  sprintf("VWF (N=%d)", n_exp), sprintf("PECAM1 (N=%d)", n_exp),
-  sprintf("PLVAP (N=%d)", n_exp), sprintf("FLT1 (N=%d)", n_exp), lbl_5g_19
+c3_hk <- host_c3 %>% filter(contrast == "grade3_vs_grade0", target_score == "SOS_Capillarization_8G", control_score == "Housekeeping_Ctrl_3G")
+c3_cc <- host_c3 %>% filter(contrast == "grade3_vs_grade0", target_score == "SOS_Capillarization_8G", control_score == "CellCycle_Ctrl_4G")
+ols_b <- tc_num("S3-010", "estimate")
+ols_p <- tc_num("S3-010", "P")
+
+col_c1 <- sprintf("Exposed G3 vs G0 (N=%d)", n_exp)
+col_c2 <- sprintf("All Livers G3 vs Ref (N=%d)", n_all)
+col_c3 <- sprintf("G3 vs Untreated (N=%d)", n_g3_u)
+
+feat_keep_1d <- c(
+  "SOS_Capillarization_8G", "SOS_Capillarization_7G_NoFLT1", "LSEC_Fenestration_5G",
+  "CellCycle_Ctrl_4G", "Housekeeping_Ctrl_3G",
+  "CD34", "VWF", "PECAM1", "PLVAP", "FLT1"
 )
-f1d_rows <- f1d_rows %>% slice(match(ord_1d, disp_lbl))
-p1d <- build_single_zebra_forest(
-  f1d_rows, xlab_txt = "Hedges' g (95% CI)", null_val = 0.0,
-  xlims = c(-1.85, 2.75), tag_lbl = "D", title_txt = "Composite & Marker Effect Table",
-  sub_txt = "Bias-corrected Hedges' g and Wilcoxon rank-sum P"
+feat_disp_1d <- c(
+  "SOS_Capillarization_8G" = "8-Gene Score",
+  "SOS_Capillarization_7G_NoFLT1" = "7-Gene No FLT1",
+  "LSEC_Fenestration_5G" = "5-Gene LSEC",
+  "CellCycle_Ctrl_4G" = "4-Gene Cell-Cycle",
+  "Housekeeping_Ctrl_3G" = "3-Gene Housekeep.",
+  "CD34" = cd34_lbl,
+  "VWF" = "VWF",
+  "PECAM1" = "PECAM1",
+  "PLVAP" = "PLVAP",
+  "FLT1" = "FLT1"
 )
 
-# Panel 1E: Directional Dumbbell Shift (Control |d| -> Target |d|; zero lollipop sticks)
-c3_sub <- host_c3 %>%
-  filter(contrast == "grade3_vs_grade0") %>%
-  mutate(
-    comp_lbl = case_when(
-      target_score == "SOS_Capillarization_8G" & control_score == "Housekeeping_Ctrl_3G" ~ "8-Gene vs Housekeeping",
-      target_score == "SOS_Capillarization_7G_NoFLT1" & control_score == "Housekeeping_Ctrl_3G" ~ "7-Gene vs Housekeeping",
-      target_score == "SOS_Capillarization_7G_NoFLT1" & control_score == "CellCycle_Ctrl_4G" ~ "7-Gene vs Cell-Cycle",
-      TRUE ~ "8-Gene vs Cell-Cycle"
-    ),
-    abs_ctrl = abs(control_cohen_d),
-    abs_targ = abs(target_cohen_d),
-    right_lbl = sprintf("Δ|d|=%.2f (%s)", delta_abs_d, fmt_p(p_diff_exact_two_sided))
+f1d_df <- host_eff_all %>%
+  filter(
+    contrast %in% c("grade3_vs_grade0", "grade3_vs_combined_reference", "grade3_vs_untreated"),
+    feature %in% feat_keep_1d
   ) %>%
-  arrange(desc(delta_abs_d))
-c3_sub$row_idx <- rev(seq_len(nrow(c3_sub)))
-zebra_1e <- c3_sub[c3_sub$row_idx %% 2L == 0L, , drop = FALSE]
-
-ols_b  <- tc_num("S3-010", "estimate")
-ols_lo <- tc_num("S3-010", "ci_low")
-ols_hi <- tc_num("S3-010", "ci_high")
-ols_p  <- tc_num("S3-010", "P")
-
-pts_1e <- bind_rows(
-  c3_sub %>% transmute(row_idx, val = abs_ctrl, role = "Control |d|"),
-  c3_sub %>% transmute(row_idx, val = abs_targ, role = "Target |d|")
-) %>%
-  mutate(role = factor(role, levels = c("Control |d|", "Target |d|")))
-
-p1e_raw <- ggplot(c3_sub, aes(y = row_idx)) +
-  geom_rect(
-    data = zebra_1e,
-    aes(ymin = row_idx - 0.44, ymax = row_idx + 0.44, xmin = 0, xmax = 1.82),
-    inherit.aes = FALSE, fill = "#E2E8F0"
-  ) +
-  geom_segment(
-    aes(x = abs_ctrl, xend = abs_targ, y = row_idx, yend = row_idx),
-    colour = "#475569", linewidth = 0.82,
-    arrow = arrow(length = unit(1.8, "mm"), type = "open")
-  ) +
-  geom_point(data = pts_1e, aes(x = val, y = row_idx, shape = role, fill = role, colour = role), size = 2.85, stroke = 0.9) +
-  scale_shape_manual(values = c("Control |d|" = 21, "Target |d|" = 19), name = NULL) +
-  scale_fill_manual(values = c("Control |d|" = "#FFFFFF", "Target |d|" = pal$lsec), name = NULL) +
-  scale_colour_manual(values = c("Control |d|" = "#475569", "Target |d|" = pal$lsec), name = NULL) +
-  scale_x_continuous(limits = c(0, 1.82), breaks = seq(0, 1.6, by = 0.4), expand = c(0, 0)) +
-  scale_y_continuous(
-    breaks = c3_sub$row_idx,
-    labels = c3_sub$comp_lbl,
-    sec.axis = sec_axis(~., breaks = c3_sub$row_idx, labels = c3_sub$right_lbl),
-    expand = expansion(add = c(0.95, 0.55))
-  ) +
-  annotate(
-    "text", x = 0.91, y = 0.24, hjust = 0.5, vjust = 0,
-    label = sprintf("Dual-control HC3 OLS: β=%.2f (%.2f–%.2f, %s)", ols_b, ols_lo, ols_hi, fmt_p(ols_p)),
-    size = 2.42, fontface = "italic", colour = pal$dark
-  ) +
-  labs(x = "Standardized Magnitude |Cohen's d|", y = NULL) +
-  theme_panel_card(base_size = 8.8, legend_pos = "bottom") +
-  theme(
-    axis.line.y = element_blank(),
-    axis.ticks.y = element_blank(),
-    axis.text.y.left = element_text(face = "bold", size = 7.9, colour = pal$dark),
-    axis.text.y.right = element_text(size = 7.5, colour = "#1E293B"),
-    panel.grid.major.y = element_blank()
+  mutate(
+    contrast_lbl = factor(
+      case_when(
+        contrast == "grade3_vs_grade0" ~ col_c1,
+        contrast == "grade3_vs_combined_reference" ~ col_c2,
+        TRUE ~ col_c3
+      ),
+      levels = c(col_c1, col_c2, col_c3)
+    ),
+    feat_lbl = factor(
+      unname(feat_disp_1d[feature]),
+      levels = rev(unname(feat_disp_1d[feat_keep_1d]))
+    )
   )
-p1e <- style_sci_panel(p1e_raw, "E", "Permutation & Dual-Control Gate", subtitle_text = sprintf("%s exact allocations (N = %d)", format(n_perm, big.mark = ","), n_exp))
 
-# Panel 1F: SecAct Secreted Ligand Profile (Activity Δz vs 8-Gene Score Correlation)
+p1d_base <- plot_effect_dot_heatmap(
+  df = f1d_df,
+  row_col = "feat_lbl",
+  col_col = "contrast_lbl",
+  effect_col = "hedges_g",
+  p_col = "wilcoxon_rank_sum_p",
+  effect_lim = 1.85,
+  effect_name = "Hedges' g"
+) +
+  theme(
+    axis.text.y = element_text(face = "bold", size = 8.1, colour = pal$dark),
+    axis.text.x = element_text(angle = 15, hjust = 1, face = "bold", size = 8.0, colour = pal$dark)
+  )
+
+sub_1d <- sprintf(
+  "%s-perm. Δ|d|: vs HK %.2f (%s), vs CC %.2f (%s); HC3 β=%.2f (%s)",
+  format(n_perm, big.mark = ","),
+  c3_hk$delta_abs_d[1], fmt_p(c3_hk$p_diff_exact_two_sided[1]),
+  c3_cc$delta_abs_d[1], fmt_p(c3_cc$p_diff_exact_two_sided[1]),
+  ols_b, fmt_p(ols_p)
+)
+p1d <- style_sci_panel(p1d_base, "D", "Host Sinusoidal & Control Contrasts", subtitle_text = sub_1d)
+
+# Panel 1E: SecAct Secreted Ligand Activity Δz vs 8-Gene Score Correlation Plane (2D Bubble)
 fdr_cut <- 0.05
 lbl_fdr_sig <- sprintf("Δz BH q < %.2f", fdr_cut)
 lbl_fdr_ns  <- sprintf("Δz BH q ≥ %.2f", fdr_cut)
@@ -409,49 +345,43 @@ sec_lig <- read_tsv(file.path(proj_dir, "plot_data/Gate2/SecAct_ligand_plot_data
     by = c("feature" = "ligand")
   ) %>%
   mutate(
-    fdr_grp = if_else(adj.P.Val < fdr_cut, lbl_fdr_sig, lbl_fdr_ns),
-    abs_r = abs(pearson_r),
-    lig_lbl = sprintf("%s (8G r=%.2f)", feature, pearson_r),
-    right_lbl = sprintf("Δz %.1f (%s)", activity_z_difference, ifelse(adj.P.Val < fdr_cut, sprintf("q=%.3f", adj.P.Val), fmt_p(P.Value)))
-  ) %>%
-  arrange(activity_z_difference) %>%
-  mutate(row_idx = seq_len(n()))
-zebra_1f <- sec_lig[sec_lig$row_idx %% 2L == 0L, , drop = FALSE]
+    fdr_grp = factor(if_else(adj.P.Val < fdr_cut, lbl_fdr_sig, lbl_fdr_ns), levels = c(lbl_fdr_sig, lbl_fdr_ns)),
+    neg_log_p = -log10(pmax(P.Value, 1e-10)),
+    repel_lbl = sprintf(
+      "%s\nΔz=%.1f (%s)",
+      feature, activity_z_difference,
+      ifelse(adj.P.Val < fdr_cut, sprintf("q=%.3f", adj.P.Val), fmt_p(P.Value))
+    )
+  )
 
 sec_cols <- setNames(c(pal$purple, pal$neutral), c(lbl_fdr_sig, lbl_fdr_ns))
-p1f_raw <- ggplot(sec_lig, aes(y = row_idx)) +
-  geom_rect(
-    data = zebra_1f,
-    aes(ymin = row_idx - 0.44, ymax = row_idx + 0.44, xmin = -12, xmax = 25),
-    inherit.aes = FALSE, fill = "#E2E8F0"
+p1e_raw <- ggplot(sec_lig, aes(x = activity_z_difference, y = pearson_r, colour = fdr_grp)) +
+  geom_vline(xintercept = 0, linetype = "dashed", colour = pal$ref, linewidth = 0.46) +
+  geom_hline(yintercept = 0, linetype = "dashed", colour = pal$ref, linewidth = 0.46) +
+  geom_linerange(aes(xmin = activity_z_ci95_low, xmax = activity_z_ci95_high), linewidth = 0.72, alpha = 0.65) +
+  geom_point(aes(size = neg_log_p, fill = fdr_grp), shape = 21, colour = pal$dark, stroke = 0.55, alpha = 0.92) +
+  ggrepel::geom_label_repel(
+    aes(label = repel_lbl),
+    size = 2.42, fontface = "bold", fill = alpha("white", 0.92), colour = pal$dark,
+    linewidth = 0.18, box.padding = 0.36, point.padding = 0.25, seed = 42, show.legend = FALSE
   ) +
-  geom_vline(xintercept = 0, linetype = "dashed", colour = pal$ref, linewidth = 0.50) +
-  geom_linerange(aes(xmin = activity_z_ci95_low, xmax = activity_z_ci95_high, colour = fdr_grp), linewidth = 0.75) +
-  geom_point(aes(x = activity_z_difference, colour = fdr_grp, size = abs_r)) +
   scale_colour_manual(values = sec_cols, name = NULL) +
-  scale_size_continuous(range = c(2.1, 4.3), breaks = c(0.3, 0.8), name = "|8G r|") +
-  scale_x_continuous(limits = c(-12, 25), expand = c(0, 0)) +
-  scale_y_continuous(
-    breaks = sec_lig$row_idx,
-    labels = sec_lig$lig_lbl,
-    sec.axis = sec_axis(~., breaks = sec_lig$row_idx, labels = sec_lig$right_lbl),
-    expand = expansion(add = c(0.55, 0.55))
+  scale_fill_manual(values = sec_cols, name = NULL) +
+  scale_size_continuous(range = c(2.8, 6.2), guide = "none") +
+  coord_cartesian(xlim = c(-12.5, 25.5), ylim = c(-0.42, 1.08)) +
+  labs(
+    x = sprintf("Inferred Bulk SecAct Δz (95%% CI, N = %d)", n_exp),
+    y = "Pearson r with 8-Gene Capillarization Score"
   ) +
-  labs(x = sprintf("Inferred Bulk SecAct Δz (95%% CI, N = %d)", n_exp), y = NULL) +
-  theme_panel_card(base_size = 8.8, legend_pos = "bottom") +
-  theme(
-    axis.line.y = element_blank(),
-    axis.ticks.y = element_blank(),
-    axis.text.y.left = element_text(face = "bold", size = 7.9, colour = pal$dark),
-    axis.text.y.right = element_text(size = 7.5, colour = "#1E293B"),
-    panel.grid.major.y = element_blank()
-  )
-p1f <- style_sci_panel(p1f_raw, "F", "SecAct Secreted Ligand Profile", subtitle_text = "Bulk activity Δz (right) and 8-gene Pearson r (left)")
+  theme_panel_card(base_size = 8.8, legend_pos = "none") +
+  theme_legend_inside("topleft", ncol = 1, text_size = 7.4)
+p1e <- style_sci_panel(
+  p1e_raw, "E", "SecAct Secreted Ligand Activity Plane",
+  subtitle_text = "Bulk activity Δz (horizontal 95% CI) vs 8-gene score coupling"
+)
 
-top_f1 <- (p1a | (p1b / p1c)) + plot_layout(widths = c(1.60, 1.06))
-bot_f1 <- (p1d | p1e | p1f) + plot_layout(widths = c(1.16, 1.02, 1.04))
-fig1 <- (top_f1 / bot_f1) + plot_layout(heights = c(1.52, 0.96))
+fig1 <- assemble_sci_bento(list(p1a, p1b, p1c, p1d, p1e), preset = "bento_5_hero_tl")
 
-ggsave(file.path(out_dir, "Figure_1.pdf"), fig1, width = 16.2, height = 11.5, units = "in", bg = "white", device = cairo_pdf)
-ggsave(file.path(out_dir, "Figure_1.png"), fig1, width = 16.2, height = 11.5, units = "in", dpi = 320, bg = "white")
+ggsave(file.path(out_dir, "Figure_1.pdf"), fig1, width = 16.4, height = 11.6, units = "in", bg = "white", device = cairo_pdf)
+ggsave(file.path(out_dir, "Figure_1.png"), fig1, width = 16.4, height = 11.6, units = "in", dpi = 320, bg = "white")
 message("[OK] Rendered Figure_1 (.pdf & .png)")

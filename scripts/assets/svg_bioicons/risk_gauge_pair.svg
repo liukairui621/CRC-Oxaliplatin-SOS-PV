@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="2.67 68.75 154.66 44.50" width="160" height="160">
+<defs>
+    <linearGradient id="gaugeGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2ECC71"/>
+      <stop offset="50%" stop-color="#F1C40F"/>
+      <stop offset="100%" stop-color="#E74C3C"/>
+    </linearGradient>
+  </defs>
+  <path d="M 14 106 A 30 30 0 0 1 74 106" fill="none" stroke="url(#gaugeGrad)" stroke-width="11" stroke-linecap="round"/>
+  <line x1="44" y1="106" x2="26" y2="84" stroke="#1F2937" stroke-width="3.2" stroke-linecap="round"/>
+  <circle cx="44" cy="106" r="5" fill="#1F2937"/>
+  <path d="M 86 106 A 30 30 0 0 1 146 106" fill="none" stroke="url(#gaugeGrad)" stroke-width="11" stroke-linecap="round"/>
+  <line x1="116" y1="106" x2="136" y2="82" stroke="#991B1B" stroke-width="3.2" stroke-linecap="round"/>
+  <circle cx="116" cy="106" r="5" fill="#991B1B"/>
+</svg>

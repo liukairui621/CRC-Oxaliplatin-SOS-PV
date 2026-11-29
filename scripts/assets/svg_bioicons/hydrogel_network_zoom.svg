@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="6.99 6.99 146.02 146.02" width="160" height="160">
+<defs>
+    <radialGradient id="netBg" cx="50%" cy="50%" r="52%">
+      <stop offset="0%" stop-color="#F3E5F5"/>
+      <stop offset="75%" stop-color="#E1F5FE"/>
+      <stop offset="100%" stop-color="#B3E5FC"/>
+    </radialGradient>
+  </defs>
+  <circle cx="80" cy="80" r="66" fill="url(#netBg)" stroke="#7E57C2" stroke-width="2.5" stroke-dasharray="6 3"/>
+  <path d="M 24 62 Q 58 42, 92 66 T 140 64" fill="none" stroke="#8E24AA" stroke-width="3.2" opacity="0.72"/>
+  <path d="M 20 96 Q 56 76, 90 100 T 142 94" fill="none" stroke="#039BE5" stroke-width="3.2" opacity="0.72"/>
+  <path d="M 42 26 Q 66 62, 48 98 T 62 140" fill="none" stroke="#8E24AA" stroke-width="3.0" opacity="0.68"/>
+  <path d="M 98 22 Q 116 60, 96 98 T 108 138" fill="none" stroke="#039BE5" stroke-width="3.0" opacity="0.68"/>
+  <circle cx="58" cy="58" r="10.5" fill="#80CBC4" stroke="#00695C" stroke-width="1.6"/>
+  <circle cx="98" cy="66" r="10.5" fill="#80CBC4" stroke="#00695C" stroke-width="1.6"/>
+  <circle cx="62" cy="102" r="10.5" fill="#80CBC4" stroke="#00695C" stroke-width="1.6"/>
+  <circle cx="102" cy="100" r="10.5" fill="#80CBC4" stroke="#00695C" stroke-width="1.6"/>
+  <circle cx="78" cy="44" r="5.0" fill="#F06292" stroke="#880E4F" stroke-width="1.1"/>
+  <circle cx="40" cy="80" r="5.0" fill="#F06292" stroke="#880E4F" stroke-width="1.1"/>
+  <circle cx="80" cy="82" r="5.0" fill="#F06292" stroke="#880E4F" stroke-width="1.1"/>
+  <circle cx="118" cy="82" r="5.0" fill="#F06292" stroke="#880E4F" stroke-width="1.1"/>
+  <circle cx="82" cy="120" r="5.0" fill="#F06292" stroke="#880E4F" stroke-width="1.1"/>
+</svg>

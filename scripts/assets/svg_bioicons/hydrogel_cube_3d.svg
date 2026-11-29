@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="18.14 20.70 125.71 110.59" width="160" height="160">
+<defs>
+    <linearGradient id="cubeTop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E1F5FE" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#B3E5FC" stop-opacity="0.88"/>
+    </linearGradient>
+    <linearGradient id="cubeFront" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#B3E5FC" stop-opacity="0.82"/>
+      <stop offset="100%" stop-color="#4FC3F7" stop-opacity="0.78"/>
+    </linearGradient>
+    <linearGradient id="cubeSide" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#81D4FA" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#0288D1" stop-opacity="0.82"/>
+    </linearGradient>
+  </defs>
+  <polygon points="24,52 64,26 138,36 98,62" fill="url(#cubeTop)" stroke="#0277BD" stroke-width="2.0" stroke-linejoin="round"/>
+  <polygon points="24,52 98,62 98,126 24,114" fill="url(#cubeFront)" stroke="#0277BD" stroke-width="2.0" stroke-linejoin="round"/>
+  <polygon points="98,62 138,36 138,100 98,126" fill="#4FC3F7" fill-opacity="0.72" stroke="#0277BD" stroke-width="2.0" stroke-linejoin="round"/>
+  <path d="M 34 74 Q 62 60, 88 84 M 32 98 Q 64 82, 90 108 M 48 58 Q 56 90, 44 112 M 76 62 Q 82 92, 72 118"
+        fill="none" stroke="#7B1FA2" stroke-width="2.2" opacity="0.65"/>
+  <circle cx="52" cy="84" r="7.5" fill="#80CBC4" stroke="#00695C" stroke-width="1.4"/>
+  <circle cx="78" cy="96" r="7.5" fill="#80CBC4" stroke="#00695C" stroke-width="1.4"/>
+  <circle cx="64" cy="70" r="4.2" fill="#F06292"/>
+  <circle cx="42" cy="100" r="4.2" fill="#F06292"/>
+</svg>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="13.55 -0.77 120.10 150.34" width="160" height="160">
+<defs>
+    <linearGradient id="beamBlue" x1="65%" y1="25%" x2="25%" y2="95%">
+      <stop offset="0%" stop-color="#2979FF" stop-opacity="0.65"/>
+      <stop offset="55%" stop-color="#82B1FF" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#E3F2FD" stop-opacity="0.04"/>
+    </linearGradient>
+    <linearGradient id="wandMetal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ECEFF1"/>
+      <stop offset="50%" stop-color="#90A4AE"/>
+      <stop offset="100%" stop-color="#37474F"/>
+    </linearGradient>
+  </defs>
+  <polygon points="104,46 118,58 76,144 18,122" fill="url(#beamBlue)"/>
+  <g transform="rotate(-38 116 40)">
+    <rect x="96" y="12" width="42" height="22" rx="4" fill="url(#wandMetal)" stroke="#263238" stroke-width="1.8"/>
+    <rect x="88" y="15" width="10" height="16" rx="2" fill="#448AFF" stroke="#1565C0" stroke-width="1.5"/>
+  </g>
+</svg>
